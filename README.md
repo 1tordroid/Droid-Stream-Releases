@@ -1,27 +1,27 @@
 
 <!-- status-notice -->
-## Status: 5.9.13 is coming, then Droid Stream 6.0
+## Status: Droid Stream 6.0 is on its way
 
 **Get Droid Stream:**
 - **Download the latest release:** https://github.com/1tordroid/Droid-Stream-Releases/releases/latest
 - **All releases and notes:** https://github.com/1tordroid/Droid-Stream-Releases
 - **Website (download, guides, changelog):** https://droidstream.tordroid.com
 
-**Droid Stream 6.0 is under development.** Until then, please keep using **5.9.12**, the current release.
+**Droid Stream 6.0 is under development**: a complete rebuild for phones, tablets and Android TV. Until it is ready, please keep using **5.9.12**, the current release.
 
-**5.9.13 comes first**: the last 5.x update, a large bug-fix release. It is being checked right now (a full review of the code and tests on real phones and TVs) and is expected in the next 1–2 weeks. We will update this note if it takes longer. 6.0 follows after it.
+**5.9.13 will not be released as a separate update.** All of its fixes are going into 6.0 instead, so you get them together in one big update. We will post here when 6.0 is ready.
 
-What 5.9.13 fixes:
+Fixed in 6.0, among many other things:
 
 - Stremio add-on titles are saved in Continue Watching, with Resume, Next episode and the episode list.
-- Downloads: finished downloads that would not play now play; the download sheet shows each link's audio languages and has quality and language filters; a Downloads button on Home.
+- Downloads: finished downloads that would not play; audio languages and filters in the download sheet; a Downloads button on Home.
 - Easier setup: torrents also run on mobile data, the VPN kill switch is off by default, subtitles in English and Hindi from the start.
-- Live TV: a channel with a black screen moves to another server; recordings, Xtream accounts and big playlists work better.
-- Torrents: season packs, streaming while downloading, restarts and crash fixes.
+- Live TV: channels with a black screen, recordings, Xtream accounts and big playlists.
+- Torrents: season packs, streaming while downloading, restarts and crashes.
 - Player and casting: resume, server switching, VLC progress, DLNA TVs, the episode page layout.
-- Subtitles: no more subtitles from the wrong episode or film, other text encodings, translations.
+- Subtitles: no subtitles from the wrong episode or film, other text encodings, translations.
 - Providers, add-ons, search, Home, sync and profiles, right-to-left languages, TV remote focus, the in-app browser and security.
-- Hundreds of smaller fixes found by a full review of the code.
+- Hundreds of smaller fixes found by a full review of the 5.x code.
 <!-- /status-notice -->
 
 <p align="center">
