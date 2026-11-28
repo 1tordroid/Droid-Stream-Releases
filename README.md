@@ -17,7 +17,7 @@ The developer has withdrawn all old Droid Stream apps (5.x). They are no longer 
 
 <p align="center">
   <b>One media app for your own sources: add-ons, live TV, your servers, torrents, debrid, cloud and downloads.</b><br>
-  A new app for Android phones, tablets and Android TV, written from scratch by <a href="https://tordroid.com">Tordroid</a>.<br>
+  A new app for Android smartphones and tablets (the TV version is coming soon), written from scratch by <a href="https://tordroid.com">Tordroid</a>.<br>
   Still being built. No release date yet.
 </p>
 
@@ -88,10 +88,8 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - Profiles with their own history, library and settings, each with an optional PIN.
 - Kids profiles that show only titles suitable for children and keep Settings, Sources and torrents out of reach.
 
-### 📡 Android TV
-- A TV layout you drive with the remote, with voice search and casting.
-- **Add from phone or PC:** the TV shows a QR code, and you send add-ons, providers or playlists from a phone or computer on your Wi-Fi.
-- Lite mode for low-memory TV boxes, the Android TV home screen, and a screensaver.
+### 📺 TV version: coming soon
+Droid Stream 6 is for smartphones and tablets. A separate TV version, made for the remote, comes after the Droid Stream 6 release.
 
 ### 🌍 Languages
 - The app in many languages, including Hindi, Bengali, Tamil, Telugu, Punjabi and Urdu, with right-to-left layouts for Arabic, Hebrew, Persian and Urdu.
