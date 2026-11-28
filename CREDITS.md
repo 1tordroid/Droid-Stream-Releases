@@ -27,6 +27,7 @@ In the app, each name opens its licence and its project link. The LGPL parts (li
 - Droid Stream uses Trakt but is not endorsed or certified by Trakt.
 - Simkl · TVmaze (data licensed CC BY-SA) · OpenSubtitles · SponsorBlock (segment data licensed CC BY-NC-SA; the feature is off by default)
 - JioTV: Not affiliated with Jio.
+- PikPak (cloud downloads) · Tordroid Plus — Tordroid's own family cloud portal (plus.tordroid.com)
 
 ## Works with (not affiliated)
 
