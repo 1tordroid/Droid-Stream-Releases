@@ -41,4 +41,3 @@ The app shows the full licence text of every open-source package it ships (Setti
 ---
 Droid Stream 6 is coming soon. This list may still change before release.
 
-Credits of the withdrawn Droid Stream 5.x versions: [CREDITS-5x.md](./CREDITS-5x.md).
