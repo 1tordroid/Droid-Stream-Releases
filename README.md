@@ -13,45 +13,158 @@ The developer has withdrawn all old Droid Stream apps (5.x). They are no longer 
   <img src="assets/logo.png" width="112" alt="Droid Stream logo">
 </p>
 
-<h1 align="center">Droid Stream</h1>
+<h1 align="center">Droid Stream 6</h1>
 
 <p align="center">
-  <b>One media app for live TV, your own servers, add-ons, cloud and downloads.</b><br>
-  Free for Android phones, tablets and Android TV, by <a href="https://tordroid.com">Tordroid</a>. Now in 55 languages.
+  <b>One media app for your own sources: add-ons, live TV, your servers, torrents, debrid, cloud and downloads.</b><br>
+  A new app for Android phones, tablets and Android TV, written from scratch by <a href="https://tordroid.com">Tordroid</a>.<br>
+  Still being built. No release date yet.
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/1tordroid/Droid-Stream-Releases?label=latest&color=e8b54a&style=for-the-badge"></a>
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/1tordroid/Droid-Stream-Releases/total?color=2b2b2b&style=for-the-badge"></a>
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Droid Stream 6: in preview" src="https://img.shields.io/badge/Droid%20Stream%206-in%20preview-e8b54a?style=for-the-badge"></a>
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Release notes" src="https://img.shields.io/badge/release%20notes-GitHub-2b2b2b?style=for-the-badge&logo=github"></a>
   <img alt="Android 9+" src="https://img.shields.io/badge/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <a href="https://droidstream.tordroid.com"><img alt="Website" src="https://img.shields.io/badge/website-droidstream.tordroid.com-e8b54a?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://droidstream.tordroid.com/download"><b>⬇ Download the APK</b></a> ·
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest">Latest release</a> ·
   <a href="https://droidstream.tordroid.com">Website</a> ·
-  <a href="https://droidstream.tordroid.com/compare/">Compare</a> ·
-  <a href="https://droidstream.tordroid.com/guides/">Guides</a> ·
-  <a href="https://droidstream.tordroid.com/changelog/">Changelog</a> ·
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases">Release notes</a> ·
+  <a href="./CREDITS.md">Credits</a> ·
   <a href="https://t.me/Tordroid_admin">Telegram</a>
 </p>
 
-<p align="center">
-  <img src="assets/og-feature.jpg" width="820" alt="Droid Stream on a phone and a TV">
-</p>
+> This repository holds the **release notes, credits and images** of Droid Stream. It contains no source code. There is no download right now.
 
-Droid Stream is a player and organiser for your own sources: free-to-air channels with a guide, your IPTV playlists, Stremio and Nuvio add-ons, Vega community providers, Jellyfin, Emby and Plex, and debrid and cloud accounts, with a serious player and a fast downloader, in one private app. No ads, no analytics, no trackers.
+## What Droid Stream 6 is
 
-> This repository only holds the **APK downloads and release notes**. It contains no source code.
+Droid Stream 6 is a new app, written from scratch by Tordroid in Kotlin and Jetpack Compose. One app adapts to phones, tablets and Android TV. It shares no code with the withdrawn 5.x apps.
 
-## Project status
+Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you: you choose every add-on, plugin, provider, playlist and account.
 
-**Droid Stream is not discontinued. It continues as Droid Stream 6.0.**
+- **Free**, for Android 9 and newer.
+- **Proprietary licence**, all rights reserved, with terms of use you accept at first start.
+- **Preview stage:** the app is still being built and there is no release date. Everything below describes the plan and may change before release.
+- **Planned:** v6 installs over 5.x as a normal update, so your settings, library and watch history carry over.
 
-- **5.9.12 was the last 5.x release. All 5.x apps are now withdrawn by the developer.**
-- **6.0 is a new app written from scratch by Tordroid**, in Kotlin and Jetpack Compose for phones, tablets and Android TV. It does not reuse the 5.x or Vega code, and it comes under its own licence: proprietary, with terms of use you accept at first start.
-- 6.0 will install over 5.x as a normal update. Your current settings, library and watch history stay safe on your own device during the update.
+## Coming in Droid Stream 6
+
+### 🏠 Home and sources
+- Works with **Stremio add-ons**, **Nuvio plugins** and **Vega-format community providers**. You add each one yourself.
+- **Merge all**, on by default: Home shows rows from all your sources at once, each row named after its source. A title found on several sources shows once and opens with all of them. A slow or broken source never stops the others.
+- Home tabs for you, your country, movies, shows and anime, a Home filter, and one search across your add-ons, plugins, providers and libraries, with voice search.
+
+### ▶️ Player
+- A built-in player with VLC as a second engine, or any player you like.
+- Starts on the fastest server and moves to the next one when a video keeps buffering.
+- Subtitles from OpenSubtitles and your subtitle add-ons, a second subtitle, timing fixes, skip intro, recap and credits, picture-in-picture and casting.
+
+### 📺 Live TV and TV guide
+- Your M3U playlists and Xtream Codes accounts, plus free channel lists by country.
+- A TV guide grid with now and next, reminders, catch-up where the channel allows it, recordings and multi-view.
+- Channel checks and backup streams that take over when a stream fails.
+
+### ⬇️ Downloads
+- One download manager for movies, episodes, whole seasons and links you add.
+- **Categorized folders:** episodes filed by show and season, movies by title and year, video, photo and browser downloads in their own folders, and optional folders for apps, documents, archives, music and pictures.
+- **Play while downloading:** start watching before the download has finished.
+- Speed limits, Wi-Fi or charging only, schedules, and a video downloader for links from supported sites.
+
+### 🧲 Torrents
+- A built-in torrent engine: add magnet links and .torrent files, pick the files you want, and stream while downloading.
+- Search torrent sites, including your own Jackett or Prowlarr, and RSS feeds.
+
+### ☁️ Debrid and cloud
+- TorBox, Real-Debrid, AllDebrid, Premiumize, Offcloud and Debrid-Link, with cache badges and sign-in by code where the service offers it.
+- PikPak cloud for magnet links, and cloud files shown as poster libraries.
+
+### 📚 Library and sync
+- Saved titles with your own categories, Continue watching, and a calendar of new episodes with alerts.
+- Your own servers as poster libraries: Jellyfin, Emby, Plex, WebDAV, SMB and folders on your device.
+- Trakt, Simkl, AniList and MDBList, backups to a file or WebDAV, cloud sync with a sync code, and watch party.
+
+### 👨‍👩‍👧 Profiles and kids profiles
+- Profiles with their own history, library and settings, each with an optional PIN.
+- Kids profiles that show only titles suitable for children and keep Settings, Sources and torrents out of reach.
+
+### 📡 Android TV
+- A TV layout you drive with the remote, with voice search and casting.
+- **Add from phone or PC:** the TV shows a QR code, and you send add-ons, providers or playlists from a phone or computer on your Wi-Fi.
+- Lite mode for low-memory TV boxes, the Android TV home screen, and a screensaver.
+
+### 🌍 Languages
+- The app in many languages, including Hindi, Bengali, Tamil, Telugu, Punjabi and Urdu, with right-to-left layouts for Arabic, Hebrew, Persian and Urdu.
+- Your audio and subtitle languages, and the country and languages you watch in.
+
+<sub>Works with Stremio add-ons, Nuvio and Vega-format community providers (not affiliated with Vega). App names are used only to identify them. Droid Stream is not affiliated with any service or app named here.</sub>
+
+## Droid Stream 6 preview
+
+<sub>**Preview build, may change.** Screenshots of a Droid Stream 6 preview build on an Android phone.</sub>
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="assets/v6/search.webp" width="220" alt="Search with chips for movies and shows, settings and features, and the browser"> | <img src="assets/v6/library.webp" width="220" alt="Library with Saved, Downloads, On this device, Live TV, Calendar, Continue watching and Watch sync"> | <img src="assets/v6/downloads.webp" width="220" alt="Downloads with search, Add a link and filters by state, type and source"> |
+| Search across your sources | Library | Downloads |
+| <img src="assets/v6/sources-debrid.webp" width="220" alt="Sources with Paste a link and the Debrid and cloud services"> | <img src="assets/v6/settings.webp" width="220" alt="Settings with sources, network, profiles, Advanced mode and appearance"> | |
+| Sources: debrid and cloud | Settings | |
+
+## Safety for users
+
+- **App lock:** lock the whole app with your device's screen lock or a profile PIN.
+- **Profile PINs:** give any profile a PIN, so nobody else can switch to it or change it.
+- **Kids profiles:** children see only titles suitable for them, and cannot reach Settings, Sources or torrents.
+- **Mark as 18+:** mark any provider, add-on or plugin as 18+ yourself, and kids profiles hide it everywhere: Home, search, Continue watching and recommendations.
+- **No trackers and no analytics.**
+- **Nothing happens without you:** no source is added for you, links and playlists are added only after you confirm, and the app log stays on your device unless you send it yourself.
+- **Download Droid Stream only from [droidstream.tordroid.com](https://droidstream.tordroid.com) or this page**, never from other sites, mirrors, groups or file-sharing links.
+
+## Download
+
+- **No download right now:** the old 5.x apps are withdrawn and Droid Stream 6 is still being built.
+- **When Droid Stream 6 is ready**, it will be published here under [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases) and on [droidstream.tordroid.com](https://droidstream.tordroid.com).
+- There is no release date yet.
+
+## Is this download genuine?
+
+Droid Stream is built from a private source repository. This repository only hosts the official signed releases. Only download from here or [droidstream.tordroid.com](https://droidstream.tordroid.com), never from other sites, mirrors, groups or file-sharing links.
+
+- **In the app:** Settings › About › Verify this copy shows whether this is an official copy, the SHA-256 of its signing certificate, and where Android says it was installed from.
+- **Signing certificate (SHA-256):** `76fb06dd1d36edb89ce3ed058c5c520bffcb36eb2667b4707b487138f650d2be`
+  (with colons: `76:FB:06:DD:1D:36:ED:B8:9C:E3:ED:05:8C:5C:52:0B:FF:CB:36:EB:26:67:B4:70:7B:48:71:38:F6:50:D2:BE`)
+- **Before installing:** `apksigner verify --print-certs DroidStream-arm64-vX.Y.Z.apk`. The line `Signer #1 certificate SHA-256 digest` must match the value above.
+- **Checksums:** each release has a `SHA256SUMS` file, and the release notes list the SHA-256 of each APK. On Linux: `sha256sum -c SHA256SUMS --ignore-missing`.
+- **GitHub attestation:** `gh attestation verify DroidStream-arm64-vX.Y.Z.apk -R 1tordroid/Droid-Stream-Releases`. This proves the file was published by this repository's release workflow and not changed since. It does not prove which source code it was built from, because the source is private.
+- **VirusTotal:** the release notes link to the VirusTotal report of each APK.
+
+If a value does not match, do not install the file. Full guide: [Verify your download](https://droidstream.tordroid.com/verify/) · [VERIFY.md](./VERIFY.md)
+
+## Credits
+
+Droid Stream 6 is made by Tordroid, with a few open-source building blocks and data services: [CREDITS.md](./CREDITS.md).
+
+## Help
+
+Report problems in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/issues) or on Telegram: https://t.me/Tordroid_admin
+
+## Legal
+
+> [!IMPORTANT]
+> Droid Stream does not host, store or provide any media content. You add your own sources and are responsible for using them lawfully. It is not affiliated with any third-party service named here; all trademarks belong to their owners.
+
+[About](https://droidstream.tordroid.com/about/) · [Credits and licences](https://droidstream.tordroid.com/credits/) · [Privacy](https://droidstream.tordroid.com/privacy/) · [Terms](https://droidstream.tordroid.com/terms/) · [Disclaimer and DMCA](https://droidstream.tordroid.com/disclaimer/)
+
+Credits: [CREDITS.md](./CREDITS.md)
+
+Licence: Copyright (c) 2026 Tordroid. All rights reserved. Droid Stream 6's terms of use are shown in the app at first start. See [LICENSE](./LICENSE).
+
+<details>
+<summary><b>Droid Stream 5.x (withdrawn)</b></summary>
+
+<br>
+
+The 5.x apps are withdrawn and no longer offered for download. This section is kept for reference.
 
 ## New in 5.9.12
 
@@ -66,7 +179,7 @@ Droid Stream is a player and organiser for your own sources: free-to-air channel
 - **Server speed**: speed badges and a Top pick in the source list. The player starts on the fastest server and moves to the next fastest when a video keeps buffering, and downloads use the fastest server.
 - **Updates**: a new version must be installed to keep using the app, with only Update and Exit. When Droid Stream may not install apps yet, the update screen shows how to allow it, with big steps for TV remotes.
 - **Clear cache automatically** (Settings > Data management > Storage), on by default. Partial downloads, .torrent files, saved subtitles and cookies now live outside the cache folder.
-- **Security**: copied passwords and keys leave the clipboard after 60 seconds, and the app's own web views are locked down.
+- Security and privacy improvements.
 - The VLC player's back and forward buttons move by the seek interval again.
 
 | | | | |
@@ -88,7 +201,7 @@ Droid Stream is a player and organiser for your own sources: free-to-air channel
 - 🏠 **Home Filter**: filter Home by source, type, language and country, and hide watched titles. Your languages and country come first, and See all searches every language and country. Home tabs for you, your country, Movies and Shows. Catalogs from your add-ons become Home rows by themselves.
 - 📺 **Live TV that keeps playing**: channel checks hide offline free channels, backup streams take over when one fails, Xtream Codes login, and scheduled recordings of a programme or a series from the guide.
 - ⬇️ **Download controls**: speed limit, downloads at once, Wi-Fi or charging only, a daily window, and a checksum check for each download.
-- 🔄 **Sync code and watch party**: one sync code or QR code links your phones and TVs, encrypted on the device. Watch party keeps friends in step, each playing from their own source.
+- 🔄 **Sync code and watch party**: one sync code or QR code links your phones and TVs. Watch party keeps friends in step, each playing from their own source.
 - 📲 **Add from phone or PC**: the TV shows a QR code, and you send add-ons, providers or playlists from a phone or computer on your Wi-Fi. Nothing is added until you confirm on the TV.
 - 🪶 **Lite mode** for low-memory TVs and phones, and a **screensaver** with seven styles that never starts while a video plays.
 - 📐 **TV layout fixes**: everything inside the TV safe area, bigger text and controls, dialogs that scroll, and larger subtitles.
@@ -142,50 +255,9 @@ Profiles with their own history and library, kids mode, PIN locks, Trakt, Simkl 
 - **New:** cloud sync with a sync code, watch party, and a region for each profile
 
 ### 🛡️ Privacy and security
-No analytics and no trackers; sign-ins in encrypted storage; signed, verified updates; Smart unblock for sites your provider blocks; a built-in private browser.
+No analytics and no trackers; Smart unblock for sites your provider blocks; a built-in private browser.
 
 Full list: [droidstream.tordroid.com](https://droidstream.tordroid.com/#features)
-
-## How it compares
-
-We compared Droid Stream 5.9.9 with Stremio, Nuvio, TiviMate, Kodi and CloudStream on 26 features, using only what each app's own pages and documentation say (checked November 2026). In short:
-
-- **Live TV and add-ons in one app:** M3U, Xtream Codes, a guide, catch-up, recordings and multi-view next to Stremio and Nuvio add-ons and Vega community providers.
-- **No paid tier:** profiles, kids profiles, downloads, skip intro, multi-view, catch-up and recordings are free. In Stremio some of these are Supporter perks, and TiviMate sells a paid Premium upgrade.
-- **Your own servers and seven debrid and cloud services built in**, shown as poster libraries.
-- **Private sync and a watch party** where each guest plays from their own source.
-- **Where others are stronger:** Stremio and Kodi run on many more platforms, Kodi, Nuvio and CloudStream are GPL open source while Droid Stream's source is private, and Droid Stream needs Android 9 or newer.
-
-Full table, notes and sources: **[droidstream.tordroid.com/compare](https://droidstream.tordroid.com/compare/)**
-
-<sub>App names are used only to identify them. Droid Stream is not affiliated with Stremio, Nuvio, TiviMate, Kodi, CloudStream or any service named here.</sub>
-
-## Download
-
-- **No download right now:** the old 5.x apps are withdrawn. Droid Stream v6 is next.
-- **Latest version:** [Releases → Latest](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), or the short link **https://droidstream.tordroid.com/download**
-  - `DroidStream-arm64-vX.Y.Z.apk`: smaller, for 64-bit Android (most phones and TVs from the last few years).
-  - `DroidStream-armv7-vX.Y.Z.apk`: smaller, for 32-bit Android (many TV boxes and sticks, some budget phones).
-  - `DroidStream-universal-vX.Y.Z.apk`: works on every device. Pick this if unsure.
-- Choose by the Android your device runs, not by its CPU: a 64-bit CPU can still run 32-bit Android.
-- **Website:** https://droidstream.tordroid.com
-- **Auto-updates** with [Obtainium](https://github.com/ImranR98/Obtainium): add `https://github.com/1tordroid/Droid-Stream-Releases`. The app also checks for signed updates itself.
-
-Requires Android 9 or newer.
-
-## Is this download genuine?
-
-Droid Stream is built from a private source repository. This repository only hosts the official signed releases. Only download from here or [droidstream.tordroid.com](https://droidstream.tordroid.com), never from other sites, mirrors, groups or file-sharing links.
-
-- **In the app:** Settings › About › Verify this copy shows whether this is an official copy, the SHA-256 of its signing certificate, and where Android says it was installed from.
-- **Signing certificate (SHA-256):** `76fb06dd1d36edb89ce3ed058c5c520bffcb36eb2667b4707b487138f650d2be`
-  (with colons: `76:FB:06:DD:1D:36:ED:B8:9C:E3:ED:05:8C:5C:52:0B:FF:CB:36:EB:26:67:B4:70:7B:48:71:38:F6:50:D2:BE`)
-- **Before installing:** `apksigner verify --print-certs DroidStream-arm64-vX.Y.Z.apk`. The line `Signer #1 certificate SHA-256 digest` must match the value above.
-- **Checksums:** each release has a `SHA256SUMS` file, and the release notes list the SHA-256 of each APK. On Linux: `sha256sum -c SHA256SUMS --ignore-missing`.
-- **GitHub attestation:** `gh attestation verify DroidStream-arm64-vX.Y.Z.apk -R 1tordroid/Droid-Stream-Releases`. This proves the file was published by this repository's release workflow and not changed since. It does not prove which source code it was built from, because the source is private.
-- **VirusTotal:** the release notes link to the VirusTotal report of each APK.
-
-If a value does not match, do not install the file. Full guide: [Verify your download](https://droidstream.tordroid.com/verify/) · [VERIFY.md](./VERIFY.md)
 
 ## Guides
 
@@ -197,24 +269,4 @@ If a value does not match, do not install the file. Full guide: [Verify your dow
 - [Troubleshooting](https://droidstream.tordroid.com/guides/troubleshooting/)
 - [FAQ](https://droidstream.tordroid.com/faq/)
 
-## Coming soon
-
-- **Droid Stream 6.0**: a complete rebuild in Kotlin and Jetpack Compose for phones, tablets and Android TV, faster and lighter on low-memory devices. It will install over 5.x as a normal update, and your current settings, library and watch history stay safe on your own device during the update.
-- Droid-Stream Firefox extension
-- Droid-Stream TV app
-
-## Help
-
-Report problems in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/issues) or on Telegram: https://t.me/Tordroid_admin
-
-## Legal
-
-> [!IMPORTANT]
-> Droid Stream does not host, store or provide any media content. You add your own sources and are responsible for using them lawfully. It is not affiliated with any third-party service named here; all trademarks belong to their owners.
-
-
-[About](https://droidstream.tordroid.com/about/) · [Credits and licences](https://droidstream.tordroid.com/credits/) · [Privacy](https://droidstream.tordroid.com/privacy/) · [Terms](https://droidstream.tordroid.com/terms/) · [Disclaimer and DMCA](https://droidstream.tordroid.com/disclaimer/)
-
-Credits: [CREDITS.md](./CREDITS.md)
-
-Licence: Copyright (c) 2026 Tordroid. All rights reserved. Droid Stream 6's terms of use are shown in the app at first start. See [LICENSE](./LICENSE).
+</details>
