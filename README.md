@@ -49,7 +49,7 @@ Droid Stream is a player and organiser for your own sources: free-to-air channel
 
 **Droid Stream is not discontinued. It continues as Droid Stream 6.0.**
 
-- **5.9.12 was the last 5.x release. All 5.x apps are now withdrawn by the developer.** The 5.x app was based on [Vega by vega-org](https://github.com/vega-org/vega-app) and keeps its licence and credits.
+- **5.9.12 was the last 5.x release. All 5.x apps are now withdrawn by the developer.**
 - **6.0 is a new app written from scratch by Tordroid**, in Kotlin and Jetpack Compose for phones, tablets and Android TV. It does not reuse the 5.x or Vega code, and it comes under its own licence: proprietary, with terms of use you accept at first start.
 - 6.0 will install over 5.x as a normal update. Your current settings, library and watch history stay safe on your own device during the update.
 
@@ -212,10 +212,9 @@ Report problems in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/i
 > [!IMPORTANT]
 > Droid Stream does not host, store or provide any media content. You add your own sources and are responsible for using them lawfully. It is not affiliated with any third-party service named here; all trademarks belong to their owners.
 
-Droid Stream is based on [Vega by vega-org](https://github.com/vega-org/vega-app).
 
 [About](https://droidstream.tordroid.com/about/) · [Credits and licences](https://droidstream.tordroid.com/credits/) · [Privacy](https://droidstream.tordroid.com/privacy/) · [Terms](https://droidstream.tordroid.com/terms/) · [Disclaimer and DMCA](https://droidstream.tordroid.com/disclaimer/)
 
-Open-source attribution: [CREDITS.md](./CREDITS.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+Credits: [CREDITS.md](./CREDITS.md)
 
-Licence: [PolyForm Noncommercial 1.0.0](./LICENSE) ([human-readable](https://polyformproject.org/licenses/noncommercial/1.0.0)). Personal and other noncommercial use is free. See [NOTICE](./NOTICE).
+Licence: Copyright (c) 2026 Tordroid. All rights reserved. Droid Stream 6's terms of use are shown in the app at first start. See [LICENSE](./LICENSE).
