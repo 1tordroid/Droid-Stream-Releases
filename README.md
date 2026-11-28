@@ -66,7 +66,7 @@ Droid Stream is a player and organiser for your own sources: free-to-air channel
 - **Server speed**: speed badges and a Top pick in the source list. The player starts on the fastest server and moves to the next fastest when a video keeps buffering, and downloads use the fastest server.
 - **Updates**: a new version must be installed to keep using the app, with only Update and Exit. When Droid Stream may not install apps yet, the update screen shows how to allow it, with big steps for TV remotes.
 - **Clear cache automatically** (Settings > Data management > Storage), on by default. Partial downloads, .torrent files, saved subtitles and cookies now live outside the cache folder.
-- **Security**: copied passwords and keys leave the clipboard after 60 seconds, screens with secrets ignore taps through other apps' overlays, and the app's own web views are locked down.
+- **Security**: copied passwords and keys leave the clipboard after 60 seconds, and the app's own web views are locked down.
 - The VLC player's back and forward buttons move by the seek interval again.
 
 | | | | |
