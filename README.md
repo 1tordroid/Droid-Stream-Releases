@@ -1,27 +1,12 @@
 
 <!-- status-notice -->
-## Status: 5.9.13 is coming, then Droid Stream 6.0
+## Old versions withdrawn: Droid Stream v6 is next
 
-**Get Droid Stream:**
-- **Download the latest release:** https://github.com/1tordroid/Droid-Stream-Releases/releases/latest
-- **All releases and notes:** https://github.com/1tordroid/Droid-Stream-Releases
-- **Website (download, guides, changelog):** https://droidstream.tordroid.com
+The developer has withdrawn all old Droid Stream apps (5.x). They are no longer offered for download, here or on the website. The next release is **Droid Stream v6**; there will be no 5.9.13.
 
-**Droid Stream 6.0 is under development.** Until then, please keep using **5.9.12**, the current release.
-
-**5.9.13 comes first**: the last 5.x update, a large bug-fix release. It is being checked right now (a full review of the code and tests on real phones and TVs) and is expected in the next 1–2 weeks. We will update this note if it takes longer. 6.0 follows after it.
-
-What 5.9.13 fixes:
-
-- Stremio add-on titles are saved in Continue Watching, with Resume, Next episode and the episode list.
-- Downloads: finished downloads that would not play now play; the download sheet shows each link's audio languages and has quality and language filters; a Downloads button on Home.
-- Easier setup: torrents also run on mobile data, the VPN kill switch is off by default, subtitles in English and Hindi from the start.
-- Live TV: a channel with a black screen moves to another server; recordings, Xtream accounts and big playlists work better.
-- Torrents: season packs, streaming while downloading, restarts and crash fixes.
-- Player and casting: resume, server switching, VLC progress, DLNA TVs, the episode page layout.
-- Subtitles: no more subtitles from the wrong episode or film, other text encodings, translations.
-- Providers, add-ons, search, Home, sync and profiles, right-to-left languages, TV remote focus, the in-app browser and security.
-- Hundreds of smaller fixes found by a full review of the code.
+- **Already installed?** You can keep using it for now.
+- **Download Droid Stream only from this page or [droidstream.tordroid.com](https://droidstream.tordroid.com)** once v6 is out.
+- **Release notes of every 5.x version** stay here: https://github.com/1tordroid/Droid-Stream-Releases/releases
 <!-- /status-notice -->
 
 <p align="center">
@@ -64,9 +49,9 @@ Droid Stream is a player and organiser for your own sources: free-to-air channel
 
 **Droid Stream is not discontinued. It continues as Droid Stream 6.0.**
 
-- **5.9.12 is the latest 5.x release.** The 5.x app was based on [Vega by vega-org](https://github.com/vega-org/vega-app) and keeps its licence and credits.
+- **5.9.12 was the last 5.x release. All 5.x apps are now withdrawn by the developer.** The 5.x app was based on [Vega by vega-org](https://github.com/vega-org/vega-app) and keeps its licence and credits.
 - **6.0 is a new app written from scratch by Tordroid**, in Kotlin and Jetpack Compose for phones, tablets and Android TV. It does not reuse the 5.x or Vega code, and it comes under its own licence: proprietary, with terms of use you accept at first start.
-- 6.0 will install over 5.x as a normal update. Your current settings, library and watch history stay safe on your own device during the update. Until then, 5.9.12 is the version to download here.
+- 6.0 will install over 5.x as a normal update. Your current settings, library and watch history stay safe on your own device during the update.
 
 ## New in 5.9.12
 
@@ -177,6 +162,7 @@ Full table, notes and sources: **[droidstream.tordroid.com/compare](https://droi
 
 ## Download
 
+- **No download right now:** the old 5.x apps are withdrawn. Droid Stream v6 is next.
 - **Latest version:** [Releases → Latest](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), or the short link **https://droidstream.tordroid.com/download**
   - `DroidStream-arm64-vX.Y.Z.apk`: smaller, for 64-bit Android (most phones and TVs from the last few years).
   - `DroidStream-armv7-vX.Y.Z.apk`: smaller, for 32-bit Android (many TV boxes and sticks, some budget phones).
