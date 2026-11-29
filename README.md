@@ -64,6 +64,7 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - Your M3U playlists and Xtream Codes accounts, plus free channel lists by country.
 - A TV guide grid with now and next, reminders, catch-up where the channel allows it, recordings and multi-view.
 - Channel checks and backup streams that take over when a stream fails.
+- **No ads in Live TV, ever.** Many of the free channel lists come from the open-source [iptv-org](https://github.com/iptv-org/iptv) project. We keep Live TV ad-free out of respect for their work and their open licence.
 
 ### ⬇️ Downloads
 - One download manager for movies, episodes, whole seasons and links you add.
