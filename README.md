@@ -26,6 +26,7 @@ The developer has withdrawn all old Droid Stream apps (5.x). They are no longer 
   <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Release notes" src="https://img.shields.io/badge/release%20notes-GitHub-2b2b2b?style=for-the-badge&logo=github"></a>
   <img alt="Android 9+" src="https://img.shields.io/badge/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <a href="https://droidstream.tordroid.com"><img alt="Website" src="https://img.shields.io/badge/website-droidstream.tordroid.com-e8b54a?style=for-the-badge"></a>
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/1tordroid/Droid-Stream-Releases/total?label=downloads&color=e8b54a&style=for-the-badge"></a>
 </p>
 
 <p align="center">
