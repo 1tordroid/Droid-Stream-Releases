@@ -17,7 +17,7 @@ With colons: `76:FB:06:DD:1D:36:ED:B8:9C:E3:ED:05:8C:5C:52:0B:FF:CB:36:EB:26:67:
 Check it with `apksigner` from the Android SDK build-tools:
 
 ```
-apksigner verify --print-certs DroidStream-arm64-vX.Y.Z.apk
+apksigner verify --print-certs Droid-Stream-X.Y.Z-arm64-v8a-release.apk
 ```
 
 The line `Signer #1 certificate SHA-256 digest` must match the value above. If it doesn't, don't install the file.
@@ -32,14 +32,14 @@ Each release has a `SHA256SUMS` file. Check your download against it:
 sha256sum -c SHA256SUMS --ignore-missing
 ```
 
-On Windows: `certutil -hashfile DroidStream-arm64-vX.Y.Z.apk SHA256`. The SHA-256 of each APK is also listed in the release notes.
+On Windows: `certutil -hashfile Droid-Stream-X.Y.Z-arm64-v8a-release.apk SHA256`. The SHA-256 of each APK is also listed in the release notes.
 
 ## 3. GitHub attestation
 
 A workflow in this repository records a signed attestation for the APKs of each release. Check it with the [GitHub CLI](https://cli.github.com/):
 
 ```
-gh attestation verify DroidStream-arm64-vX.Y.Z.apk -R 1tordroid/Droid-Stream-Releases
+gh attestation verify Droid-Stream-X.Y.Z-arm64-v8a-release.apk -R 1tordroid/Droid-Stream-Releases
 ```
 
 To be clear about what this proves: the file was attested by this repository's `attest-release.yml` workflow when the release was published here, and hasn't been changed since. It does **not** prove which source code it was built from, because the source is private.
@@ -55,4 +55,4 @@ Only download Droid Stream from:
 - This repository's [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases)
 - The website: [droidstream.tordroid.com](https://droidstream.tordroid.com)
 
-Never install a Droid Stream APK from any other site, mirror, group or file-sharing link. Copies from elsewhere may be modified, and a modified copy refuses to run anyway.
+Never install a Droid Stream APK from any other site, mirror, group or file-sharing link. Copies from elsewhere are not official and may be modified and unsafe.

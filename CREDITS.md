@@ -16,7 +16,7 @@ Like nearly every app, Droid Stream uses a few trusted open-source building bloc
 - **Android toolkit:** Kotlin · Jetpack Compose · AndroidX · Room · DataStore · Navigation · Koin
 - **Networking and files:** OkHttp · Okio · smbj
 - **Images and scripts:** Coil · QuickJS
-- **Other:** Guava · Bouncy Castle · Google Cast SDK · Google TV (Engage) SDK
+- **Other:** Guava · Bouncy Castle · Google Cast SDK
 
 In the app, each name opens its licence and its project link. The LGPL parts (libVLC, FFmpeg, LAME, FriBidi) also offer their own source code.
 
