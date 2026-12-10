@@ -37,6 +37,27 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. **Coming from 5.x?** Install 6.0.2 over it. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
+## What's new in 6.0.2
+
+**Phones and tablets**
+- **Connected TVs:** pair Droid Stream TV by scanning its code and use "Send to TV" to continue a title on the TV.
+- **TV remote on your phone:** arrows, OK, Back, Play/pause, search and play links on the TV.
+- **Xtream movies and series** as posters, with episodes.
+- **Video rescue:** when a video won't play, another player takes over, and a stalling video drops one quality on another server.
+- **Jellyfin, Emby and Plex collections** on Home.
+- **Voice search without Google apps**, and a browser that skips tracking redirects and hides cookie banners.
+- Fixes for torrents, downloads, subtitles and the VLC player.
+
+**Android TV**
+- New logo and a polished look, with a full Home banner.
+- Jellyfin and Emby apps can play on the TV; Tvheadend live TV; send links to your own aria2.
+- 4K TVs play at full resolution and switch to the video's frame rate.
+- Voice search on Fire TV and TVs without Google, in English, Hindi and Hinglish.
+- Smoother remote navigation.
+
+**6.2 is coming in the next few days.** Want to help test? Tell us what breaks on [Telegram](https://t.me/Tordroid_admin).
+Full changelog: [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest).
+
 ## Droid Stream (Smartphones & Tablets)
 
 Website: **[droidstream.tordroid.com](https://droidstream.tordroid.com/)**
