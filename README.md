@@ -10,13 +10,16 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.0.2 is out, for phones, tablets and TVs.</b> Need testers! Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>. 6.2 is coming in the next few days.
+  <b>Droid Stream 6.1.0 is out for phones and tablets.</b> Droid Stream TV stays on 6.0.2 until TV 6.1. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
   <a href="https://droidstream.tordroid.com/">Website: phones and tablets</a> ·
   <a href="https://droidstream.tordroid.com/tv/">Website: TV</a> ·
   <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest">Download</a> ·
+  <a href="./FEATURES.md">Features</a> ·
+  <a href="./GUIDE.md">Guide</a> ·
+  <a href="./CHANGELOG.md">Changelog</a> ·
   <a href="./CREDITS.md">Credits</a> ·
   <a href="https://t.me/Tordroid_admin">Telegram</a>
 </p>
@@ -35,28 +38,23 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. **Coming from 5.x?** Install 6.0.2 over it. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.0 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-## What's new in 6.0.2
+The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
 
-**Phones and tablets**
-- **Connected TVs:** pair Droid Stream TV by scanning its code and use "Send to TV" to continue a title on the TV.
-- **TV remote on your phone:** arrows, OK, Back, Play/pause, search and play links on the TV.
-- **Xtream movies and series** as posters, with episodes.
-- **Video rescue:** when a video won't play, another player takes over, and a stalling video drops one quality on another server.
-- **Jellyfin, Emby and Plex collections** on Home.
-- **Voice search without Google apps**, and a browser that skips tracking redirects and hides cookie banners.
-- Fixes for torrents, downloads, subtitles and the VLC player.
+## What's new in 6.1.0 (phones and tablets)
 
-**Android TV**
-- New logo and a polished look, with a full Home banner.
-- Jellyfin and Emby apps can play on the TV; Tvheadend live TV; send links to your own aria2.
-- 4K TVs play at full resolution and switch to the video's frame rate.
-- Voice search on Fire TV and TVs without Google, in English, Hindi and Hinglish.
-- Smoother remote navigation.
+- **India + Jio on one Live TV tab:** with India as your country, the India tab also shows your signed-in JioTV channels. A channel found in several places becomes one row and plays whichever copy starts fastest.
+- **Tidier Live TV tabs:** Favourites, Recent, your country and All playlists.
+- **Your own VPN or proxy:** add a WireGuard config or a proxy and choose what uses it. Geo-blocked channels show under "Needs a VPN" instead of disappearing.
+- **Live TV looks after itself:** background list updates, a "Currently dead" list with reasons and Retry, and TV guides for many more countries.
+- **Cloud drives:** OneDrive, Dropbox and Box join Google Drive. Trakt signs in with a short code.
+- **Offline voice search** in English and Hindi, in every search box.
+- **Browser picture-in-picture,** shareable download links and subtitle sync by picking a line.
+- **Plex:** smaller copies made by your Plex server, and a Plex Home user per profile.
+- A much smaller download, many fixes, and security and stability improvements.
 
-**6.2 is coming in the next few days.** Want to help test? Tell us what breaks on [Telegram](https://t.me/Tordroid_admin).
-Full changelog: [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest).
+Full list: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
 
 ## Droid Stream (Smartphones & Tablets)
 
@@ -64,15 +62,16 @@ Website: **[droidstream.tordroid.com](https://droidstream.tordroid.com/)**
 
 Droid Stream is a player and organiser for sources you add yourself: Stremio add-ons, Nuvio plugins, community providers, live TV playlists, your own servers, torrents, debrid and cloud.
 
-- **Home and search** across all your sources at once, with filters by region and genre and voice search.
-- **Player** with VLC as a second engine, subtitles from OpenSubtitles, and video rescue: when a video won't play, another player takes over by itself.
-- **Live TV** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, and free channel lists by country.
+- **Home and search** across all your sources at once, with filters by region and genre and offline voice search in English and Hindi.
+- **Player** with VLC as a second engine, subtitles from OpenSubtitles with sync by line, and video rescue: when a video won't play, another player takes over by itself. If nothing works, it tells you why.
+- **Live TV** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for geo-blocked channels.
 - **Downloads and torrents** in one manager: play while downloading, magnet links and .torrent files.
-- **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak and Google Drive.
+- **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive, Dropbox and Box.
 - **Your own servers:** Jellyfin, Emby, Plex, WebDAV, SMB, with their collections on Home.
 - **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone.
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
+<!-- TODO-SCREENSHOT (6.1.0): replace assets/screens/ with real OP12 RC6 captures: India tab with Jio channels, Live TV tab row, Needs a VPN / Currently dead, cloud drives with OneDrive/Dropbox/Box, browser picture-in-picture, offline voice search. Update the alt texts and the caption line below. -->
 <p align="center">
   <img src="assets/screens/06-live-tv-guide-reminder.webp" width="200" alt="TV guide with now and next and a reminder set">
   <img src="assets/screens/06b-live-tv-channels.webp" width="200" alt="Live TV with free channels, groups and quality badges">

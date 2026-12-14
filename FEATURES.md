@@ -1,0 +1,65 @@
+# Droid Stream features
+
+Droid Stream (Smartphones & Tablets) 6.1.0. Android 9 or newer.
+
+Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you.
+
+## Home and search
+
+- Merge all: one Home with rows from every source you added (add-ons, providers, Top 10, torrent sites and your own servers). A source that is down loses only its own rows and moves below the working ones.
+- Filter Home by region and genre, with your languages first.
+- One search across all sources, with genre chips.
+- Offline voice search in English and Hindi, in every search box, after a one-time speech pack download.
+- Scores on posters, spoiler protection, "Because you watched" and Continue watching.
+
+## Player
+
+- A built-in player with VLC as a second engine. If a video won't play, the other player takes over, and a stalling video drops one quality on another server.
+- Starts on the fastest server, with speed badges and the live speed while buffering.
+- Subtitles from OpenSubtitles, a subtitle style page, and sync by picking the line you just heard.
+- Skip intro and credits (AniSkip and others), Match frame rate, audio delay, picture-in-picture.
+- Casting to Chromecast and Google TV, also from Android's media output switcher (Android 13+).
+- When something won't play, the player says why in plain words, with "Copy details" and "Send report".
+
+## Live TV
+
+- Your M3U playlists and Xtream accounts (with their movies and series), and free channels by country.
+- Tabs for Favourites, Recent, your country and All playlists.
+- India: free channels and your signed-in JioTV account on one tab. Each channel plays from the source that starts fastest.
+- Your own VPN or proxy (WireGuard config or proxy) for geo-blocked channels, with a "Needs a VPN" list.
+- Lists update in the background. Channels that are not working move to "Currently dead", with the reason and Retry.
+- A TV guide grid with reminders, free guides for many countries, catch-up, recordings and multi-view.
+- Channel lists from your own videos, with their own guide and Shuffle.
+- No ads in Live TV, ever.
+
+## Downloads and torrents
+
+- One download manager: categorized folders, play while downloading, speed limits, Wi-Fi or charging only, schedules.
+- See, copy and share each download's link.
+- A built-in torrent engine: magnet links and .torrent files, pick files, stream while downloading, seeding on by default (you can turn it off), and a torrent's own subtitles.
+- Your own Jackett or Prowlarr, and fifteen built-in torrent sites.
+
+## Debrid, cloud and your servers
+
+- TorBox, Real-Debrid, AllDebrid, Premiumize, Offcloud, Debrid-Link and PikPak.
+- Your own Google Drive, OneDrive, Dropbox and Box.
+- Jellyfin, Emby, Plex, WebDAV, SMB and device folders as poster libraries. Plex smaller copies made by your server, and a Plex Home user per profile.
+
+## Accounts and sync
+
+- Trakt (sign in with a code), Simkl, AniList and MDBList.
+- Backups, cloud sync and watch party.
+
+## Browser
+
+- A built-in browser with picture-in-picture for web videos, DuckDuckGo or Google search, skip tracking redirects and hide cookie banners.
+
+## Family
+
+- Profiles with their own history and PIN, kids profiles that keep Settings, Sources and torrents out of reach, an app lock and Easy view with larger buttons.
+
+## Connected TVs
+
+- Pair Droid Stream TV, send a title or a stream to the TV with your place in it, and use your phone as a TV remote.
+
+See [GUIDE.md](./GUIDE.md) to get started and [CHANGELOG.md](./CHANGELOG.md) for what changed in each version.

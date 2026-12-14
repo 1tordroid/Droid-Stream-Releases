@@ -1,0 +1,255 @@
+# Droid Stream changelog
+
+Every Droid Stream release, newest first, with the day it first went out. Only the newest
+release offers APK files; every older release keeps its version, date and notes here.
+
+## 6.1.0
+
+Released 15 December 2026
+
+For phones and tablets. Droid Stream TV stays on 6.0.2 until TV 6.1.
+
+### New
+
+- Live TV, India: with India as your country, the India tab also shows the channels of your signed-in JioTV account. A channel found in several sources becomes one row with one TV guide and plays whichever source starts fastest, moving to the next if it fails.
+- Live TV tabs: Favourites, Recent, your country and All playlists; pick the country from its tab and edit tabs with the pencil.
+- Your own VPN and proxy: add a WireGuard config or a proxy and choose which parts of the app use it. Geo-blocked channels show under "Needs a VPN" with their country instead of being hidden. "Send to TV" can pass the config to a paired Droid Stream TV after you confirm.
+- Live TV: lists update in the background on Wi-Fi and mobile data; "Currently dead" lists channels that are not working, with the reason and Retry; free TV guides cover many more countries (Open-EPG, EPGSHARE01 and DStv added); lists made from your own videos get their own guide.
+- Cloud drives: OneDrive, Dropbox and Box join Google Drive. Trakt signs in with a code at trakt.tv/activate; Trakt, Simkl and AniList sign-in work with the app's own keys.
+- Voice search in English and Hindi works offline in every search box after a one-time speech pack download.
+- Subtitles: sync them by picking the line you just heard.
+- Downloads: see, copy and share each download's link; share a torrent's magnet or .torrent file.
+- Player: when a video cannot play, it says why with a short error code, "Copy details" and "Send report". While buffering it shows the server's speed, and "Try a lower quality" appears when playback keeps stalling.
+- Browser: pressing Home while a web video plays opens it in picture-in-picture.
+- Casting: Chromecast and Google TV devices appear in Android's media output switcher (Android 13+).
+- Plex: download a smaller copy made by your Plex server, and use a Plex Home user per profile.
+- Torrents: seeding is on by default (you can turn it off); a torrent's own subtitle files are listed.
+- Terms of Use: Copyright notices (DMCA) and Age (13 or older) sections; you are asked to accept the Terms once more.
+
+### Improved
+
+- A much smaller download, with no feature removed.
+- Home: sources that are not working move below the working ones; the phone header has the mic, Browser and Downloads; posters without a score get their IMDb score; the region tab starts on your own country.
+- Text follows Android's Bold text setting; Easy view covers the player too.
+- Player: live streams retry before moving to another server; a stream without sound says so; faster seek previews; skip intro works on later anime seasons.
+- JioTV: new pack channels show up within minutes, staying signed in is more reliable, and expired links are refreshed while you watch.
+- Torrents and downloads: YouTube downloads resume after a dropped connection; .torrent files and magnets from other apps show the usual choices with Watch online first; torrents show their real names.
+- Settings search finds many more settings and opens them scrolled into view.
+
+### Fixed
+
+- The Cast button and opening a WebDAV server no longer close the app.
+- Restoring a setup backup keeps your installed providers.
+- Files, WebDAV playback and resume work again on home networks.
+- JioTV sign-in no longer rejects a right SMS code, and more JioTV channels play.
+- Live TV: swipe to change channel keeps working; lists opened offline load once the connection is back; channels no longer show another channel's guide.
+- Many smaller fixes across downloads, torrents, the player, the browser and settings.
+- Security and stability improvements.
+
+## 6.0.2
+
+Released 9 December 2026
+
+- Coming from 5.x: 6.0.2 starts fresh; old 5.x data is not carried over.
+- Connected TVs: pair Droid Stream on your TV by scanning its code, find TVs on your Wi-Fi, and send a title or a stream to the TV with your place in it. A TV remote on the phone: arrows, OK, Back, Play or pause, search and links on the TV, and TV sign-in to PikPak or JioTV.
+- Voice search and player voice commands work on phones without Google (LineageOS, Huawei and other de-Googled phones) through Android's on-device recognizer or an installed speech app.
+- Live TV: an Xtream account has "Movies and series" with posters and episodes; programme reminders come on time.
+- Player: when a video will not start or keeps stalling, the player moves one quality lower on the title's other servers and says so; a server you picked yourself is never switched. Videos the built-in player cannot show move to VLC at once with "Trying another player…" and "Try the original again". The screen stays on while a video plays or buffers.
+- Player: a subtitle you picked for a title is chosen again on the next play, also a downloaded one or one with no language tag.
+- Torrents: "Play what is downloaded" streams an unfinished torrent; finished torrents no longer sit on "Finalizing"; the Torrents card counts your torrents.
+- Downloads: new links, magnets and import lists always show in the list; a magnet ending in a half-typed "%" no longer closes the app.
+- Browser: DuckDuckGo (default) or Google as search engine; "Skip tracking redirects" and "Hide cookie banners" work for many more sites.
+- Library and Home: watched titles leave History; Jellyfin, Emby and Plex collections as a Home row; each movie edition keeps its own place.
+- Recoveries: clearer reports and "Also delete the repaired file?" when removing a row.
+- QR scanning works on tablets with only a front camera. OneDrive, Dropbox and Box show as "Coming soon".
+- Security features updated.
+
+## 6.0.1
+
+Released 8 December 2026
+
+- Unencrypted (plain http) streams from public servers play through the app's WARP tunnel; if WARP cannot connect, the player asks before playing them anyway. Streams from your home network and https streams are unchanged.
+- When a site seems blocked by your internet provider, the player says so once and offers "Turn on WARP".
+- Player: a video that shows no picture for 15 seconds no longer sits on the spinner; the rescue steps run and the player says when nothing worked.
+- File rescue: "Use a working video from the same camera" rebuilds an MP4 whose end was cut off into a playable copy.
+- Torrents: Delete asks first, with "Remove from list, keep files" when the files are already in your folder.
+- Security features updated.
+
+## 6.0.0
+
+Released 7 December 2026
+
+- Merge all: Home shows rows from every installed source (add-ons, providers, Top 10, torrent sites and your own servers), on by default, and a failing source loses only its own rows.
+- Home: Filter with your languages first, Top 10 and source chips; "Because you watched" and "Continue on Trakt" rows.
+- Title pages: a download button on every episode and movie.
+- Player: the fastest server plays first, with speed badges, and moves to another server when one keeps buffering; torrents play in the app's player; a control layout editor, a Subtitle style page with live preview, HDR badge, Match frame rate, audio delay, skip times from AniSkip, IntroDB and your own servers, and shuffle.
+- Links from other apps (magnets, torrent files, videos and files) open a confirm card first.
+- Downloads: the fastest mirror for season downloads, Keep next ready with the app closed, a notification per download, watch while downloading, and your Droid Stream 5 downloads found after the update.
+- Search: sources switched off in the Filter are not searched; Excluded qualities are hidden; "Retry failed" asks only the providers that failed.
+- Live TV: an info bar and channel list over the video, backup streams ranked by health and speed, now and next for every list, Manage channels with your own groups and favourites, guide offsets, programme search, a guide report and a playlist editor.
+- Torrents and debrid: fifteen built-in torrent sites and downloads from debrid services.
+- Browser: userscripts.
+- Settings: region and content languages, audio and subtitle languages per profile, Clear cache automatically, accent and wallpaper colours, haptic feedback, and a crash log.
+- Updates: "What's new in <version>" in Settings > About > App updates.
+- Backups: add-ons, providers, bookmarks, Live TV, server sign-ins and debrid keys travel in backups; backup sync can use a WebDAV source.
+- Security features updated.
+
+## 5.9.12
+
+Released 16 November 2026
+
+- Videos start faster: the player opens the first good server at once, says which server it is trying, and moves on by itself when one does not start.
+- Resume opens the video where you stopped.
+- A new subtitle menu: an On/Off switch, simple timing, working subtitles first, and OpenSubtitles versions listed by release name with "Matches this file". Each version keeps its own timing.
+- A subtitle that does not load is marked "Couldn't load"; the player switches to another one in the same language or offers to search OpenSubtitles.
+- The subtitle search covers 21 more languages, among them Tamil, Telugu, Malayalam, Bengali and Urdu.
+- Server errors (for example 502) are explained in plain words, with Try again and other sources.
+- Voice search listens inside the app; search results say which sources did not answer, with Try again.
+
+## 5.9.11
+
+Released 14 November 2026
+
+- Merge all, on by default: Home shows rows from all your providers, add-ons, Top 10, Because you watched, MDBList and your libraries at once. A title on several sources shows once with a +N badge and "Also on".
+- Rows load in the background, and a slow source never holds up the others.
+- Updates: the update screen offers Update and Exit, never covers a playing video, explains when a device cannot install, and says how much space it needs.
+- Server speed: speed badges, a Top pick and Check speeds; the player starts on the fastest server and moves to the next one when a video keeps buffering. Downloads pick the fastest server and adjust their parts to the speed.
+- Storage: Clear cache automatically, on by default, never removes progress, downloads, sign-ins or settings. Partial downloads survive Android's Clear cache.
+- Fixes: VLC seeking, skip buttons and chapters work in seconds again.
+- Security features updated.
+
+## 5.9.10
+
+Released 13 November 2026
+
+- Update downloads keep going in the background with a progress notification, pick up after a connection drop, and the install prompt opens when you come back.
+
+## 5.9.9
+
+Released 13 November 2026
+
+- The app in about 55 languages, including Hindi and other Indian languages, with right-to-left layout for Arabic, Urdu, Persian and Hebrew.
+- Getting started installs nothing by itself: choose add-ons, plugins or community providers. A region per profile.
+- Home: add-on catalogs as rows, Settings > Home rows, a Home Filter and tabs, "Available on", "New episode" badges, IMDb scores on posters and a Calendar.
+- Titles and search: all sources of a title in one list with quality badges, one search over providers, add-ons, torrents and your libraries, voice search, trailers, MDBList, Random episode and Shuffle.
+- Player: your audio language everywhere, subtitles from subtitle add-ons, a dimmer subtitle style for HDR, better anime skip times.
+- Live TV: free lists and guides update in the background, offline channels hidden, backup streams, Xtream Codes login and scheduled recordings.
+- Torrents: file priority, trackers and sequential download, IP blocklist, proxy with sign-in, seeding limits, RSS rules and creating torrents.
+- Downloads: download any direct source, downloads that continue after the app was closed, Download controls (speed limit, Wi-Fi or charging only, daily window) and plain-language reasons for failures.
+- Video downloader: channel and playlist subscriptions, file name templates and cutting by chapter.
+- Cloud sync with a code or QR code, Watch party, and Add from phone or PC for TVs.
+- TV: layout fixes, bigger text, a screensaver and Lite mode for low-memory devices.
+- Updates: choose where to download an update; a smaller APK for 32-bit Android.
+- Fixes: a crashed screen offers Go back, Try again and Report; requests time out instead of hanging; restarting the phone no longer crashes downloads.
+- Security features updated.
+
+## 5.8.1
+
+Released 10 November 2026
+
+- New-episode alerts and "Keep next episodes ready" refresh in the background and wait while the battery is low.
+- This update is required for 5.8.0.
+- Security features updated.
+
+## 5.8.0
+
+Released 8 November 2026
+
+- Updates: when a new release is out, an Update required screen offers Update and Exit; it waits until you leave the player, and downloads, torrents and recordings pause safely before the install.
+- Live TV no longer freezes while the TV guide loads.
+- Browser: sites ask before using the camera or microphone, "Ask before opening other apps" really asks, and sign-ins are no longer wiped at every start.
+- New: App lock in Settings > Preferences > Privacy and security.
+- Torrent and SMB playback use a new built-in streaming server.
+- Library updates: VLC 3.7.7, Media3 1.11.1, a new notification library and other components.
+- Every release lists the SHA-256 of each APK in a SHA256SUMS file.
+- Security features updated.
+
+## 5.7.1
+
+Released 7 November 2026
+
+- Torrent engine update.
+- Home: the browser and search icons are the same size.
+- Live TV: the World chip shows its country's flag and name.
+
+## 5.7.0
+
+Released 7 November 2026
+
+- Live TV: World channels get a TV guide by themselves, All countries in Change country, and Multi-view with 2 to 4 channels at once.
+- Audio: Night mode and Dialogue boost in the player's audio menu.
+- Downloads: Download season and Keep next ready for shows, with series downloads listed in Downloads.
+- Calendar and new-episode alerts.
+- Plex sign-in with a code, Jellyfin Quick Connect, and progress synced back to your Jellyfin, Emby and Plex servers.
+- Title pages show IMDb, Rotten Tomatoes and Metacritic scores.
+- Backup sync to a WebDAV folder; backups carry Live TV playlists and favourites; Send setup to another device.
+- Player: chapters with skip for intros and credits, finer subtitle delay, sync tools, a second subtitle, subtitle translation with your own service, Match frame rate, and Dolby Vision profile 7.
+- Android TV: Continue watching in Play Next, a pause screen and a screensaver.
+- DTS and TrueHD play again in the built-in player.
+
+## 5.6.1
+
+Released 7 November 2026
+
+- Watch online for any magnet or torrent.
+- PikPak and debrid services in the poster library, with PikPak quality choice.
+- Tordroid Plus as a Library source.
+- Remote control from AriaNg and command access for downloads (both off by default).
+- Continue on Trakt, Simkl scrobbling, and skip times from Emby and Plex.
+- Live TV: a guide for Favourites and Recent, and free World channels for any country.
+- Send a problem report from About and the error screen.
+- A smaller arm64 APK next to the universal one.
+
+## 5.6.0
+
+Released 7 November 2026
+
+- Skip intro, recap, credits and previews for every show.
+- Play best moves to the next source by itself when one fails.
+- Trakt and Simkl sign-in with a code and QR code.
+- Live TV: guide grid, catch-up, reminders, pause and recordings of channels without DRM.
+- Profiles with their own history and library, a kids mode and PINs.
+- A video and audio downloader for links shared from any app; MPEG-DASH and FTP downloads.
+- Smart unblock, on by default, for sites your provider blocks.
+- A built-in browser with an ad blocker.
+- Save photos from social apps.
+- Your version and build number with Check for updates in Settings.
+
+## 5.5.0
+
+Released 7 November 2026
+
+- Live TV in the Home provider menu, free Indian channels from the iptv-org list, and Jio sign-in.
+- Sign-ins stay saved as long as each service allows.
+- A poster library for WebDAV, Plex, Jellyfin and Emby.
+- Picture-in-picture and background audio.
+- Search puts the closest title first; watched badges and "Hide watched".
+- Torrents open in external players such as VLC and MX Player.
+- The 32-bit ARM torrent engine works.
+- Security features updated.
+
+## 5.4.0
+
+Released 6 November 2026
+
+- Platform update to newer app libraries.
+- The Restart button on the error screen restarts the app; Erase all local data and Restore backup restart properly.
+- SMB sources keep working; a smaller app with unused files removed.
+
+## 5.3.4
+
+Released 6 November 2026
+
+- A Torrents tab with multi-site search.
+- Debrid and cloud services: TorBox, Real-Debrid, AllDebrid, Premiumize and more.
+- SMB, WebDAV, Jellyfin, Emby and Plex sources, and a VLC player option.
+- A multi-connection downloader with a queue and HLS downloads.
+- In-app updates from GitHub Releases.
+
+## 5.3.3
+
+Released 6 November 2026
+
+- Cloud files in Library and PikPak file listing.
+- Fixed wrong title matches and the Search tab.
+- Shared links open while the app is running.
