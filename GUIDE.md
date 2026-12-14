@@ -23,7 +23,7 @@ Want to check your download first? See [VERIFY.md](./VERIFY.md).
 
 ## 3. Add your sources
 
-Droid Stream comes with no sources. Open Home > ☰ > Add sources to add Stremio add-ons, Nuvio plugins or community providers you trust. Home and search then show all of them together.
+Droid Stream comes with no sources. Open Home, tap the menu button and choose Add sources to add Stremio add-ons, Nuvio plugins or community providers you trust. Home and search then show all of them together.
 
 ## 4. Live TV
 
