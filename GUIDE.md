@@ -34,7 +34,7 @@ Droid Stream comes with no sources. Open Home, tap the menu button and choose Ad
 
 ## 5. Cloud drives and accounts
 
-- Files > add a cloud drive: Google Drive, OneDrive, Dropbox or Box.
+- Files > add a cloud drive: Google Drive, OneDrive or Dropbox.
 - Trakt: sign in with the code the app shows, at trakt.tv/activate. Simkl and AniList sign in from Settings.
 
 ## 6. Voice search

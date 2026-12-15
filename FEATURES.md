@@ -42,7 +42,7 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 ## Debrid, cloud and your servers
 
 - TorBox, Real-Debrid, AllDebrid, Premiumize, Offcloud, Debrid-Link and PikPak.
-- Your own Google Drive, OneDrive, Dropbox and Box.
+- Your own Google Drive, OneDrive and Dropbox.
 - Jellyfin, Emby, Plex, WebDAV, SMB and device folders as poster libraries. Plex smaller copies made by your server, and a Plex Home user per profile.
 
 ## Accounts and sync

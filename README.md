@@ -48,7 +48,7 @@ The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
 - **Tidier Live TV tabs:** Favourites, Recent, your country and All playlists.
 - **Your own VPN or proxy:** add a WireGuard config or a proxy and choose what uses it. Geo-blocked channels show under "Needs a VPN" instead of disappearing.
 - **Live TV looks after itself:** background list updates, a "Currently dead" list with reasons and Retry, and TV guides for many more countries.
-- **Cloud drives:** OneDrive, Dropbox and Box join Google Drive. Trakt signs in with a short code.
+- **Cloud drives:** OneDrive and Dropbox join Google Drive. Trakt signs in with a short code.
 - **Offline voice search** in English and Hindi, in every search box.
 - **Browser picture-in-picture,** shareable download links and subtitle sync by picking a line.
 - **Plex:** smaller copies made by your Plex server, and a Plex Home user per profile.
@@ -66,7 +66,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Player** with VLC as a second engine, subtitles from OpenSubtitles with sync by line, and video rescue: when a video won't play, another player takes over by itself. If nothing works, it tells you why.
 - **Live TV** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for geo-blocked channels.
 - **Downloads and torrents** in one manager: play while downloading, magnet links and .torrent files.
-- **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive, Dropbox and Box.
+- **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive and Dropbox.
 - **Your own servers:** Jellyfin, Emby, Plex, WebDAV, SMB, with their collections on Home.
 - **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone.
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
