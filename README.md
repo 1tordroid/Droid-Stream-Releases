@@ -74,14 +74,14 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
 <p align="center">
-  <img src="assets/screens/06-live-tv-guide-reminder.webp" width="200" alt="TV guide with channels and programme times">
-  <img src="assets/screens/06b-live-tv-channels.webp" width="200" alt="Live TV on the India tab, with Currently dead and Needs a VPN">
+  <img src="assets/screens/06-live-tv-tabs.webp" width="200" alt="Live TV with the Edit tabs sheet open">
+  <img src="assets/screens/14-downloads.webp" width="200" alt="Downloads with type and source filters">
   <img src="assets/screens/09-cloud-drives-sheet.webp" width="200" alt="Connect a cloud drive: Google Drive, OneDrive or Dropbox">
   <img src="assets/screens/12-own-vpn-proxy.webp" width="200" alt="Your own VPN and proxy page">
   <img src="assets/screens/13-voice-search.webp" width="200" alt="Voice search settings with English and Hindi speech packs">
   <img src="assets/screens/11-browser-settings.webp" width="200" alt="Browser settings: dark pages, secure connections, ad and tracker blocker">
 </p>
-<p align="center"><sub>TV guide · India tab · Cloud drives · Your own VPN or proxy · Offline voice search · Browser settings. Screenshots from 6.1.0.</sub></p>
+<p align="center"><sub>Live TV tabs · Downloads · Cloud drives · Your own VPN or proxy · Offline voice search · Browser settings. Screenshots from 6.1.0.</sub></p>
 
 ## Droid Stream TV
 
