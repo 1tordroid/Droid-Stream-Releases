@@ -54,6 +54,8 @@ The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
 - **Plex:** smaller copies made by your Plex server, and a Plex Home user per profile.
 - A much smaller download, many fixes, and security and stability improvements.
 
+**Known issues:** some JioTV channels can stutter or freeze, rtsp:// and rtmp:// links may not play yet, and YouTube downloads offer H.264 video with the original audio only.
+
 Full list: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
 
 ## Droid Stream (Smartphones & Tablets)
@@ -72,12 +74,14 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
 <p align="center">
-  <img src="assets/screens/06-live-tv-guide-reminder.webp" width="200" alt="TV guide with now and next and a reminder set">
-  <img src="assets/screens/06b-live-tv-channels.webp" width="200" alt="Live TV with free channels, groups and quality badges">
-  <img src="assets/screens/09-cloud-drives-sheet.webp" width="200" alt="Connect a cloud drive">
-  <img src="assets/screens/11-browser-cookie-banners-tracking.webp" width="200" alt="Browser settings: skip tracking redirects and hide cookie banners">
+  <img src="assets/screens/06-live-tv-guide-reminder.webp" width="200" alt="TV guide with channels and programme times">
+  <img src="assets/screens/06b-live-tv-channels.webp" width="200" alt="Live TV on the India tab, with Currently dead and Needs a VPN">
+  <img src="assets/screens/09-cloud-drives-sheet.webp" width="200" alt="Connect a cloud drive: Google Drive, OneDrive or Dropbox">
+  <img src="assets/screens/12-own-vpn-proxy.webp" width="200" alt="Your own VPN and proxy page">
+  <img src="assets/screens/13-voice-search.webp" width="200" alt="Voice search settings with English and Hindi speech packs">
+  <img src="assets/screens/11-browser-settings.webp" width="200" alt="Browser settings: dark pages, secure connections, ad and tracker blocker">
 </p>
-<p align="center"><sub>Live TV guide with reminders · Free live channels · Cloud drives · Built-in browser without cookie banners</sub></p>
+<p align="center"><sub>TV guide · India tab · Cloud drives · Your own VPN or proxy · Offline voice search · Browser settings. Screenshots from 6.1.0.</sub></p>
 
 ## Droid Stream TV
 
@@ -99,7 +103,7 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 ## Safety for families
 
 - **Kids profiles need a parental PIN.** Before you can make a kids profile, put a PIN on your own profile. That PIN keeps children from switching back to it.
-- **18+ stays hidden on kids profiles.** Titles and sources marked 18+ do not show there, and neither do titles rated above 12, adult Live TV groups, Torrents, Settings or sign-ins. You can mark any source as 18+ yourself. Taking the mark off needs the PIN.
+- **18+ is filtered on kids profiles.** Home, search and Live TV leave out titles and sources marked 18+, titles rated above 12 and adult groups. Torrents, Settings and sign-ins are closed there. Stop any playing video and clear its notifications before you switch to a kids profile: in 6.1.0 a video left open stays open and can appear in Continue watching. You can mark any source as 18+ yourself. Taking the mark off needs the PIN.
 - **For ages 13 and up.** Droid Stream is for people aged 13 or older. A child under 13 may use it only on a kids profile that a parent or guardian sets up.
 - **Setting a PIN.** On the Who's watching? screen, tap Manage profiles, open your profile, tap Set PIN and choose 4 digits. Then add a profile for your child and turn on Kids profile.
 - **About third-party sources.** Droid Stream hosts no media and provides no add-ons. Sources are made by other people, and their age labels can be missing or wrong; a title with no rating is shown. Add sources from your own profile, check what they offer, and mark anything adult as 18+.

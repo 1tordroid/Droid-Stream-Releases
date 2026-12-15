@@ -2,7 +2,7 @@
 
 Droid Stream is built from a **private source repository**. This public repository only hosts the **official, signed releases** (APKs, checksums and release notes). It has no source code.
 
-You can check that an APK you downloaded is the real one in four ways.
+You can check that an APK you downloaded is the real one like this.
 
 ## 1. Signing certificate (most important)
 
@@ -34,9 +34,9 @@ sha256sum -c SHA256SUMS --ignore-missing
 
 On Windows: `certutil -hashfile Droid-Stream-X.Y.Z-arm64-v8a-release.apk SHA256`. The SHA-256 of each APK is also listed in the release notes.
 
-## 3. GitHub attestation
+## 3. GitHub attestation (5.9.12 and older)
 
-A workflow in this repository records a signed attestation for the APKs of each release. Check it with the [GitHub CLI](https://cli.github.com/):
+A workflow in this repository recorded a signed attestation for the APKs of releases up to 5.9.12. Releases from 6.0 on do not have one: use the certificate and the checksums above. For an older APK, check it with the [GitHub CLI](https://cli.github.com/):
 
 ```
 gh attestation verify Droid-Stream-X.Y.Z-arm64-v8a-release.apk -R 1tordroid/Droid-Stream-Releases
@@ -46,7 +46,7 @@ To be clear about what this proves: the file was attested by this repository's `
 
 ## 4. VirusTotal
 
-Each release's notes link to the VirusTotal page of each APK (`https://www.virustotal.com/gui/file/<sha256>`). Results show up once the file has been analysed. You can also upload the APK yourself at [virustotal.com](https://www.virustotal.com).
+You can upload the APK yourself at [virustotal.com](https://www.virustotal.com), or look up its SHA-256 there. A result shows only after someone has had the file analysed.
 
 ## Official download sources
 
