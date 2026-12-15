@@ -27,7 +27,7 @@ In the app, each name opens its licence and its project link. The LGPL parts (li
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
 - Ratings data from the OMDb API (omdbapi.com), licensed CC BY-NC 4.0. IMDb, Rotten Tomatoes and Metacritic are trademarks of their owners. Not affiliated.
 - Droid Stream uses Trakt but is not endorsed or certified by Trakt.
-- Simkl · TVmaze (data licensed CC BY-SA) · OpenSubtitles · SponsorBlock (segment data licensed CC BY-NC-SA; the feature is off by default)
+- Simkl · TVmaze (data licensed CC BY-SA) · OpenSubtitles
 - JioTV: Not affiliated with Jio.
 - PikPak (cloud downloads) · Tordroid Plus, Tordroid's own family cloud portal (plus.tordroid.com)
 
