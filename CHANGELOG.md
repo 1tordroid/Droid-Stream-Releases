@@ -15,7 +15,7 @@ For phones and tablets. Droid Stream TV stays on 6.0.2 until TV 6.1.
 - Live TV tabs: Favourites, Recent, your country and All playlists; pick the country from its tab and edit tabs with the pencil.
 - Your own VPN and proxy: add a WireGuard config or a proxy and choose which parts of the app use it. Geo-blocked channels show under "Needs a VPN" with their country instead of being hidden. "Send to TV" can pass the config to a paired Droid Stream TV after you confirm.
 - Live TV: lists update in the background on Wi-Fi and mobile data; "Currently dead" lists channels that are not working, with the reason and Retry; free TV guides cover many more countries (Open-EPG, EPGSHARE01 and DStv added); lists made from your own videos get their own guide.
-- Cloud drives: OneDrive and Dropbox join Google Drive. Trakt signs in with a code at trakt.tv/activate; Trakt, Simkl and AniList sign-in work with the app's own keys.
+- Cloud drives: OneDrive and Dropbox join Google Drive. Simkl and AniList sign-in work with the app's own keys. Trakt sign-in with the built-in button is waiting for Trakt to approve the app. Until then, "Use your own Trakt app" in Settings > Personal keys & accounts works.
 - Voice search in English and Hindi works offline in every search box after a one-time speech pack download.
 - Subtitles: sync them by picking the line you just heard.
 - Downloads: see, copy and share each download's link; share a torrent's magnet or .torrent file.

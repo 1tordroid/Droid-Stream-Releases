@@ -48,13 +48,13 @@ The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
 - **Tidier Live TV tabs:** Favourites, Recent, your country and All playlists.
 - **Your own VPN or proxy:** add a WireGuard config or a proxy and choose what uses it. Geo-blocked channels show under "Needs a VPN" instead of disappearing.
 - **Live TV looks after itself:** background list updates, a "Currently dead" list with reasons and Retry, and TV guides for many more countries.
-- **Cloud drives:** OneDrive and Dropbox join Google Drive. Trakt signs in with a short code.
+- **Cloud drives:** OneDrive and Dropbox join Google Drive.
 - **Offline voice search** in English and Hindi, in every search box.
 - **Browser picture-in-picture,** shareable download links and subtitle sync by picking a line.
 - **Plex:** smaller copies made by your Plex server, and a Plex Home user per profile.
 - A much smaller download, many fixes, and security and stability improvements.
 
-**Known issues:** some JioTV channels can stutter or freeze, rtsp:// and rtmp:// links may not play yet, and YouTube downloads offer H.264 video with the original audio only.
+**Known issues:** some JioTV channels can stutter or freeze, rtsp:// and rtmp:// links may not play yet, and YouTube downloads offer H.264 video with the original audio only. Trakt sign-in with the built-in button is waiting for Trakt to approve the app. Until then, "Use your own Trakt app" in Settings > Personal keys & accounts works.
 
 Full list: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
 

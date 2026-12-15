@@ -47,7 +47,7 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 
 ## Accounts and sync
 
-- Trakt (sign in with a code), Simkl, AniList and MDBList.
+- Trakt (with your own Trakt app until Trakt approves ours), Simkl, AniList and MDBList.
 - Backups, cloud sync and watch party.
 
 ## Browser
