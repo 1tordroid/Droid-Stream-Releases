@@ -71,7 +71,6 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone.
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
-<!-- TODO-SCREENSHOT (6.1.0): replace assets/screens/ with real OP12 RC6 captures: India tab with Jio channels, Live TV tab row, Needs a VPN / Currently dead, cloud drives with OneDrive/Dropbox/Box, browser picture-in-picture, offline voice search. Update the alt texts and the caption line below. -->
 <p align="center">
   <img src="assets/screens/06-live-tv-guide-reminder.webp" width="200" alt="TV guide with now and next and a reminder set">
   <img src="assets/screens/06b-live-tv-channels.webp" width="200" alt="Live TV with free channels, groups and quality badges">
