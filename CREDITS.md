@@ -14,11 +14,12 @@ Like nearly every app, Droid Stream uses a few trusted open-source building bloc
 - **Video and audio:** Media3 (ExoPlayer) · libVLC · FFmpeg · libass, FriBidi, FreeType, HarfBuzz · LAME
 - **Torrents:** libtorrent · libtorrent4j · OpenSSL · Boost
 - **Android toolkit:** Kotlin · Jetpack Compose · AndroidX · Room · DataStore · Navigation · Koin
-- **Networking and files:** OkHttp · Okio · smbj · Apache Commons · jsoup · libarchive
+- **Networking and files:** OkHttp · Okio · smbj · Apache Commons · jsoup · libarchive · XZ for Java
 - **Images and scripts:** Coil · QuickJS
-- **Voice search:** Vosk · Kaldi · OpenFst · OpenBLAS
-- **VPN and unblocking:** WireGuard · ByeDPI · usque and quic-go (for Cloudflare WARP)
-- **Other:** ZXing · Guava · Bouncy Castle · Google Cast SDK
+- **Voice search:** Vosk · Kaldi · OpenFst · OpenBLAS · JNA
+- **VPN and unblocking:** WireGuard for Android · ByeDPI · usque, quic-go and connect-ip-go (for Cloudflare WARP)
+- **Other:** ZXing · Tink · Guava · Bouncy Castle · Google Cast SDK
+- **Fonts:** Inter · Space Grotesk (SIL Open Font License)
 
 In the app, each name opens its licence and its project link. The LGPL parts (libVLC, FFmpeg, LAME, FriBidi) also offer their own source code.
 
