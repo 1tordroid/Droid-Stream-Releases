@@ -97,6 +97,14 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 <sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host or provide any content: you add every source yourself.</sub>
 
+## Safety for families
+
+- **Kids profiles need a parental PIN.** Before you can make a kids profile, put a PIN on your own profile. That PIN keeps children from switching back to it.
+- **18+ stays hidden on kids profiles.** Titles and sources marked 18+ do not show there, and neither do titles rated above 12, adult Live TV groups, Torrents, Settings or sign-ins. You can mark any source as 18+ yourself. Taking the mark off needs the PIN.
+- **For ages 13 and up.** Droid Stream is for people aged 13 or older. A child under 13 may use it only on a kids profile that a parent or guardian sets up.
+- **Setting a PIN.** On the Who's watching? screen, tap Manage profiles, open your profile, tap Set PIN and choose 4 digits. Then add a profile for your child and turn on Kids profile.
+- **About third-party sources.** Droid Stream hosts no media and provides no add-ons. Sources are made by other people, and their age labels can be missing or wrong; a title with no rating is shown. Add sources from your own profile, check what they offer, and mark anything adult as 18+.
+
 ## Is this download genuine?
 
 Only download from this page or [droidstream.tordroid.com](https://droidstream.tordroid.com/), never from other sites, mirrors, groups or file-sharing links.
