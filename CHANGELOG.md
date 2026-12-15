@@ -44,7 +44,7 @@ For phones and tablets. Droid Stream TV stays on 6.0.2 until TV 6.1.
 - JioTV sign-in no longer rejects a right SMS code, and more JioTV channels play.
 - Live TV: swipe to change channel keeps working; lists opened offline load once the connection is back; channels no longer show another channel's guide.
 - Many smaller fixes across downloads, torrents, the player, the browser and settings.
-- Security and stability improvements.
+- Security fixes and improvements.
 
 ## 6.0.2
 
@@ -62,7 +62,7 @@ Released 9 December 2026
 - Library and Home: watched titles leave History; Jellyfin, Emby and Plex collections as a Home row; each movie edition keeps its own place.
 - Recoveries: clearer reports and "Also delete the repaired file?" when removing a row.
 - QR scanning works on tablets with only a front camera. OneDrive, Dropbox and Box show as "Coming soon".
-- Security features updated.
+- Security fixes and improvements.
 
 ## 6.0.1
 
@@ -73,7 +73,7 @@ Released 8 December 2026
 - Player: a video that shows no picture for 15 seconds no longer sits on the spinner; the rescue steps run and the player says when nothing worked.
 - File rescue: "Use a working video from the same camera" rebuilds an MP4 whose end was cut off into a playable copy.
 - Torrents: Delete asks first, with "Remove from list, keep files" when the files are already in your folder.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 6.0.0
 
@@ -92,7 +92,7 @@ Released 7 December 2026
 - Settings: region and content languages, audio and subtitle languages per profile, Clear cache automatically, accent and wallpaper colours, haptic feedback, and a crash log.
 - Updates: "What's new in <version>" in Settings > About > App updates.
 - Backups: add-ons, providers, bookmarks, Live TV, server sign-ins and debrid keys travel in backups; backup sync can use a WebDAV source.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 5.9.12
 
@@ -116,7 +116,7 @@ Released 14 November 2026
 - Server speed: speed badges, a Top pick and Check speeds; the player starts on the fastest server and moves to the next one when a video keeps buffering. Downloads pick the fastest server and adjust their parts to the speed.
 - Storage: Clear cache automatically, on by default, never removes progress, downloads, sign-ins or settings. Partial downloads survive Android's Clear cache.
 - Fixes: VLC seeking, skip buttons and chapters work in seconds again.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 5.9.10
 
@@ -141,7 +141,7 @@ Released 13 November 2026
 - TV: layout fixes, bigger text, a screensaver and Lite mode for low-memory devices.
 - Updates: choose where to download an update; a smaller APK for 32-bit Android.
 - Fixes: a crashed screen offers Go back, Try again and Report; requests time out instead of hanging; restarting the phone no longer crashes downloads.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 5.8.1
 
@@ -149,7 +149,7 @@ Released 10 November 2026
 
 - New-episode alerts and "Keep next episodes ready" refresh in the background and wait while the battery is low.
 - This update is required for 5.8.0.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 5.8.0
 
@@ -162,7 +162,7 @@ Released 8 November 2026
 - Torrent and SMB playback use a new built-in streaming server.
 - Library updates: VLC 3.7.7, Media3 1.11.1, a new notification library and other components.
 - Every release lists the SHA-256 of each APK in a SHA256SUMS file.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 5.7.1
 
@@ -226,7 +226,7 @@ Released 7 November 2026
 - Search puts the closest title first; watched badges and "Hide watched".
 - Torrents open in external players such as VLC and MX Player.
 - The 32-bit ARM torrent engine works.
-- Security features updated.
+- Security fixes and improvements.
 
 ## 5.4.0
 

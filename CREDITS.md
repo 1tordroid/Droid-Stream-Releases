@@ -1,8 +1,8 @@
-# Droid Stream 6 — Credits
+# Droid Stream 6: credits
 
-## Droid Stream 6 — made by Tordroid
+## Droid Stream 6, made by Tordroid
 
-Droid Stream 6 is written from scratch by Tordroid. Every screen, every feature and all of the app's own code is Tordroid's original work — nothing is copied from any other app.
+Droid Stream 6 is written from scratch by Tordroid. Every screen, every feature and all of the app's own code is Tordroid's original work. Nothing is copied from any other app.
 
 © 2026 Tordroid. All rights reserved.
 Website: https://droidstream.tordroid.com · Official GitHub page: https://github.com/1tordroid/Droid-Stream-Releases
@@ -14,9 +14,11 @@ Like nearly every app, Droid Stream uses a few trusted open-source building bloc
 - **Video and audio:** Media3 (ExoPlayer) · libVLC · FFmpeg · libass, FriBidi, FreeType, HarfBuzz · LAME
 - **Torrents:** libtorrent · libtorrent4j · OpenSSL · Boost
 - **Android toolkit:** Kotlin · Jetpack Compose · AndroidX · Room · DataStore · Navigation · Koin
-- **Networking and files:** OkHttp · Okio · smbj
+- **Networking and files:** OkHttp · Okio · smbj · Apache Commons · jsoup · libarchive
 - **Images and scripts:** Coil · QuickJS
-- **Other:** Guava · Bouncy Castle · Google Cast SDK
+- **Voice search:** Vosk · Kaldi · OpenFst · OpenBLAS
+- **VPN and unblocking:** WireGuard · ByeDPI · usque and quic-go (for Cloudflare WARP)
+- **Other:** ZXing · Guava · Bouncy Castle · Google Cast SDK
 
 In the app, each name opens its licence and its project link. The LGPL parts (libVLC, FFmpeg, LAME, FriBidi) also offer their own source code.
 
@@ -27,7 +29,7 @@ In the app, each name opens its licence and its project link. The LGPL parts (li
 - Droid Stream uses Trakt but is not endorsed or certified by Trakt.
 - Simkl · TVmaze (data licensed CC BY-SA) · OpenSubtitles · SponsorBlock (segment data licensed CC BY-NC-SA; the feature is off by default)
 - JioTV: Not affiliated with Jio.
-- PikPak (cloud downloads) · Tordroid Plus — Tordroid's own family cloud portal (plus.tordroid.com)
+- PikPak (cloud downloads) · Tordroid Plus, Tordroid's own family cloud portal (plus.tordroid.com)
 
 ## Works with (not affiliated)
 
@@ -40,5 +42,5 @@ App names are used only to identify them. Droid Stream is not affiliated with an
 The app shows the full licence text of every open-source package it ships (Settings › About › Credits › Open-source licences).
 
 ---
-Droid Stream 6 is coming soon. This list may still change before release.
+This list is for Droid Stream 6.1.0 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
 

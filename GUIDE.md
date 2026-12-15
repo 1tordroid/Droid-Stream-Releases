@@ -43,6 +43,8 @@ Tap the mic in any search box. The first time, download the English or Hindi spe
 
 ## 7. Something doesn't play?
 
+Known in 6.1.0: some JioTV channels can stutter or freeze, and links that start with rtsp:// or rtmp:// may not play yet.
+
 The player tells you why, with a short error code. Tap "Copy details" or "Send report" and reach us on [Telegram](https://t.me/Tordroid_admin) or in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/issues).
 
 Droid Stream does not host or provide any content. You add every source yourself and are responsible for using it lawfully.
