@@ -75,7 +75,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
 <p align="center">
-  <img src="assets/screens/06-live-tv-tabs.webp" width="200" alt="Live TV with the Edit tabs sheet open">
+  <img src="assets/screens/15-live-radio.webp" width="200" alt="Live Radio: stations of your country in Live TV, with the Radio tab chosen">
   <img src="assets/screens/07-live-tv-india.webp" width="200" alt="Live TV: Indian channels with group, language and quality filters">
   <img src="assets/screens/08-tv-guide-today.webp" width="200" alt="TV guide for today with the current time marked">
   <img src="assets/screens/14-downloads.webp" width="200" alt="Downloads with type and source filters">
@@ -84,7 +84,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
   <img src="assets/screens/13-voice-search.webp" width="200" alt="Voice search settings with English and Hindi speech packs">
   <img src="assets/screens/11-browser-settings.webp" width="200" alt="Browser settings: dark pages, secure connections, ad and tracker blocker">
 </p>
-<p align="center"><sub>Live TV tabs · Downloads · Cloud drives · Your own VPN or proxy · Offline voice search · Browser settings. Screenshots from 6.1.0.</sub></p>
+<p align="center"><sub>Live Radio · Downloads · Cloud drives · Your own VPN or proxy · Offline voice search · Browser settings. Real screenshots from the app.</sub></p>
 
 ## Droid Stream TV
 
