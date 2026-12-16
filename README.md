@@ -113,7 +113,7 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 ## Version history
 
-Every version with its date and what was new, improved and fixed. Only the newest version can be downloaded.
+Every version with its date and what was new, improved and fixed.
 
 | Version | Released |
 |---|---|
