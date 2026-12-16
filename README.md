@@ -57,7 +57,7 @@ The newest TV version is 6.0.2.
 
 **Good to know:** some live channels need a few seconds to settle when they start. YouTube downloads come in up to 1080p, with the original audio. Connect Trakt with your own free Trakt app in Settings > Personal keys & accounts.
 
-Full list: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
+All versions since 5.3.3: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
 
 ## Droid Stream (Smartphones & Tablets)
 
@@ -110,6 +110,32 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 - **For ages 13 and up.** Droid Stream is for people aged 13 or older. A child under 13 may use it only on a kids profile that a parent or guardian sets up.
 - **Setting a PIN.** On the Who's watching? screen, tap Manage profiles, open your profile, tap Set PIN and choose 4 digits. Then add a profile for your child and turn on Kids profile.
 - **About third-party sources.** Droid Stream hosts no media and provides no add-ons. Sources are made by other people, and their age labels can be missing or wrong; a title with no rating is shown. Add sources from your own profile, check what they offer, and mark anything adult as 18+.
+
+## Version history
+
+Every version with its date and what was new, improved and fixed. Only the newest version can be downloaded.
+
+| Version | Released |
+|---|---|
+| [6.1.1](./CHANGELOG.md#611) | 16 December 2026 |
+| [6.1.0](./CHANGELOG.md#610) | 15 December 2026 |
+| [6.0.2](./CHANGELOG.md#602) | 9 December 2026 |
+| [6.0.1](./CHANGELOG.md#601) | 8 December 2026 |
+| [6.0.0](./CHANGELOG.md#600) | 7 December 2026 |
+| [5.9.12](./CHANGELOG.md#5912) | 16 November 2026 |
+| [5.9.11](./CHANGELOG.md#5911) | 14 November 2026 |
+| [5.9.10](./CHANGELOG.md#5910) | 13 November 2026 |
+| [5.9.9](./CHANGELOG.md#599) | 13 November 2026 |
+| [5.8.1](./CHANGELOG.md#581) | 10 November 2026 |
+| [5.8.0](./CHANGELOG.md#580) | 8 November 2026 |
+| [5.7.1](./CHANGELOG.md#571) | 7 November 2026 |
+| [5.7.0](./CHANGELOG.md#570) | 7 November 2026 |
+| [5.6.1](./CHANGELOG.md#561) | 7 November 2026 |
+| [5.6.0](./CHANGELOG.md#560) | 7 November 2026 |
+| [5.5.0](./CHANGELOG.md#550) | 7 November 2026 |
+| [5.4.0](./CHANGELOG.md#540) | 6 November 2026 |
+| [5.3.4](./CHANGELOG.md#534) | 6 November 2026 |
+| [5.3.3](./CHANGELOG.md#533) | 6 November 2026 |
 
 ## Is this download genuine?
 
