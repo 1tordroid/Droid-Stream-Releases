@@ -75,6 +75,8 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 <p align="center">
   <img src="assets/screens/06-live-tv-tabs.webp" width="200" alt="Live TV with the Edit tabs sheet open">
+  <img src="assets/screens/07-live-tv-india.webp" width="200" alt="Live TV: Indian channels with group, language and quality filters">
+  <img src="assets/screens/08-tv-guide-today.webp" width="200" alt="TV guide for today with the current time marked">
   <img src="assets/screens/14-downloads.webp" width="200" alt="Downloads with type and source filters">
   <img src="assets/screens/09-cloud-drives-sheet.webp" width="200" alt="Connect a cloud drive: Google Drive, OneDrive or Dropbox">
   <img src="assets/screens/12-own-vpn-proxy.webp" width="200" alt="Your own VPN and proxy page">
