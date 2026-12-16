@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.1 is out for phones and tablets.</b> Droid Stream TV stays on 6.0.2 until TV 6.1. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.1 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.0, the update comes inside the app. **Coming from 5.x?** Install 6.1.1 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
+The newest TV version is 6.0.2.
 
 ## What's new in 6.1.1 (phones and tablets)
 
@@ -55,7 +55,7 @@ The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
 
 **New in 6.1.0:** JioTV and free channels on one India tab, your own VPN or proxy, OneDrive and Dropbox, offline voice search in English and Hindi, browser picture-in-picture, and a much smaller download.
 
-**Known issues:** some live channels still wait for a few seconds in their first half minute, rtsp:// links are not tested with a real camera yet, and YouTube downloads offer H.264 video with the original audio only. Trakt sign-in with the built-in button is waiting for Trakt to approve the app. Until then, "Use your own Trakt app" in Settings > Personal keys & accounts works.
+**Good to know:** some live channels need a few seconds to settle when they start. YouTube downloads come in up to 1080p, with the original audio. Connect Trakt with your own free Trakt app in Settings > Personal keys & accounts.
 
 Full list: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
 

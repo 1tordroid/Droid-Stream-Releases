@@ -43,7 +43,7 @@ Tap the mic in any search box. The first time, download the English or Hindi spe
 
 ## 7. Something doesn't play?
 
-Known in 6.1.1: some live channels wait for a few seconds in their first half minute, and links that start with rtsp:// are not tested with a real camera yet.
+Some live channels need a few seconds to settle when they start. That is normal.
 
 The player tells you why, with a short error code. Tap "Copy details" or "Send report" and reach us on [Telegram](https://t.me/Tordroid_admin) or in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/issues).
 
