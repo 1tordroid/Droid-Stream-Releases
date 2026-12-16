@@ -29,6 +29,7 @@ In the app, each name opens its licence and its project link. The LGPL parts (li
 - Ratings data from the OMDb API (omdbapi.com), licensed CC BY-NC 4.0. IMDb, Rotten Tomatoes and Metacritic are trademarks of their owners. Not affiliated.
 - Droid Stream uses Trakt but is not endorsed or certified by Trakt.
 - Simkl · TVmaze (data licensed CC BY-SA) · OpenSubtitles
+- Radio stations: Radio Browser (radio-browser.info), a community directory
 - JioTV: Not affiliated with Jio.
 - PikPak (cloud downloads) · Tordroid Plus, Tordroid's own family cloud portal (plus.tordroid.com)
 
@@ -43,5 +44,5 @@ App names are used only to identify them. Droid Stream is not affiliated with an
 The app shows the full licence text of every open-source package it ships (Settings › About › Credits › Open-source licences).
 
 ---
-This list is for Droid Stream 6.1.0 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
+This list is for Droid Stream 6.1.1 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
 

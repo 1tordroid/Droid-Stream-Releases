@@ -3,6 +3,40 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## 6.1.1
+
+Released 16 December 2026
+
+For phones and tablets. Droid Stream TV stays on 6.0.2 until its next version.
+
+### New
+
+- Live Radio: a Radio tab in Live TV with the stations of your country, the most played first. Tap the tab again to pick any other country. Radio keeps playing after you leave the player and with the screen off.
+- Ends at: the player shows the clock time when the video finishes, also at other speeds.
+- Only my languages: one switch in the Subtitles tab hides subtitles in languages you do not use.
+- Counts as watched at: choose the point where a video is marked watched, from 70 to 95%.
+- Any: quality and audio language in Stream preferences have an "Any" choice.
+
+### Improved
+
+- Live TV opens live: channels that can be rewound used to open up to several minutes late.
+- JioTV plays on: channels that stopped for a moment every two to three minutes no longer do.
+- A live channel that sends its video late waits once for a few seconds, in place of several short pauses.
+- Less battery: Home no longer redraws all the time while a notice is unread.
+- Shuffle and Random episode move on after 15 seconds without a stream, and always tell you how the search ended.
+- Kids profiles: switching profile closes the open video, also in the floating window, and its progress stays with the profile that opened it.
+- Personal keys: paste a sign-in link from your email, zoom with two fingers, or open the Desktop site.
+- The in-app browser's close button is always there, and "Files and cloud drives" is always on the Library page.
+- An add-on or plugin that is gone for good now says so.
+
+### Fixed
+
+- Live links that start with rtmp:// play, also the second time. A link that cannot play says why.
+- Radio stations that ended in a format error now play.
+- The speed badge no longer calls a fast server "Slow" while it plays.
+- A split archive with a missing part names the part that is missing.
+- Security and stability improvements.
+
 ## 6.1.0
 
 Released 15 December 2026

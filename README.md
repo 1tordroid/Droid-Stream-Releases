@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.0 is out for phones and tablets.</b> Droid Stream TV stays on 6.0.2 until TV 6.1. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.1 is out for phones and tablets.</b> Droid Stream TV stays on 6.0.2 until TV 6.1. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,23 +38,24 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.0 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.0, the update comes inside the app. **Coming from 5.x?** Install 6.1.1 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The TV files in the table are Droid Stream TV 6.0.2 until TV 6.1 is released.
 
-## What's new in 6.1.0 (phones and tablets)
+## What's new in 6.1.1 (phones and tablets)
 
-- **India + Jio on one Live TV tab:** with India as your country, the India tab also shows your signed-in JioTV channels. A channel found in several places becomes one row and plays whichever copy starts fastest.
-- **Tidier Live TV tabs:** Favourites, Recent, your country and All playlists.
-- **Your own VPN or proxy:** add a WireGuard config or a proxy and choose what uses it. Geo-blocked channels show under "Needs a VPN" instead of disappearing.
-- **Live TV looks after itself:** background list updates, a "Currently dead" list with reasons and Retry, and TV guides for many more countries.
-- **Cloud drives:** OneDrive and Dropbox join Google Drive.
-- **Offline voice search** in English and Hindi, in every search box.
-- **Browser picture-in-picture,** shareable download links and subtitle sync by picking a line.
-- **Plex:** smaller copies made by your Plex server, and a Plex Home user per profile.
-- A much smaller download, many fixes, and security and stability improvements.
+- **Live Radio:** stations from any country in Live TV, playing on in the background and with the screen off.
+- **Live TV opens live,** and JioTV channels no longer stop for a moment every few minutes.
+- **Less battery:** Home no longer redraws all the time while a notice is unread.
+- **Player:** see when the video ends, hide subtitles in languages you do not use, and choose when a video counts as watched.
+- **Shuffle** moves on quickly and always tells you how the search ended.
+- **Kids profiles:** switching profile closes the open video and keeps its progress separate.
+- **More plays:** rtmp:// links and more radio stations.
+- Many fixes, and security and stability improvements.
 
-**Known issues:** some JioTV channels can stutter or freeze, rtsp:// and rtmp:// links may not play yet, and YouTube downloads offer H.264 video with the original audio only. Trakt sign-in with the built-in button is waiting for Trakt to approve the app. Until then, "Use your own Trakt app" in Settings > Personal keys & accounts works.
+**New in 6.1.0:** JioTV and free channels on one India tab, your own VPN or proxy, OneDrive and Dropbox, offline voice search in English and Hindi, browser picture-in-picture, and a much smaller download.
+
+**Known issues:** some live channels still wait for a few seconds in their first half minute, rtsp:// links are not tested with a real camera yet, and YouTube downloads offer H.264 video with the original audio only. Trakt sign-in with the built-in button is waiting for Trakt to approve the app. Until then, "Use your own Trakt app" in Settings > Personal keys & accounts works.
 
 Full list: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)
 
@@ -66,7 +67,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 - **Home and search** across all your sources at once, with filters by region and genre and offline voice search in English and Hindi.
 - **Player** with VLC as a second engine, subtitles from OpenSubtitles with sync by line, and video rescue: when a video won't play, another player takes over by itself. If nothing works, it tells you why.
-- **Live TV** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for geo-blocked channels.
+- **Live TV and radio** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for geo-blocked channels.
 - **Downloads and torrents** in one manager: play while downloading, magnet links and .torrent files.
 - **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive and Dropbox.
 - **Your own servers:** Jellyfin, Emby, Plex, WebDAV, SMB, with their collections on Home.
@@ -105,7 +106,7 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 ## Safety for families
 
 - **Kids profiles need a parental PIN.** Before you can make a kids profile, put a PIN on your own profile. That PIN keeps children from switching back to it.
-- **18+ is filtered on kids profiles.** Home, search and Live TV leave out titles and sources marked 18+, titles rated above 12 and adult groups. Torrents, Settings and sign-ins are closed there. Stop any playing video and clear its notifications before you switch to a kids profile: in 6.1.0 a video left open stays open and can appear in Continue watching. You can mark any source as 18+ yourself. Taking the mark off needs the PIN.
+- **18+ is filtered on kids profiles.** Home, search and Live TV leave out titles and sources marked 18+, titles rated above 12 and adult groups. Torrents, Settings and sign-ins are closed there. Switching to a kids profile closes the open video. Most sources send no age rating in their lists, so some titles for older viewers can still appear. You can mark any source as 18+ yourself. Taking the mark off needs the PIN.
 - **For ages 13 and up.** Droid Stream is for people aged 13 or older. A child under 13 may use it only on a kids profile that a parent or guardian sets up.
 - **Setting a PIN.** On the Who's watching? screen, tap Manage profiles, open your profile, tap Set PIN and choose 4 digits. Then add a profile for your child and turn on Kids profile.
 - **About third-party sources.** Droid Stream hosts no media and provides no add-ons. Sources are made by other people, and their age labels can be missing or wrong; a title with no rating is shown. Add sources from your own profile, check what they offer, and mark anything adult as 18+.

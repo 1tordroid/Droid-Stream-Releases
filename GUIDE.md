@@ -1,6 +1,6 @@
 # Droid Stream guide
 
-A short guide for Droid Stream (Smartphones & Tablets) 6.1.0. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
+A short guide for Droid Stream (Smartphones & Tablets) 6.1.1. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
 
 ## 1. Pick the right file
 
@@ -16,7 +16,7 @@ Choose by the Android your device runs, not by its CPU: a 64-bit CPU can still r
 
 - **New install:** download the APK from [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), open it and allow installing from your browser or file manager when Android asks.
 - **On 6.0.x:** the update comes inside the app. Tap Update when it shows.
-- **Coming from 5.x:** install 6.1.0 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+- **Coming from 5.x:** install 6.1.1 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 - You will be asked to accept the updated Terms once.
 
 Want to check your download first? See [VERIFY.md](./VERIFY.md).
@@ -43,7 +43,7 @@ Tap the mic in any search box. The first time, download the English or Hindi spe
 
 ## 7. Something doesn't play?
 
-Known in 6.1.0: some JioTV channels can stutter or freeze, and links that start with rtsp:// or rtmp:// may not play yet.
+Known in 6.1.1: some live channels wait for a few seconds in their first half minute, and links that start with rtsp:// are not tested with a real camera yet.
 
 The player tells you why, with a short error code. Tap "Copy details" or "Send report" and reach us on [Telegram](https://t.me/Tordroid_admin) or in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/issues).
 
