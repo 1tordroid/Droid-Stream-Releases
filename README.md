@@ -113,29 +113,33 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 ## Version history
 
-Every version with its date and what was new, improved and fixed.
+19 versions since November 2026, and counting.
 
-| Version | Released |
-|---|---|
-| [6.1.1](./CHANGELOG.md#611) | 16 December 2026 |
-| [6.1.0](./CHANGELOG.md#610) | 15 December 2026 |
-| [6.0.2](./CHANGELOG.md#602) | 9 December 2026 |
-| [6.0.1](./CHANGELOG.md#601) | 8 December 2026 |
-| [6.0.0](./CHANGELOG.md#600) | 7 December 2026 |
-| [5.9.12](./CHANGELOG.md#5912) | 16 November 2026 |
-| [5.9.11](./CHANGELOG.md#5911) | 14 November 2026 |
-| [5.9.10](./CHANGELOG.md#5910) | 13 November 2026 |
-| [5.9.9](./CHANGELOG.md#599) | 13 November 2026 |
-| [5.8.1](./CHANGELOG.md#581) | 10 November 2026 |
-| [5.8.0](./CHANGELOG.md#580) | 8 November 2026 |
-| [5.7.1](./CHANGELOG.md#571) | 7 November 2026 |
-| [5.7.0](./CHANGELOG.md#570) | 7 November 2026 |
-| [5.6.1](./CHANGELOG.md#561) | 7 November 2026 |
-| [5.6.0](./CHANGELOG.md#560) | 7 November 2026 |
-| [5.5.0](./CHANGELOG.md#550) | 7 November 2026 |
-| [5.4.0](./CHANGELOG.md#540) | 6 November 2026 |
-| [5.3.4](./CHANGELOG.md#534) | 6 November 2026 |
-| [5.3.3](./CHANGELOG.md#533) | 6 November 2026 |
+- [**6.1.1**](./CHANGELOG.md#611) · Live Radio, smoother live TV, less battery
+- [**6.1.0**](./CHANGELOG.md#610) · Your own VPN, cloud drives, offline voice search
+- [**6.0.2**](./CHANGELOG.md#602) · First TV app, pair your phone with the TV
+
+<details>
+<summary>Older versions</summary>
+
+- [**6.0.1**](./CHANGELOG.md#601) · Safer streams, better video rescue
+- [**6.0.0**](./CHANGELOG.md#600) · A completely new app
+- [**5.9.12**](./CHANGELOG.md#5912) · Faster start, new subtitle menu
+- [**5.9.11**](./CHANGELOG.md#5911) · All sources on one Home
+- [**5.9.10**](./CHANGELOG.md#5910) · Updates download in the background
+- [**5.9.9**](./CHANGELOG.md#599) · A new Home with filters and tabs
+- [**5.8.1**](./CHANGELOG.md#581) · New episode alerts
+- [**5.8.0**](./CHANGELOG.md#580) · Live TV no longer freezes
+- [**5.7.1**](./CHANGELOG.md#571) · Torrent engine update
+- [**5.7.0**](./CHANGELOG.md#570) · TV guide, night mode, season downloads
+- [**5.6.1**](./CHANGELOG.md#561) · Watch torrents online
+- [**5.6.0**](./CHANGELOG.md#560) · Skip intro, Trakt and Simkl
+- [**5.5.0**](./CHANGELOG.md#550) · Live TV and a poster library
+- [**5.4.0**](./CHANGELOG.md#540) · Smaller app
+- [**5.3.4**](./CHANGELOG.md#534) · Torrents, debrid and home servers
+- [**5.3.3**](./CHANGELOG.md#533) · Cloud files in Library
+
+</details>
 
 ## Is this download genuine?
 
