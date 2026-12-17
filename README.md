@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.1 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.2 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,20 +38,21 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x and 6.1.0, the update comes inside the app. **Coming from 5.x?** Install 6.1.1 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.2 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The newest TV version is 6.0.2.
 
-## What's new in 6.1.1 (phones and tablets)
+## What's new in 6.1.2 (phones and tablets)
 
-- **Live Radio:** stations from any country in Live TV, playing on in the background and with the screen off.
-- **Live TV opens live,** and JioTV channels no longer stop for a moment every few minutes.
-- **Less battery:** Home no longer redraws all the time while a notice is unread.
-- **Player:** see when the video ends, hide subtitles in languages you do not use, and choose when a video counts as watched.
-- **Shuffle** moves on quickly and always tells you how the search ended.
-- **Kids profiles:** switching profile closes the open video and keeps its progress separate.
-- **More plays:** rtmp:// links and more radio stations.
-- Many fixes, and security and stability improvements.
+- **See all on the Home row,** and one genre row from all your sources together.
+- **Download torrents too:** torrent results have a Download button, and the finished file lands in Downloads.
+- **Big M3U playlists:** no 40 MB limit. Add playlist tells you what loads well on your phone. The button is now "Add M3U / Xtream", and an M3U link pasted on the Sources page opens it.
+- **Kids profiles:** their own Home rows (Family movies, Animation movies, Family shows) and a safer search.
+- **18+ titles stay private:** out of Continue watching, Trakt and Simkl, unless you switch it on.
+- **Live Radio button** in the menu, cloud drive sign-in at the top of Library, and fast servers first.
+- Fixes, and security and stability improvements.
+
+**New in 6.1.1:** Live Radio, Live TV that opens live, less battery use, and when a video ends in the player.
 
 **New in 6.1.0:** JioTV and free channels on one India tab, your own VPN or proxy, OneDrive and Dropbox, offline voice search in English and Hindi, browser picture-in-picture, and a much smaller download.
 
@@ -113,8 +114,9 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 ## Version history
 
-19 versions since November 2026, and counting.
+20 versions since November 2026, and counting.
 
+- [**6.1.2**](./CHANGELOG.md#612) · Download torrents, big M3U lists, kids rows
 - [**6.1.1**](./CHANGELOG.md#611) · Live Radio, smoother live TV, less battery
 - [**6.1.0**](./CHANGELOG.md#610) · Your own VPN, cloud drives, offline voice search
 - [**6.0.2**](./CHANGELOG.md#602) · First TV app, pair your phone with the TV

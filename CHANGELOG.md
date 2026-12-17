@@ -3,6 +3,43 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## 6.1.2
+
+Released 17 December 2026
+
+For phones and tablets. Droid Stream TV stays on 6.0.2 until its next version.
+
+### New
+- **See all on the Home row:** every movie of your selected sources on one page. More load as you scroll.
+- **Genres from all your sources:** choose Horror, Comedy or another genre and one row shows it from your add-ons, plugins and providers together, with See all.
+- **Live Radio button:** Live Radio has its own button under Live TV in the menu.
+- **Cloud drives are easy to find:** the sign-in buttons for Google Drive, OneDrive and Dropbox are now at the top of Library.
+- **Download torrents too:** torrent results have a Download button, on title pages and in Find streams. The finished file lands in Downloads.
+- **Kids Home with real kids rows:** Family movies, Animation movies and Family shows.
+- **18+ titles stay private:** they stay out of Continue watching, Trakt and Simkl. Turn on "Save 18+ titles in history" in Player settings to keep them.
+
+### Improved
+- **Fast servers first:** servers measured as Fast come first, the best quality of them on top. Then servers not checked yet, Slow ones, and those with no answer.
+- **One Home row:** the row with the pencil is now "Home · From your selected sources". The second row with the same films is gone.
+- **A steady Home:** the banner and the Home row keep their place while they load, so the page no longer jumps on a slow connection.
+- Live TV always opens on TV channels, and Live Radio on stations.
+- **Big M3U playlists:** the 40 MB limit is gone. Add playlist tells you how big a list loads well on your phone, and you can still add a bigger one.
+- **M3U is easy to find:** the Live TV button is now "Add M3U / Xtream", and an M3U or Xtream link pasted on the Sources page opens Add playlist.
+- **Safer kids search and Home:** titles without an age rating are judged by their genres first.
+
+### Fixed
+- Rows of add-ons that offer a genre choice show all their titles. They used to show only the first genre.
+- A pasted M3U link was read as an add-on and could not be added.
+- Settings search finds "Hidden titles", the list where you bring back titles you marked Not interested.
+- Security and stability improvements.
+
+### Good to know
+- Some live channels need a few seconds to settle when they start.
+- YouTube downloads come in up to 1080p, with the original audio.
+- Kids profiles: many sources send no age rating, so the app goes by genre. Have a look at what your child can see.
+- Trakt: connect it with your own free Trakt app in Settings > Personal keys & accounts.
+- The TV app has its own releases. Its newest version is 6.0.2.
+
 ## 6.1.1
 
 Released 16 December 2026
