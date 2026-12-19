@@ -1,6 +1,6 @@
 # Droid Stream features
 
-Droid Stream (Smartphones & Tablets) 6.1.3. Android 9 or newer.
+Droid Stream (Smartphones & Tablets) 6.1.4. Android 9 or newer.
 
 Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you.
 
@@ -47,6 +47,7 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - TorBox, Real-Debrid, AllDebrid, Premiumize, Offcloud, Debrid-Link and PikPak.
 - Your own Google Drive, OneDrive and Dropbox.
 - Jellyfin, Emby, Plex, WebDAV, SMB and device folders as poster libraries. Plex smaller copies made by your server, and a Plex Home user per profile.
+- Each library opens as its own Home with rows, "From WebDAV / PikPak / Jellyfin" rows on the main Home, a folder prompt right after adding WebDAV or PikPak, and a pencil to switch saved accounts.
 
 ## Accounts and sync
 

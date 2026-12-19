@@ -3,6 +3,38 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## 6.1.4
+
+Released 19 December 2026
+
+For phones and tablets. Droid Stream TV stays on 6.0.2 until its next version.
+
+### New
+- **Your libraries as Home:** each source (WebDAV, PikPak, Jellyfin, Plex, Emby, SMB, cloud drives) opens with its own rows: Continue watching, Recently added, Movies, Shows and genres.
+- **From your libraries on Home:** rows like "From WebDAV", "From PikPak" and "From Jellyfin" (switch them off in Home settings).
+- **Switch accounts:** the account in use shows at the top of a library, with a pencil to switch. Your other saved accounts are kept.
+- **PikPak folders:** pick a folder and view all media in it as your PikPak library.
+- **Choose your library folder:** right after you add WebDAV or sign in to PikPak, the app asks which folder to use. "Not now" keeps the whole account.
+- **Filter button on Home:** always in the top bar, so languages, countries, types and sources are one tap away. It left the ☰ menu.
+- **Explore in your language:** an Any chip, pick two or three languages together, chips that follow your region, and More for every language.
+- **Played last:** reopen a show from Continue watching and the server you played last is shown first, so one tap resumes it.
+- **VLC and MX Player** can play streams that need the app's own connection.
+
+### Improved
+- **A calmer top bar:** on phones the mic lives in Search, and the notices bell sits last.
+- **Player buttons** keep a visible circle next to narrow videos, and the top row never hides a button.
+- **Live channels** start closer to live.
+- **Sources that don't answer** get Hide next to Retry at the bottom of Home.
+- **A clearer message** when an add-on or provider stream points to a device on your home network.
+- **Downloads** say "All" instead of "Any" for language and quality, with a note on which downloads keep every track.
+
+### Fixed
+- Videos opened from a link no longer appear in Continue watching, where they could not be opened again. They still keep their place.
+- A Continue watching title that will not open now offers "Search for" its name instead of a dead end.
+- Coming back to the app no longer blanks every row on Home and loads it all again. Within a minute nothing reloads; after that Home refreshes quietly behind what you see.
+- A server app running on the same phone can be added with its plain http address.
+- Security and stability improvements.
+
 ## 6.1.3
 
 Released 19 December 2026

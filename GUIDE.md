@@ -1,6 +1,6 @@
 # Droid Stream guide
 
-A short guide for Droid Stream (Smartphones & Tablets) 6.1.3. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
+A short guide for Droid Stream (Smartphones & Tablets) 6.1.4. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
 
 ## 1. Pick the right file
 
@@ -16,7 +16,7 @@ Choose by the Android your device runs, not by its CPU: a 64-bit CPU can still r
 
 - **New install:** download the APK from [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), open it and allow installing from your browser or file manager when Android asks.
 - **On 6.0.x:** the update comes inside the app. Tap Update when it shows.
-- **Coming from 5.x:** install 6.1.3 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+- **Coming from 5.x:** install 6.1.4 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 - You will be asked to accept the updated Terms once.
 
 Want to check your download first? See [VERIFY.md](./VERIFY.md).
