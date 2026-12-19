@@ -1,6 +1,6 @@
 # Droid Stream features
 
-Droid Stream (Smartphones & Tablets) 6.1.2. Android 9 or newer.
+Droid Stream (Smartphones & Tablets) 6.1.3. Android 9 or newer.
 
 Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you.
 
@@ -19,17 +19,17 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - Subtitles from OpenSubtitles, a subtitle style page, and sync by picking the line you just heard.
 - "Ends at" shows when the video finishes, and you choose when a video counts as watched (70 to 95%).
 - "Only my languages" hides subtitles in languages you do not use.
-- Skip intro and credits (AniSkip and others), Match frame rate, audio delay, picture-in-picture.
+- Skip intro and credits (AniSkip and others), Match frame rate, audio delay, picture-in-picture, and a Rotate button; portrait videos open upright.
 - Casting to Chromecast and Google TV, also from Android's media output switcher (Android 13+).
 - When something won't play, the player says why in plain words, with "Copy details" and "Send report".
 
 ## Live TV
 
-- Your M3U playlists and Xtream accounts (with their movies and series), and free channels by country.
+- Your M3U playlists and Xtream accounts (with their movies and series), YouTube videos and live channels inside M3U lists, and free channels by country.
 - Tabs for Favourites, Recent, your country and All playlists.
 - India: free channels and your signed-in JioTV account on one tab. Each channel plays from the source that starts fastest.
 - Your own VPN or proxy (WireGuard config or proxy) for geo-blocked channels, with a "Needs a VPN" list.
-- Live Radio: stations of your country or any other, the most played first. Radio keeps playing in the background.
+- Live Radio: stations of your country or any other, the most played first, in a music player with the song's cover, Share song and Find song. Radio keeps playing in the background.
 - Lists update in the background. Channels that are not working move to "Currently dead", with the reason and Retry.
 - A TV guide grid with reminders, free guides for many countries, catch-up, recordings and multi-view.
 - Channel lists from your own videos, with their own guide and Shuffle.

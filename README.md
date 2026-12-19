@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.2 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.3 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,19 +38,20 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.2 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.3 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The newest TV version is 6.0.2.
 
-## What's new in 6.1.2 (phones and tablets)
+## What's new in 6.1.3 (phones and tablets)
 
-- **See all on the Home row,** and one genre row from all your sources together.
-- **Download torrents too:** torrent results have a Download button, and the finished file lands in Downloads.
-- **Big M3U playlists:** no 40 MB limit. Add playlist tells you what loads well on your phone. The button is now "Add M3U / Xtream", and an M3U link pasted on the Sources page opens it.
-- **Kids profiles:** their own Home rows (Family movies, Animation movies, Family shows) and a safer search.
-- **18+ titles stay private:** out of Continue watching, Trakt and Simkl, unless you switch it on.
-- **Live Radio button** in the menu, cloud drive sign-in at the top of Library, and fast servers first.
+- **Live Radio music player:** the song's cover, song and artist in big letters, Share song and Find song. The lock screen shows them too.
+- **YouTube in M3U playlists:** YouTube videos and live channels in your playlists play in the app.
+- **Rotate button** in the player, and portrait videos open upright.
+- **A cleaner Home** that fits large text, with minutes left on Continue watching.
+- **Play best starts a working server,** not a slow torrent, and torrent downloads bring only the video, audio and subtitles.
 - Fixes, and security and stability improvements.
+
+**New in 6.1.2:** See all on the Home row, one genre row from all your sources, torrent downloads, big M3U playlists and kids Home rows.
 
 **New in 6.1.1:** Live Radio, Live TV that opens live, less battery use, and when a video ends in the player.
 
@@ -114,8 +115,9 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 ## Version history
 
-20 versions since November 2026, and counting.
+21 versions since November 2026, and counting.
 
+- [**6.1.3**](./CHANGELOG.md#613) · Radio music player, YouTube in M3U, Rotate button
 - [**6.1.2**](./CHANGELOG.md#612) · Download torrents, big M3U lists, kids rows
 - [**6.1.1**](./CHANGELOG.md#611) · Live Radio, smoother live TV, less battery
 - [**6.1.0**](./CHANGELOG.md#610) · Your own VPN, cloud drives, offline voice search

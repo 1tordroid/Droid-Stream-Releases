@@ -19,7 +19,7 @@ Like nearly every app, Droid Stream uses a few trusted open-source building bloc
 - **Voice search:** Vosk · Kaldi · OpenFst · OpenBLAS · JNA
 - **VPN and unblocking:** WireGuard for Android · ByeDPI · usque, quic-go and connect-ip-go (for Cloudflare WARP)
 - **Other:** ZXing · Tink · Guava · Bouncy Castle · Google Cast SDK
-- **Fonts:** Inter · Space Grotesk (SIL Open Font License)
+- **Fonts:** Space Grotesk (SIL Open Font License); other text uses your phone's own font
 
 In the app, each name opens its licence and its project link. The LGPL parts (libVLC, FFmpeg, LAME, FriBidi) also offer their own source code.
 
@@ -44,5 +44,5 @@ App names are used only to identify them. Droid Stream is not affiliated with an
 The app shows the full licence text of every open-source package it ships (Settings › About › Credits › Open-source licences).
 
 ---
-This list is for Droid Stream 6.1.2 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
+This list is for Droid Stream 6.1.3 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
 

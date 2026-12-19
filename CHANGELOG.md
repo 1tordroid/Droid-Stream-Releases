@@ -3,6 +3,38 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## 6.1.3
+
+Released 19 December 2026
+
+For phones and tablets. Droid Stream TV stays on 6.0.2 until its next version.
+
+### New
+- **Live Radio music player:** the song's cover, song and artist in big letters, Share song, Find song, and the songs played before. The notification and lock screen show the song and cover too.
+- **YouTube in M3U playlists:** YouTube videos and YouTube live channels in your playlists play in the app.
+- **Rotate button:** turn a video between upright and sideways from the player. Portrait videos, for example from Instagram, open upright.
+- **Open M3U files:** opening an M3U channel list from a file manager adds it to Live TV.
+- **Internet Archive torrents:** torrent search can add Internet Archive results too.
+
+### Improved
+- **A cleaner Home:** the banner stays on the film you are touching, the bottom bar and banner buttons fit large text, Continue watching says how many minutes are left, and your own files show clean names.
+- **Your phone's own font** is used for text in the app.
+- **Play best starts a working server:** it waits a few seconds for direct servers before taking a slow torrent, and "download only" servers come after the ones that play.
+- **Cleaner torrent downloads:** only the video, audio and subtitles land in Downloads, not the site's notes and pictures.
+- **Best match** puts torrents nobody shares below shared ones.
+- **Trakt:** if Trakt says the app is still in development, the sign-in window says why and offers "Use my own Trakt app".
+- **Privacy page** names every service the app talks to and explains torrent sharing.
+
+### Fixed
+- A season pack could play a wrong episode when the episode you picked was not in it.
+- Magnet links lost plus signs in their tracker addresses.
+- A YouTube live channel that could not be read kept loading forever. It now shows an error.
+- A live channel that stops with a licence error now reloads once by itself.
+- Sign-in buttons stay in Library for drives you have not connected yet.
+- Plugins keep their series type while a plugin update waits.
+- The notice after an update shows only once.
+- Security and stability improvements.
+
 ## 6.1.2
 
 Released 17 December 2026
