@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.5 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.5 is out for phones, tablets and TVs.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is 6.0.2.
+The newest TV version is [6.1.5](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.1.5).
 
 ## What's new in 6.1.5 (phones and tablets)
 
@@ -104,6 +104,7 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 - Home, Movies, Shows, Anime, Live TV and PikPak, with your add-ons and providers.
 - Jellyfin and Emby apps can play on the TV, your own Tvheadend server for Live TV, and send to aria2.
+- Your own VPN config or proxy for channels that need another country, and subtitles you can line up by picking the line you just heard.
 - 4K playback at the video's frame rate, game controllers and your own remote keys.
 - Voice search in English, Hindi and Hinglish.
 
