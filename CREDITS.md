@@ -44,5 +44,5 @@ App names are used only to identify them. Droid Stream is not affiliated with an
 The app shows the full licence text of every open-source package it ships (Settings › About › Credits › Open-source licences).
 
 ---
-This list is for Droid Stream 6.1.4 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
+This list is for Droid Stream 6.1.5 for phones and tablets. Droid Stream TV 6.0.2 shows its own list in the app.
 

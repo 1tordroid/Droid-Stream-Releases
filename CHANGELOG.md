@@ -3,6 +3,54 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## 6.1.5
+
+Released 20 December 2026
+
+For phones and tablets. Droid Stream TV stays on 6.0.2 until its next version.
+
+### New
+- Downloads keep every audio and subtitle track in one file, so you pick the language when you play. You can also keep only the languages you choose.
+- A movie collection page: every part in release order, with watched ticks and Play next unwatched.
+- Hold a poster on Home or Search for a short preview.
+- AniList and MyAnimeList sync for anime, and Requests to your own Seerr server.
+- Play Usenet files through your own TorBox account, and stream videos stored inside TAR, RAR and 7z files.
+- Add an outside audio file to a video, in both players.
+- Interface size: make the whole app smaller or bigger.
+- Your own font files for subtitles, and audio delay remembered for each Bluetooth device, soundbar or speaker.
+- Picture enhancement in the built-in player: sharpen, or sharpen and upscale. Off by default.
+- Live TV: drag channels and groups into your own order.
+- Add-ons: a nickname for each copy, its background picture, separate orders for streams, search and Home, YouTube streams and website links, and add-on lists.
+- Providers: add or share a set of providers as a file when GitHub is blocked; providers their author removed are marked.
+- Player: the time the video will end, optional loading details, and Skip intro and Next episode in the floating window.
+- Smaller app updates that download only what changed.
+
+### Improved
+- Faster Saved list, Home "Hide watched", person pages, imports and restores, and images sized to the screen.
+- Next episode keeps the same plugin and quality.
+- Streams this phone may not play are marked, and Play best skips them.
+- Placeholder shapes instead of loading spinners, and smoother taps, page changes and lists.
+- Bigger touch areas on the title page and banners.
+- Shared video links open faster.
+- Clearer messages for the OpenSubtitles daily limit, a rejected OMDb key, a blocked Trakt sign-in, a site that looks blocked, and a plugin that runs out of memory.
+- Live Radio tries a station's other links, marks stations that do not play here, and can go through your own VPN or proxy.
+- Debrid: live AllDebrid progress, Add anyway for uncached TorBox torrents, faster Premiumize links, and the next service tried when one refuses a torrent.
+- Site checks are remembered and renewed quietly.
+- A broken page now shows an error page with Report instead of closing the app.
+- Settings search finds the new settings.
+
+### Fixed
+- Continue watching and the Home banner show clean titles instead of names like "Tears+of+Steel" or release tags.
+- Swiping a Home row back no longer opens the side menu. The menu opens from its button.
+- Korean dramas show as Series on the banner.
+- A backup restore keeps the server you played last.
+- Played last no longer lists a stream twice or swaps its badge.
+- Posters for add-on titles without an IMDb number, and real posters tried first.
+- Resuming an old download gets a fresh link when the old one expired.
+- Clear cache also empties Live TV lists and guides.
+- Tordroid Plus is no longer shown. PikPak keeps working.
+- Security and stability improvements.
+
 ## 6.1.4
 
 Released 19 December 2026

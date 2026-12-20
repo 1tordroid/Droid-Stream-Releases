@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.4 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.5 is out for phones and tablets.</b> The TV app has its own releases. Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,18 +38,20 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.4 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The newest TV version is 6.0.2.
 
-## What's new in 6.1.4 (phones and tablets)
+## What's new in 6.1.5 (phones and tablets)
 
-- **Your libraries as Home:** WebDAV, PikPak, Jellyfin, Plex, Emby, SMB and cloud drives each open with their own rows, and "From WebDAV", "From PikPak" or "From Jellyfin" rows sit on the main Home.
-- **Choose your library folder** right after adding WebDAV or PikPak, and switch saved accounts with the pencil.
-- **Filter button** always in the Home top bar, and **Explore in your language** with Any, several languages at once and More.
-- **Played last:** Continue watching shows the server you played last first.
-- **Coming back to the app** no longer reloads all of Home.
+- **Downloads keep every audio and subtitle track** in one file; pick the language when you play.
+- **Movie collection page**, hold a poster for a **preview**, and **AniList and MyAnimeList** sync.
+- **Interface size**, your own **subtitle fonts**, **picture enhancement** and **outside audio files**.
+- **Live TV channel order**, add-on **nicknames**, **providers from a file**, and **Usenet** through your own TorBox.
+- Faster lists and images, clearer messages, smaller updates.
 - Fixes, and security and stability improvements.
+
+**New in 6.1.4:** each library opens as its own Home, "From WebDAV / PikPak / Jellyfin" rows, a folder prompt, and a Filter button on Home.
 
 **New in 6.1.3:** Live Radio music player, YouTube in M3U playlists, a Rotate button in the player and a cleaner Home.
 
@@ -117,8 +119,9 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
 ## Version history
 
-22 versions since November 2026, and counting.
+23 versions since November 2026, and counting.
 
+- [**6.1.5**](./CHANGELOG.md#615) · Every track in downloads, collections, interface size
 - [**6.1.4**](./CHANGELOG.md#614) · Libraries as Home, folder prompt, Filter button
 - [**6.1.3**](./CHANGELOG.md#613) · Radio music player, YouTube in M3U, Rotate button
 - [**6.1.2**](./CHANGELOG.md#612) · Download torrents, big M3U lists, kids rows
