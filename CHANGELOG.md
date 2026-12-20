@@ -3,11 +3,40 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## TV 6.1.5
+
+Released 20 December 2026
+
+For Android TV, Google TV and Fire TV. The phone and tablet version 6.1.5 is below.
+
+### New
+- Watch channels that need another country with your own VPN config or proxy: Settings, Your own VPN and proxy. Send the config from the Droid Stream phone app, pick a file, or paste it.
+- Live TV: channels that only play in their home country are listed under "Needs a VPN" with their country.
+- Player: fix subtitle timing by picking the line you just heard.
+- The server you played last is listed first and marked "Played last", so one press of OK resumes on it.
+- Live TV: a pasted M3U or Xtream link opens Add playlist, and big playlists are allowed.
+- Home: region and genre filters open from one Filters button.
+
+### Improvements
+- Home keeps every row's titles on screen when you come back, and posters appear sooner with less data.
+- Live TV opens at the live point instead of several minutes late, and JioTV plays with fewer pauses.
+- The Home banner shows the plain title.
+- Text boxes open the on-screen keyboard only when you press OK.
+- TV guide: programme pictures show for more guides.
+
+### Fixes
+- Clean names in Continue watching and on title pages.
+- JioTV: more channels play, including ones that said "JioTV did not return a stream", and sign-in messages are clearer.
+- Remote navigation in Live TV and Settings no longer gets stuck.
+- Voice search no longer closes the app on 32-bit TVs.
+- A title page that cannot load offers "Search for" its name next to Retry.
+- Security and stability improvements.
+
 ## 6.1.5
 
 Released 20 December 2026
 
-For phones and tablets. Droid Stream TV stays on 6.0.2 until its next version.
+For phones and tablets.
 
 ### New
 - Downloads keep every audio and subtitle track in one file, so you pick the language when you play. You can also keep only the languages you choose.
