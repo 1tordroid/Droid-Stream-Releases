@@ -3,6 +3,42 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## TV 6.1.6
+
+Released 20 December 2026
+
+For Android TV, Google TV and Fire TV. A required update for older TV versions. Using TV 6.0.2 or older? It can't update itself: install 6.1.6 once by hand, over the old version.
+
+### New
+- Home is one list from all your providers, plugins and add-ons, each title once: a moving banner, Continue watching, Trending now, Live now, Because you watched, then genre rows with at least 20 titles where the catalogue has them.
+- A genre line under every tab, See all with filters, and an Anime tab with its own rows.
+- Live TV is right after Home. JioTV and free channels are listed together, by language and category, and you can choose several languages at once.
+- Servers inside the player: press Up while a film plays to change the server, subtitles or audio. If the new server doesn't play, the film goes back to the one before.
+- Free online subtitles, built in.
+- Title page: choose the quality under Play, or leave it on Auto. Servers come from every provider that has the title.
+- Torrents play on the TV itself, and go on where you stopped.
+- PikPak has its own page in the Library, with posters and rows.
+- Your own VPN or proxy works inside Droid Stream only, with one switch each.
+- Allow 18+ switch on Home, off at first.
+- + Providers in the top line, and Settings, About: Check for updates.
+
+### Improvements
+- The last Home shows at once when the app starts. Lists refresh once an hour, never when you press Back.
+- Fast providers are asked first. Slow ones no longer hold up the rest.
+- Background work stops while a film plays.
+- Search shows one list with each title once.
+- Larger small text, so it can be read from the sofa.
+
+### Fixes
+- Missing posters, rows cut at the edge and films listed twice.
+- Play no longer stays grey while a title loads.
+- Provider channels play on when their link ends.
+- Security and stability improvements.
+
+### Good to know
+- On the first start the app downloads the community provider list and sets up its providers, as in 6.1.5. That takes a while. You can remove any of them in Settings.
+- PikPak's new page and changing servers inside the player are new. Please tell us if something doesn't work.
+
 ## TV 6.1.5
 
 Released 20 December 2026

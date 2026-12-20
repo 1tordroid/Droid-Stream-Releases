@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream 6.1.5 is out for phones, tablets and TVs.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.1.6 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.1.5](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.1.5).
+The newest TV version is [6.1.6](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.1.6). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.6 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.5 (phones and tablets)
 
@@ -102,13 +102,27 @@ Website: **[droidstream.tordroid.com/tv](https://droidstream.tordroid.com/tv/)**
 
 A separate app made for the remote, for Android TV, Google TV and Fire TV.
 
-- Home, Movies, Shows, Anime, Live TV and PikPak, with your add-ons and providers.
+- One Home from all your providers and add-ons, each title once: a moving banner, Continue watching, Trending now, Live now and full genre rows.
+- Movies, Shows and Anime with their own genre lines, and the last Home at once when the app starts.
+- Live TV with JioTV and free channels, by language and category. Choose several languages at once.
+- Change the server, subtitles or audio while a film plays: press Up.
+- Torrents on the TV itself, and a PikPak page in the Library.
+- An Allow 18+ switch on Home, off at first.
 - Jellyfin and Emby apps can play on the TV, your own Tvheadend server for Live TV, and send to aria2.
 - Your own VPN config or proxy for channels that need another country, and subtitles you can line up by picking the line you just heard.
 - 4K playback at the video's frame rate, game controllers and your own remote keys.
 - Voice search in English, Hindi and Hinglish.
 
-<sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host or provide any content: you add every source yourself.</sub>
+<sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them in Settings.</sub>
+
+## More from Tordroid
+
+Two small helpers for your TV. Each works on its own, and they fit well with Droid Stream TV.
+
+- **[Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV)**: a clean home screen without ads for Android TV and Google TV. The remote's Home, YouTube, Settings and volume buttons keep working.
+- **[Tordroid Remote Mapper](https://github.com/1tordroid/Tordroid-Remote-Mapper)**: choose what a remote button opens. For example, the Xiaomi TV+ button can open Live TV in Droid Stream TV.
+
+All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Safety for families
 
@@ -116,12 +130,13 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 - **18+ is filtered on kids profiles.** Home, search and Live TV leave out titles and sources marked 18+, titles rated above 12 and adult groups. Torrents, Settings and sign-ins are closed there. Switching to a kids profile closes the open video. Most sources send no age rating in their lists, so some titles for older viewers can still appear. You can mark any source as 18+ yourself. Taking the mark off needs the PIN.
 - **For ages 13 and up.** Droid Stream is for people aged 13 or older. A child under 13 may use it only on a kids profile that a parent or guardian sets up.
 - **Setting a PIN.** On the Who's watching? screen, tap Manage profiles, open your profile, tap Set PIN and choose 4 digits. Then add a profile for your child and turn on Kids profile.
-- **About third-party sources.** Droid Stream hosts no media and provides no add-ons. Sources are made by other people, and their age labels can be missing or wrong; a title with no rating is shown. Add sources from your own profile, check what they offer, and mark anything adult as 18+.
+- **About third-party sources.** Droid Stream hosts no media. Sources are made by other people, and their age labels can be missing or wrong; a title with no rating is shown. Add sources from your own profile, check what they offer, and mark anything adult as 18+.
 
 ## Version history
 
-23 versions since November 2026, and counting.
+24 versions since November 2026, and counting.
 
+- [**TV 6.1.6**](./CHANGELOG.md#tv-616) · One Home from all providers, faster start, servers in the player
 - [**6.1.5**](./CHANGELOG.md#615) · Every track in downloads, collections, interface size
 - [**6.1.4**](./CHANGELOG.md#614) · Libraries as Home, folder prompt, Filter button
 - [**6.1.3**](./CHANGELOG.md#613) · Radio music player, YouTube in M3U, Rotate button
@@ -169,7 +184,7 @@ Report problems in [Issues](https://github.com/1tordroid/Droid-Stream-Releases/i
 ## Legal
 
 > [!IMPORTANT]
-> Droid Stream does not host, store or provide any media content. You add your own sources and are responsible for using them lawfully. It is not affiliated with any third-party service named here; all trademarks belong to their owners.
+> Droid Stream does not host, store or provide any media content. In the phone and tablet app you add your own sources; the TV app sets up the community provider list on its first start, as described above. You are responsible for using sources lawfully. It is not affiliated with any third-party service named here; all trademarks belong to their owners.
 
 [About](https://droidstream.tordroid.com/about/) · [Privacy](https://droidstream.tordroid.com/privacy/) · [Terms](https://droidstream.tordroid.com/terms/) · [Disclaimer and DMCA](https://droidstream.tordroid.com/disclaimer/) · [Credits](./CREDITS.md)
 
