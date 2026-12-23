@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.1.6 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.1.9 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.1.6](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.1.6). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.6 once by hand, over the old version. Your data stays.
+The newest TV version is [6.1.9](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.1.9). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.9 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.5 (phones and tablets)
 
@@ -105,15 +105,18 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV.
 - One Home from all your providers and add-ons, each title once: a moving banner, Continue watching, Trending now, Live now and full genre rows.
 - Movies, Shows and Anime with their own genre lines, and the last Home at once when the app starts.
 - Live TV with JioTV and free channels, by language and category. Choose several languages at once.
-- Change the server, subtitles or audio while a film plays: press Up.
-- Torrents on the TV itself, and a PikPak page in the Library.
+- One search asks all your sources together. A film's page shows its servers in one row: language, quality, size and where each comes from.
+- Change the server, subtitles or audio while a film plays: press Up. If a server fails, the next one goes on at the same place.
+- Torrents on the TV itself: up to three are tried at once, and a film goes on where you stopped for 48 hours.
+- One Library for PikPak, WebDAV, Jellyfin and Emby, each title once, with your own clips under My videos.
+- Trakt and AniList in Continue watching.
 - An Allow 18+ switch on Home, off at first.
-- Jellyfin and Emby apps can play on the TV, your own Tvheadend server for Live TV, and send to aria2.
+- Jellyfin and Emby apps can also play on the TV, your own Tvheadend server for Live TV, and send to aria2.
 - Your own VPN config or proxy for channels that need another country, and subtitles you can line up by picking the line you just heard.
 - 4K playback at the video's frame rate, game controllers and your own remote keys.
 - Voice search in English, Hindi and Hinglish.
 
-<sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them in Settings.</sub>
+<sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them under Library, Add more.</sub>
 
 ## More from Tordroid
 
@@ -134,8 +137,11 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-24 versions since November 2026, and counting.
+27 versions since November 2026, and counting.
 
+- [**TV 6.1.9**](./CHANGELOG.md#tv-619) · New look, faster torrents and PikPak, one Library for everything you own
+- [**TV 6.1.8**](./CHANGELOG.md#tv-618) · One search asks every source, next episode by itself
+- [**TV 6.1.7**](./CHANGELOG.md#tv-617) · Down no longer ends the film
 - [**TV 6.1.6**](./CHANGELOG.md#tv-616) · One Home from all providers, faster start, servers in the player
 - [**6.1.5**](./CHANGELOG.md#615) · Every track in downloads, collections, interface size
 - [**6.1.4**](./CHANGELOG.md#614) · Libraries as Home, folder prompt, Filter button

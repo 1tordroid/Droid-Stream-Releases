@@ -3,6 +3,73 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## TV 6.1.9
+
+Released 23 December 2026
+
+For Android TV, Google TV and Fire TV. Using TV 6.0.2 or older? It can't update itself: install the newest TV version once by hand, over the old version.
+
+### New
+- A new look on every page: glass bars and buttons, larger pictures, and gold only where the remote stands.
+- The page of a film or show has its servers in one row: language, quality, size and where each comes from. Under it stands a row of similar titles.
+- Every poster says in brackets where it comes from, such as (PikPak) or (Castle TV +2).
+- Library is a place of its own. Library Home shows PikPak, your WebDAV server, Jellyfin and Emby together, each title once. Each library also opens alone. Your own films stand on Home too; a switch under Library, Add more turns that off.
+- Jellyfin and Emby: sign in under Library, Add more. Jellyfin can sign in with a code instead of a password. Your place in a film goes both ways.
+- Choose which folders count for your Library. Your own clips stand under My videos. Subtitle files beside a film are offered with it.
+- Trakt and AniList: sign in under Settings, Accounts, with a code on your phone. What you watch there joins Continue watching.
+- If PikPak still has to fetch a film, the page says so and the film starts by itself when it is ready.
+- One switch for torrents from all sources, under Library, Add more.
+
+### Improvements
+- Torrents start within seconds. Up to three are tried at once and the fastest plays. The screen shows how much is here, the speed, seeders and leechers, and how many minutes are ready ahead.
+- A torrent goes on where you stopped, also after the TV was off, for 48 hours.
+- Films from PikPak load over several connections. If PikPak is too slow for a film, it goes on in a smaller version and says so.
+- Shows start in a few seconds instead of up to a minute.
+- Ready servers stand first, then the best shared torrents. The icon of a torrent shows how many people share it.
+- A server that stands still is left after 8 seconds, at the same place in the film. Without internet the film waits and goes on by itself.
+- Search puts the best known title first and understands "kgf", "scam 1992" and "dune 2021".
+- A finished episode moves Continue watching on to the next one.
+- Providers and add-ons are under Library, Add more. Removing a provider asks for a second OK.
+
+### Fixes
+- Films that come as one large file play. They stopped with "That server didn't play" before.
+- Samples of ten minutes are no longer taken for the film.
+- A few shows closed the app when their page opened, because a site listed an episode twice. They open now.
+- Shows with extras open at season 1.
+- Resume is there whether you open a film from Home or from Search.
+- Security and stability improvements.
+
+## TV 6.1.8
+
+Released 22 December 2026
+
+For Android TV, Google TV and Fire TV. Using TV 6.0.2 or older? It can't update itself: install the newest TV version once by hand, over the old version.
+
+### New
+- Every film and show is now looked for in everything you connected: providers, add-ons, plugins, PikPak and your own WebDAV server.
+- Search asks all of them together. The best match comes first, and a small typing mistake is fine.
+- Choose any episode and see its servers: rest on it and open More servers, or hold OK.
+- Next episode button. At the end of an episode the next one starts after 10 seconds.
+- If there is no server, Play uses a torrent.
+
+### Improvements
+- The fastest servers are on top. Play takes the best picture that runs smoothly.
+- If a server fails, the next one starts at the same minute.
+- Your PikPak and WebDAV folders are read by themselves.
+
+### Fixes
+- Shows opened from Home or Search find servers for every season and episode. Many found none before.
+- Search with a year, like "dune 2021", and names written together, like "spiderman", find the right titles.
+
+## TV 6.1.7
+
+Released 21 December 2026
+
+For Android TV, Google TV and Fire TV. Using TV 6.0.2 or older? It can't update itself: install the newest TV version once by hand, over the old version.
+
+### Fixes
+- Pressing Down while a film plays opens the controls. It used to end the film, for example right after the volume bar closed.
+
 ## TV 6.1.6
 
 Released 20 December 2026
