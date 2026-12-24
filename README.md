@@ -100,21 +100,35 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 Website: **[droidstream.tordroid.com/tv](https://droidstream.tordroid.com/tv/)**
 
-A separate app made for the remote, for Android TV, Google TV and Fire TV.
+A separate app made for the remote, for Android TV, Google TV and Fire TV. This is version 6.2.0, photographed on a real TV.
 
-- One Home from all your providers and add-ons, each title once: a moving banner, Continue watching, Trending now, Live now and full genre rows.
-- Movies, Shows and Anime with their own genre lines, and the last Home at once when the app starts.
-- Live TV with JioTV and free channels, by language and category. Choose several languages at once.
-- One search asks all your sources together. A film's page shows its servers in one row: language, quality, size and where each comes from.
-- Change the server, subtitles or audio while a film plays: press Up. If a server fails, the next one goes on at the same place.
-- Torrents on the TV itself: up to three are tried at once, and a film goes on where you stopped for 48 hours.
-- One Library for PikPak, WebDAV, Jellyfin and Emby, each title once, with your own clips under My videos.
-- Trakt and AniList in Continue watching.
-- An Allow 18+ switch on Home, off at first.
-- Jellyfin and Emby apps can also play on the TV, your own Tvheadend server for Live TV, and send to aria2.
-- Your own VPN config or proxy for channels that need another country, and subtitles you can line up by picking the line you just heard.
-- 4K playback at the video's frame rate, game controllers and your own remote keys.
-- Voice search in English, Hindi and Hinglish.
+<p align="center">
+  <img src="assets/screens/tv-620-film.webp" width="820" alt="The page of the film Charade: Play, clarity, languages and the servers in one row">
+</p>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screens/tv-620-live.webp" alt="Live TV: channels of India with language and category filters"><br><sub><b>Live TV</b>: channels of your country, by language and category</sub></td>
+    <td width="50%"><img src="assets/screens/tv-620-shows.webp" alt="Shows: trending and recommended series"><br><sub><b>Shows</b>: every title once, with the places it comes from</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screens/tv-620-search.webp" alt="Search results for one name, each film once with its year"><br><sub><b>Search</b>: one question to all your sources</sub></td>
+    <td><img src="assets/screens/tv-620-anime.webp" alt="Anime: trending titles and more to watch"><br><sub><b>Anime</b>: a place of its own</sub></td>
+  </tr>
+</table>
+
+### What it can do
+
+| | |
+|---|---|
+| **Find** | One Home from all your providers and add-ons. One search over all of them, with a clarity filter. Voice search with the remote. |
+| **Play** | 1080p as the standard, 4K when you choose it, at the video's own frame rate. If a server fails, the next one goes on at the same place. |
+| **Your language** | Sound in your language first, looked for while the film plays. Subtitles for every video, best match first, with your own look and timing. |
+| **Sources** | Community providers, Nuvio plugins, Stremio add-ons, and torrents from eleven sites with size, language and how many share them. |
+| **Live TV** | Free channels of your country, JioTV, your own M3U link, Tvheadend, several languages at once. |
+| **Your own files** | One Library for PikPak, WebDAV, Jellyfin and Emby, each title once, with your clips under My videos. |
+| **Goes on where you stopped** | Continue watching, with Trakt and AniList. |
+| **Small TVs** | Light mode for TVs with about 1 GB of memory. |
+| **Your way** | Your own remote keys for films and Live TV, game controllers, your own VPN config or proxy, Show 18+ off at first. |
 
 <sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them under Library, Add more.</sub>
 
