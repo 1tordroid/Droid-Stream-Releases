@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.1.9 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.2.0 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.1.9](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.1.9). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.9 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.0](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.0). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.9 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.5 (phones and tablets)
 
@@ -139,6 +139,7 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 27 versions since November 2026, and counting.
 
+- [**TV 6.2.0**](./CHANGELOG.md#tv-620) · Subtitles for every video, torrents from eleven sites, Light mode, your own country's language first
 - [**TV 6.1.9**](./CHANGELOG.md#tv-619) · New look, faster torrents and PikPak, one Library for everything you own
 - [**TV 6.1.8**](./CHANGELOG.md#tv-618) · One search asks every source, next episode by itself
 - [**TV 6.1.7**](./CHANGELOG.md#tv-617) · Down no longer ends the film

@@ -3,6 +3,66 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## TV 6.2.0
+
+Released 25 December 2026
+
+New
+- Search stands first in the line under the tabs, on Home, Movies, Shows and Anime.
+- The page of a film says which clarity is right for your TV. The clarity you choose stays for every film; the same choice is under Settings, Playback.
+- Search has a clarity filter: 4K, 1080p or 720p.
+- Subtitles for every video, wherever it comes from. They are looked for by themselves once the picture is there and stand in one list, best match first. Turning one on no longer stops the film.
+- Torrents from eleven sites stand beside the servers of a title, with the site's name, size, language and how many share them. Each site has its own switch in Library > Add more.
+- Torrentio, TorrentsDB, Comet and Meteor are there from the start.
+- More kinds of files play, among them Xvid and Motion JPEG in MOV, MPG and VOB. When a file cannot play, the app says why.
+- Show 18+ is a switch now.
+- Light mode for TVs with little memory (about 1 GB): MovieBox, Castle and HDHub4u are on from the start. If they do not have a film, the others are asked one by one. You can choose your own at the first start, and All on in Library > Add more ends it.
+- Remote keys can be chosen for Live TV, too.
+
+Improvements
+- Films from PikPak begin sooner. A picture quality that had to go down comes back when the speed allows it.
+- New films on PikPak and WebDAV join the Library by themselves. Beside Refresh stands when it was last read.
+- 1080p is the standard on every TV that shows it; 4K plays when you choose it. A film no longer starts in 480p while a sharper one plays as well. If one is ready within the first half minute, a film in less than 720p changes to it once by itself; else the list of servers offers it. When the internet is too slow, the film goes one step down at the same place.
+- When the first server shows no picture, the next one found takes over at once.
+- Play no longer goes straight back to an old torrent while websites have the film. The first that plays wins.
+- A website that answers goes before a torrent that shows no picture after a few seconds, whatever its clarity.
+- The servers of a title stand in the list as soon as their site has answered; before, a busy page showed them seconds later.
+- Before a server starts it is asked the way the player asks, so links that lead to a web page are left out and good ones are no longer taken for dead.
+- Among torrents that enough people share the sharper one starts, and a small one waits for the sites that are still searching.
+- A torrent says how many of its people are connected.
+- Provider updates arrive within hours instead of half a day. The button in Settings says what was updated.
+- A site that finds nothing for a film with its year is asked by the name alone.
+- "bahubali" finds Baahubali: single and double vowels count as the same name.
+- The same torrent from several sources is listed once.
+- Providers and the built-in add-ons are switched on and off with one press and stay in the list.
+- A site that is slow is tried another way, and the faster way is remembered.
+- All providers, add-ons and plugins are on from the start. A plugin that played other films in our tests is off, and you can switch it on.
+- A plugin that brought the wrong film three times is asked only when you press "Check slow servers too". One right film brings it back.
+- Your first language is looked for while the film plays, and the app says where it is.
+- The question whether to change to your language is smaller and leaves the picture free.
+- A new user hears films in the language of the own country first, and Live TV opens with the channels of that country. Both can be changed at any time.
+- Films that start small change to a truly sharper server.
+- Subtitles stand on the picture without a black box, white with a dark edge. Subtitle look still offers a box.
+- The buttons under a film go by themselves after a few seconds, and subtitles stand above them while they show.
+- Search by voice opens the speech window of your TV, usually Google's, so it hears the remote's microphone. Speech packs are only needed on a TV without that window.
+- More files play: WMV 9 and VC-1. More plain reasons when something is missing.
+- Search shows each film once with all its sources; films of the same name show their year or language.
+- Server names are shorter and say when the language is not known.
+
+Fixes
+- Shows of one name, such as The Office, no longer mix their servers.
+- An episode from an archive plays only when it is the right one.
+- "Looking for another server" goes as soon as there is a picture.
+- Back goes up step by step, from a page to its tab and then to Home. In Settings it closed the app before.
+- The player says why it stops instead of closing without a word.
+- A start straight on Live TV no longer shows the JioTV sign-in for a moment while you are signed in.
+- Season 1 no longer opens a later season, and daily soaps play the right episode by its number.
+- Channels of a playlist or a Tvheadend server at home play when they lie on that same server.
+- Buttons and cards stand in line with even gaps, and the gold border no longer covers the one beside it.
+- A first setup that was interrupted goes on at the next start.
+- Removed: "Fit by the sound" in Subtitle timing. It was not reliable enough.
+- Security and stability improvements.
+
 ## TV 6.1.9
 
 Released 23 December 2026
