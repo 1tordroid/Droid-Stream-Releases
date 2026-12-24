@@ -116,6 +116,15 @@ A separate app made for the remote, for Android TV, Google TV and Fire TV. This 
   </tr>
 </table>
 
+### All your sources. One smart app.
+
+Community providers, Stremio add-ons and Nuvio plugins work side by side in Droid Stream TV, together with torrents, PikPak, your own servers and Live TV.
+
+- **No doubles.** A film that five sources have is one card, and the same torrent is listed once.
+- **It learns your TV.** The app remembers which source is quick and right on your TV and asks that one earlier next time.
+- **It does not give up.** When a server stops, the next one goes on at the same place, whichever source it comes from.
+- **Your language first**, looked for across all of them while the film plays.
+
 ### What it can do
 
 | | |
