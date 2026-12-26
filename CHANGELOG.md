@@ -3,6 +3,56 @@
 Every Droid Stream release, newest first, with the day it first went out. Only the newest
 release offers APK files; every older release keeps its version, date and notes here.
 
+## TV 6.2.1
+
+Released 26 December 2026
+
+New
+- Skip intro, recap and credits. A small button appears during them; OK jumps to the end. Under Settings, Playback it can skip by itself or be turned off.
+- "Something wrong?" in the player: say what is wrong (language, film or episode, playing, picture), and the app looks for a better server at once. "It was right" takes it back.
+- At the first start the app asks for your country, two sound languages and two subtitle languages. Every country of the world brings its own language, and every language can be picked. If you update, you see the page once, filled in with your own choices. The same five choices stand at the top of Settings, Languages.
+- Light mode is on for every TV: less runs at the same time, and every function stays. The first page says so above the country; there and under Settings, Playback you can choose Standard.
+- Behind most sources you see where they come from: Nuvio, Stremio or Community.
+- Live TV: hold OK on a channel or a category to put it in front.
+- Settings, Remote keys tells how a button can open any app: with our free Remote Mapper.
+- Episode calendar: a row on Home and a page of its own show when the next episodes of the shows you follow come out. The dates are from TVmaze.
+- Styled subtitles (ASS and SSA) keep their fonts, colours and places. A switch turns that off.
+- The first trending titles as a row on the home screen of Android TV (Google TV does not show rows of apps); OK opens the title here. The switch is under Settings, TV home screen, beside the one for Continue watching.
+- Voice understands whole sentences in English, Hindi and Hinglish: "mujhe Pushpa movie chala do" or "play Pushpa" starts the film when the first find is surely the one, "ye chala do" plays the open page, and "open network settings" opens a page.
+
+Improvements
+- Holding Up or Down on the remote scrolls the rows more smoothly.
+- A provider that is new in the community list comes by itself. One you remove from now on stays away.
+- The source, the year and the language stand under a poster and no longer cover its title.
+- The app says when a language is only promised. Servers that promised the wrong one go further back, and a server known to have your language goes first.
+- Right after a sign-in to PikPak or WebDAV under Library, Add more, the app asks which folders have your films. One press uses all of them.
+- A film that starts small changes to 1080p more often: a sharper server that names no year is tried beside the film and takes over only when it is the very same film in the same language.
+- When you leave the app it stops its work and makes room for other apps. When you come back, you are where you left off.
+- Films start sooner: Play no longer waits beside a server that is ready, and what was loaded ahead is not loaded a second time.
+- "5 sites" instead of "+4" behind a torrent that several sites have.
+- Your country and languages count everywhere: Trending, every row of Home, Movies, Shows and Anime, More like this, servers, sound, subtitles and Live TV begin with them. New films and shows from your country lead Trending, wherever you are. The rest comes behind, and part of Recommended changes every day.
+- JioTV itself is asked, twice a day, which Premium channels your number has. Those you have stand among the others and come up in Live now on Home, those you do not have never do.
+- Torrents you watched stay seven days instead of two, so they go on from what is already there. They take a little more than half of the free storage at most; as the TV fills up, the oldest go first.
+- Taking a film off Continue watching deletes what was downloaded of its torrent, too, and it starts from the beginning when you play it again.
+- Voice search offers one English, with the accent of your country, and Hindi. What you downloaded can be deleted again with the same button.
+- A film you left with the Home button goes on where it was when you open the app again.
+
+Fixes
+- Search no longer mixes up films with nearly the same name.
+- With several live TV add-ons at once each channel stands once with the links of all of them, and its Hindi and Tamil versions stay apart.
+- A source's own notice ("update the app") no longer plays as the film or episode; another server takes over.
+- Every page of Settings scrolls: on Remote keys the last buttons could not be reached.
+- A live channel no longer shows a time bar or time left, which it does not have.
+- A film that is only there in a low quality says so before it starts.
+- Names of sources no longer carry little pictures.
+- Live TV: the channels everybody with a Jio number can watch stand first. Those that need a JioTV Premium subscription stand at the end under a heading of their own, each with that reason on its card, and the app says that Jio blocks them.
+- Hindi shows whose sound is wrongly marked as English start in Hindi again.
+- Search keeps films of the same name and year apart by language and poster.
+- Files with two or three episodes play for each of their episodes.
+- A torrent goes on from what is already downloaded, also when the TV or another app closed Droid Stream while it played.
+- Subtitles that set their own place no longer hide behind the player's buttons, in the film or in a file beside it.
+- Security and stability improvements.
+
 ## TV 6.2.0
 
 Released 25 December 2026

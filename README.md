@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.2.0 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.2.1 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.2.0](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.0). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.9 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.1](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.1). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.9 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.5 (phones and tablets)
 
@@ -100,43 +100,45 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 Website: **[droidstream.tordroid.com/tv](https://droidstream.tordroid.com/tv/)**
 
-A separate app made for the remote, for Android TV, Google TV and Fire TV. This is version 6.2.0, photographed on a real TV.
+A separate app made for the remote, for Android TV, Google TV and Fire TV. This is version 6.2.1, photographed on a real TV.
 
 <p align="center">
-  <img src="assets/screens/tv-620-film.webp" width="820" alt="The page of the film Charade: Play, clarity, languages and the servers in one row">
+  <img src="assets/screens/tv-621-film.webp" width="820" alt="The page of the film Charade: Play, clarity, languages and the servers in one row">
 </p>
 <table>
   <tr>
-    <td width="50%"><img src="assets/screens/tv-620-live.webp" alt="Live TV: channels of India with language and category filters"><br><sub><b>Live TV</b>: channels of your country, by language and category</sub></td>
-    <td width="50%"><img src="assets/screens/tv-620-shows.webp" alt="Shows: trending and recommended series"><br><sub><b>Shows</b>: every title once, with the places it comes from</sub></td>
+    <td width="50%"><img src="assets/screens/tv-621-live.webp" alt="Live TV: channels of India with language and category filters"><br><sub><b>Live TV</b>: channels of your country, by language and category</sub></td>
+    <td width="50%"><img src="assets/screens/tv-621-shows.webp" alt="Shows: trending and recommended series"><br><sub><b>Shows</b>: every title once, with the places it comes from</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/screens/tv-620-search.webp" alt="Search results for one name, each film once with its year"><br><sub><b>Search</b>: one question to all your sources</sub></td>
-    <td><img src="assets/screens/tv-620-anime.webp" alt="Anime: trending titles and more to watch"><br><sub><b>Anime</b>: a place of its own</sub></td>
+    <td><img src="assets/screens/tv-621-search.webp" alt="Search results for one name, each film once with its year"><br><sub><b>Search</b>: one question to all your sources</sub></td>
+    <td><img src="assets/screens/tv-621-anime.webp" alt="Anime: trending titles and more to watch"><br><sub><b>Anime</b>: a place of its own</sub></td>
   </tr>
 </table>
 
 ### All your sources. One smart app.
 
-Community providers, Stremio add-ons and Nuvio plugins work side by side in Droid Stream TV, together with torrents, PikPak, your own servers and Live TV.
+This is what makes Droid Stream different: community providers, Stremio add-ons and Nuvio plugins are not lists beside each other. One bridge joins them, together with torrents, PikPak, your own servers and Live TV. Search, Home, the player, subtitles and Live TV all work with every one of them.
 
 - **No doubles.** A film that five sources have is one card, and the same torrent is listed once.
 - **It learns your TV.** The app remembers which source is quick and right on your TV and asks that one earlier next time.
 - **It does not give up.** When a server stops, the next one goes on at the same place, whichever source it comes from.
-- **Your language first**, looked for across all of them while the film plays.
+- **Your language and your country first**, looked for across all of them: for films, series, subtitles and Live TV.
+- **Something wrong?** Say it in the player with one press, and the app goes to a better server and remembers it.
 
 ### What it can do
 
 | | |
 |---|---|
 | **Find** | One Home from all your providers and add-ons. One search over all of them, with a clarity filter. Voice search with the remote. |
-| **Play** | 1080p as the standard, 4K when you choose it, at the video's own frame rate. If a server fails, the next one goes on at the same place. |
+| **Play** | 1080p as the standard, 4K when you choose it, at the video's own frame rate. If a server fails, the next one goes on at the same place. Skip intro, recap and credits. |
 | **Your language** | Sound in your language first, looked for while the film plays. Subtitles for every video, best match first, with your own look and timing. |
 | **Sources** | Community providers, Nuvio plugins, Stremio add-ons, and torrents from eleven sites with size, language and how many share them. |
-| **Live TV** | Free channels of your country, JioTV, your own M3U link, Tvheadend, several languages at once. |
+| **Live TV** | Free channels of your country, JioTV with the channels that play for everybody first, your own order, your own M3U link, Tvheadend, several languages at once. |
 | **Your own files** | One Library for PikPak, WebDAV, Jellyfin and Emby, each title once, with your clips under My videos. |
 | **Goes on where you stopped** | Continue watching, with Trakt and AniList. |
-| **Small TVs** | Light mode for TVs with about 1 GB of memory. |
+| **New episodes** | A calendar of your shows, by day. |
+| **Every TV** | Light mode is on from the start: less runs at the same time, and every function stays. |
 | **Your way** | Your own remote keys for films and Live TV, game controllers, your own VPN config or proxy, Show 18+ off at first. |
 
 <sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them under Library, Add more.</sub>
@@ -160,8 +162,9 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-27 versions since November 2026, and counting.
+28 versions since November 2026, and counting.
 
+- [**TV 6.2.1**](./CHANGELOG.md#tv-621) · Skip intro, "Something wrong?", your country leads everywhere, episode calendar
 - [**TV 6.2.0**](./CHANGELOG.md#tv-620) · Subtitles for every video, torrents from eleven sites, Light mode, your own country's language first
 - [**TV 6.1.9**](./CHANGELOG.md#tv-619) · New look, faster torrents and PikPak, one Library for everything you own
 - [**TV 6.1.8**](./CHANGELOG.md#tv-618) · One search asks every source, next episode by itself
