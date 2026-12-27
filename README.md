@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/1tordroid/Droid-Stream-Releases?label=latest&color=e8b54a&style=for-the-badge"></a>
-  <img alt="Android 9+" src="https://img.shields.io/badge/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
-  <a href="https://droidstream.tordroid.com/"><img alt="Website" src="https://img.shields.io/badge/website-droidstream.tordroid.com-e8b54a?style=for-the-badge"></a>
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><img alt="Latest release" src="https://tordroid.com/b/latest-v6.1.7-e8b54a?style=for-the-badge"></a>
+  <img alt="Android 9+" src="https://tordroid.com/b/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
+  <a href="https://droidstream.tordroid.com/"><img alt="Website" src="https://tordroid.com/b/website-droidstream.tordroid.com-e8b54a?style=for-the-badge"></a>
   <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Downloads" src="https://tordroid.com/badge/droid-stream.svg"></a>
 </p>
 
