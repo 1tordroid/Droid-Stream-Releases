@@ -46,7 +46,7 @@ The newest TV version is [6.2.2](https://github.com/1tordroid/Droid-Stream-Relea
 
 - **Send links to a TV in another place** (experimental): in Settings > Connected TVs. The TV shows a code, you paste the links on a page, and the person at the TV says yes to each one. The TV needs 6.2.2 or newer.
 
-<p align="center"><img src="assets/screens/send-622.webp" width="300" alt="The real send page, empty: links, an optional message, your name and the code shown on the TV"></p>
+<p align="center"><img src="assets/screens/send-622.webp" width="820" alt="The real send page, empty: links, an optional message, your name and the code shown on the TV"></p>
 
 **New in 6.1.5:**
 
