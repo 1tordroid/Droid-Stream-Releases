@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.2.1 is out, and 6.1.5 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.2.2 is out, and 6.1.6 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,11 +38,15 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.5 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.6 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.2.1](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.1). **Using TV 6.0.2 or older?** It can't update itself: install 6.1.9 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.2](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.2). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.2 once by hand, over the old version. Your data stays.
 
-## What's new in 6.1.5 (phones and tablets)
+## What's new in 6.1.6 (phones and tablets)
+
+- **Send links to a TV in another place** (experimental): in Settings > Connected TVs. The TV shows a code, you paste the links on a page, and the person at the TV says yes to each one. The TV needs 6.2.2 or newer.
+
+**New in 6.1.5:**
 
 - **Downloads keep every audio and subtitle track** in one file; pick the language when you play.
 - **Movie collection page**, hold a poster for a **preview**, and **AniList and MyAnimeList** sync.
@@ -77,7 +81,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Downloads and torrents** in one manager: play while downloading, magnet links and .torrent files.
 - **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive and Dropbox.
 - **Your own servers:** Jellyfin, Emby, Plex, WebDAV, SMB, with their collections on Home.
-- **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone.
+- **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone. Send add-ons, playlists or videos to a TV in another place (experimental).
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
 <p align="center">
@@ -100,7 +104,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 Website: **[droidstream.tordroid.com/tv](https://droidstream.tordroid.com/tv/)**
 
-A separate app made for the remote, for Android TV, Google TV and Fire TV. This is version 6.2.1, photographed on a real TV.
+A separate app made for the remote, for Android TV, Google TV and Fire TV. New in 6.2.2: a TV in another place can be sent add-ons, plugin lists, playlists and videos (experimental). It shows a QR code and asks before it adds anything. The pictures are from a real TV.
 
 <p align="center">
   <img src="assets/screens/tv-621-film.webp" width="820" alt="The page of the film Charade: Play, clarity, languages and the servers in one row">
@@ -162,8 +166,10 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-28 versions since November 2026, and counting.
+30 versions since November 2026, and counting.
 
+- [**TV 6.2.2**](./CHANGELOG.md#tv-622) · Send links to a TV in another place (experimental)
+- [**6.1.6**](./CHANGELOG.md#616) · Send links to a TV in another place (experimental)
 - [**TV 6.2.1**](./CHANGELOG.md#tv-621) · Skip intro, "Something wrong?", your country leads everywhere, episode calendar
 - [**TV 6.2.0**](./CHANGELOG.md#tv-620) · Subtitles for every video, torrents from eleven sites, Light mode, your own country's language first
 - [**TV 6.1.9**](./CHANGELOG.md#tv-619) · New look, faster torrents and PikPak, one Library for everything you own

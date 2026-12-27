@@ -1,7 +1,24 @@
 # Droid Stream changelog
 
-Every Droid Stream release, newest first, with the day it first went out. Only the newest
-release offers APK files; every older release keeps its version, date and notes here.
+Every Droid Stream release, newest first, with the day it first went out. Every
+older release keeps its version, date and notes here.
+
+## TV 6.2.2
+
+Released 27 December 2026
+
+### New
+- Send links to a TV in another place (experimental). On the TV open Library, Add more, Stremio and Nuvio add-ons, "Send from another place": it shows a QR code with a short code under it. Whoever has the code opens send.tordroid.com/send on any phone or computer and pastes add-ons, plugin lists, playlists or videos. The TV asks about each one before anything is added.
+
+### Fixes
+- Library, Add more: the list no longer slides against the row of words above it.
+
+## 6.1.6
+
+Released 27 December 2026
+
+### New
+- Send links to a TV in another place (experimental). In Settings > Connected TVs, tap "Send links to a TV far away". The TV shows a code; type it on the page that opens in your browser and paste add-ons, plugin lists, playlists or videos. The person at the TV says yes to each one. The TV needs Droid Stream 6.2.2 or newer.
 
 ## TV 6.2.1
 
