@@ -93,16 +93,16 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
 <p align="center">
-  <img src="assets/screens/15-live-radio.webp" width="200" alt="Live Radio: stations of your country in Live TV, with the Radio tab chosen">
-  <img src="assets/screens/07-live-tv-india.webp" width="200" alt="Live TV: Indian channels with group, language and quality filters">
-  <img src="assets/screens/08-tv-guide-today.webp" width="200" alt="TV guide for today with the current time marked">
-  <img src="assets/screens/14-downloads.webp" width="200" alt="Downloads with type and source filters">
-  <img src="assets/screens/09-cloud-drives-sheet.webp" width="200" alt="Connect a cloud drive: Google Drive, OneDrive or Dropbox">
-  <img src="assets/screens/12-own-vpn-proxy.webp" width="200" alt="Your own VPN and proxy page">
-  <img src="assets/screens/13-voice-search.webp" width="200" alt="Voice search settings with English and Hindi speech packs">
-  <img src="assets/screens/11-browser-settings.webp" width="200" alt="Browser settings: dark pages, secure connections, ad and tracker blocker">
+  <img src="assets/screens/phone-617-1-film.webp" width="200" alt="Film page: it takes its colour from the poster">
+  <img src="assets/screens/phone-617-2-servers.webp" width="200" alt="Servers with measured speed, quality and audio filters">
+  <img src="assets/screens/phone-617-3-player.webp" width="200" alt="Player with audio, subtitles, speed and sleep timer">
+  <img src="assets/screens/phone-617-4-appearance.webp" width="200" alt="Appearance: light, dark or pure black, and the accent colours">
+  <img src="assets/screens/phone-617-5-search.webp" width="200" alt="One search over all your sources">
+  <img src="assets/screens/phone-617-6-livetv.webp" width="200" alt="Live TV by category, language or playlist">
+  <img src="assets/screens/phone-617-7-sources.webp" width="200" alt="Sources: add-ons, plugins, debrid and cloud">
+  <img src="assets/screens/phone-617-8-downloads.webp" width="200" alt="Downloads with filters by type, source, date and size">
 </p>
-<p align="center"><sub>Live Radio · Downloads · Cloud drives · Your own VPN or proxy · Offline voice search · Browser settings. Real screenshots from the app.</sub></p>
+<p align="center"><sub>Real screens of Droid Stream 6.1.7. Film posters, app names and channel logos belong to their owners.</sub></p>
 
 ## Droid Stream TV
 
