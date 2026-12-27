@@ -3,6 +3,36 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## TV 6.2.3
+
+Released 27 December 2026
+
+### New
+- Send and receive links has a page of its own in Settings, and a button beside Play a link in Search. Receive links shows the QR code; Send a link shows the playlists, add-ons and plugin lists of this TV.
+- View link: hold OK on Resume, on a film in Continue watching, on one of the servers of a film or on a live channel, or press View link in the player. The TV shows the link as text and as a QR code, so a phone's camera can take it. For a live channel the TV shows its M3U playlist, too.
+
+### Improvements
+- M3U playlists from IPTV providers can be sent to the TV, also with http and the account in the link. For an .m3u8 link the TV asks whether to play it or add it to Live TV.
+- Torrents (magnet links and .torrent files) and any playable video can be sent, too. The TV finds out by itself what a link is.
+
+### Fixes
+- Settings, Providers no longer closes the app.
+- M3U playlists and IPTV accounts whose address begins with http load now.
+- A video sent to the TV plays also when you say yes in Settings.
+
+## 6.1.7
+
+Released 27 December 2026
+
+### New
+- Send and receive links: a button in Sources beside Paste, and a row in Settings under Network. Send add-ons, M3U playlists, torrents and videos to a TV anywhere, or scan the code a TV shows to get its link on this phone (experimental). The TV needs Droid Stream 6.2.3 or newer.
+
+### Improved
+- Cast and Connected TVs stand in Settings under Network now, no longer at the very end.
+
+### Fixed
+- M3U playlists and IPTV accounts whose address begins with http load now.
+
 ## TV 6.2.2
 
 Released 27 December 2026

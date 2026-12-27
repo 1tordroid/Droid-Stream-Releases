@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.2.2 is out, and 6.1.6 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.2.3 is out, and 6.1.7 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,11 +38,17 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.6 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.7 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.2.2](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.2). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.2 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.3](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.3). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.3 once by hand, over the old version. Your data stays.
 
-## What's new in 6.1.6 (phones and tablets)
+## What's new in 6.1.7 (phones and tablets)
+
+- **Send and receive links:** a button in Sources and a row in Settings. Send add-ons, M3U playlists, torrents and videos to a TV anywhere, or scan the code a TV shows to get its link on your phone (experimental). The TV needs 6.2.3 or newer.
+- **M3U playlists and IPTV accounts** whose address begins with http load now.
+- Cast and Connected TVs are easier to find, in Settings under Network.
+
+**New in 6.1.6:**
 
 - **Send links to a TV in another place** (experimental): in Settings > Connected TVs. The TV shows a code, you paste the links on a page, and the person at the TV says yes to each one. The TV needs 6.2.2 or newer.
 
@@ -106,7 +112,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 Website: **[droidstream.tordroid.com/tv](https://droidstream.tordroid.com/tv/)**
 
-A separate app made for the remote, for Android TV, Google TV and Fire TV. New in 6.2.2: a TV in another place can be sent add-ons, plugin lists, playlists and videos (experimental). It shows a QR code and asks before it adds anything. The pictures are from a real TV.
+A separate app made for the remote, for Android TV, Google TV and Fire TV. Links go both ways (experimental): a phone anywhere sends add-ons, M3U playlists, torrents and videos to the TV, and the TV shows its own links as text and QR code. Hold OK on a film you were watching, on a server or on a live channel, and choose View link. The pictures are from a real TV.
 
 <p align="center">
   <img src="assets/screens/tv-621-film.webp" width="820" alt="The page of the film Charade: Play, clarity, languages and the servers in one row">
@@ -168,8 +174,10 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-30 versions since November 2026, and counting.
+32 versions since November 2026, and counting.
 
+- [**TV 6.2.3**](./CHANGELOG.md#tv-623) · View link with OK, links in both directions, http playlists
+- [**6.1.7**](./CHANGELOG.md#617) · Send and receive links, http playlists
 - [**TV 6.2.2**](./CHANGELOG.md#tv-622) · Send links to a TV in another place (experimental)
 - [**6.1.6**](./CHANGELOG.md#616) · Send links to a TV in another place (experimental)
 - [**TV 6.2.1**](./CHANGELOG.md#tv-621) · Skip intro, "Something wrong?", your country leads everywhere, episode calendar

@@ -1,6 +1,6 @@
 # Droid Stream features
 
-Droid Stream (Smartphones & Tablets) 6.1.6. Android 9 or newer.
+Droid Stream (Smartphones & Tablets) 6.1.7. Android 9 or newer.
 
 Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you.
 
@@ -66,6 +66,6 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 ## Connected TVs
 
 - Pair Droid Stream TV, send a title or a stream to the TV with your place in it, and use your phone as a TV remote.
-- Send add-ons, plugin lists, playlists or videos to a TV in another place (experimental). The TV shows a code and asks about each one. It needs Droid Stream TV 6.2.2 or newer.
+- Send and receive links (experimental): send add-ons, plugin lists, M3U playlists, torrents or videos to a TV anywhere, or scan the code a TV shows and get its link on your phone. The TV needs Droid Stream TV 6.2.3 or newer.
 
 See [GUIDE.md](./GUIDE.md) to get started and [CHANGELOG.md](./CHANGELOG.md) for what changed in each version.

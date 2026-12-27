@@ -1,6 +1,6 @@
 # Droid Stream guide
 
-A short guide for Droid Stream (Smartphones & Tablets) 6.1.6. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
+A short guide for Droid Stream (Smartphones & Tablets) 6.1.7. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
 
 ## 1. Pick the right file
 
@@ -16,7 +16,7 @@ Choose by the Android your device runs, not by its CPU: a 64-bit CPU can still r
 
 - **New install:** download the APK from [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), open it and allow installing from your browser or file manager when Android asks.
 - **On 6.0.x:** the update comes inside the app. Tap Update when it shows.
-- **Coming from 5.x:** install 6.1.6 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+- **Coming from 5.x:** install 6.1.7 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 - You will be asked to accept the updated Terms once.
 
 Want to check your download first? See [VERIFY.md](./VERIFY.md).
@@ -41,7 +41,28 @@ Droid Stream comes with no sources. Open Home, tap the menu button and choose Ad
 
 Tap the mic in any search box. The first time, download the English or Hindi speech pack. After that, voice search works offline. Manage packs in Settings > Voice search.
 
-## 7. Something doesn't play?
+## 7. Links between your phone and your TV
+
+**From a phone or computer to a TV, also one in another place (experimental)**
+
+1. On the TV open Settings, Send and receive links, and press Receive links. The same button stands in Search beside Play a link. The TV shows a QR code with a short code under it.
+2. Whoever has the code opens send.tordroid.com/send. In the phone app: Sources, Send and receive links, Send to a TV.
+3. Type the code and paste one or more links: Stremio add-ons, Nuvio plugin lists, M3U playlists, torrents (magnet links or .torrent files) or videos.
+4. The TV asks about each link before it adds or plays anything. A code works once, for ten minutes.
+
+**From the TV to a phone: hold OK, then View link**
+
+- A film in Continue watching: hold OK, View link. It is the link the film last played from.
+- One server of a film: open the film, open Servers, hold OK on a server.
+- A live channel: hold OK, then View channel link or View playlist link (the M3U list it comes from).
+- While something plays: press View link among the player's buttons.
+- Your playlists, add-ons and plugin lists: Settings, Send and receive links, Send a link.
+
+The TV shows the link as text and as a QR code. Scan it in the phone app (Sources, Send and receive links, Receive from a TV) or with any camera. A video link also opens in players such as VLC; a magnet link needs a torrent app or Droid Stream.
+
+A link can hold your own sign-in or key, so show it only to people you trust. Links of films often end after some hours. JioTV channels have no link to share.
+
+## 8. Something doesn't play?
 
 Some live channels need a few seconds to settle when they start. That is normal.
 
