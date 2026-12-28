@@ -3,6 +3,26 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## TV 6.2.5
+
+Released 28 December 2026
+
+### New
+- Automatic captions: the TV writes captions from the film's own sound, in Hindi or English, for videos that have none. The button is in the player; it needs a voice pack from Settings, Voice. Sound that goes to the TV as Dolby or DTS cannot be heard by it, and the app says so.
+- Sound and picture: a Sound button in the player moves the sound earlier or later, for soundbars, Bluetooth and badly made videos. The TV remembers it for each speaker or headphones.
+- TV sound settings open from the player and from Settings, Playback, so sound mode, Dolby and the TV's equalizer are one press away.
+- Home rows: Settings, Home rows moves a row up or down or hides it.
+- Servers to leave out: in Settings, Playback you can leave out a clarity, cinema recordings or servers that name words of your choice. Nothing is left out unless you choose it, and a film never stands without servers because of it.
+- When a film goes on from another server than last time, the player says which one plays now.
+- Picture size: a button in the player switches between Fit, Fill the screen and Own size. The TV remembers your choice.
+- Channel numbers in Live TV: every channel card shows its number. While a channel plays, type the number on the remote and the TV switches to it.
+- Films with a local name are found more often: when the catalogue lists a title under another name, the servers are also asked by that name.
+
+### Improvements
+- Home stops working in the background as soon as you leave the app.
+- Updated playback and build libraries.
+- Security and stability improvements.
+
 ## 6.1.8
 
 Released 28 December 2026
