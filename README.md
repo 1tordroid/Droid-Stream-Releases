@@ -172,11 +172,11 @@ Website: **[droidstream.tordroid.com/tv](https://droidstream.tordroid.com/tv/)**
 A separate app made for the remote, for Android TV, Google TV and Fire TV. Links go both ways (experimental): a phone anywhere sends add-ons, M3U playlists, torrents and videos to the TV, and the TV shows its own links as text and QR code. Hold OK on a film you were watching, on a server or on a live channel, and choose View link. The pictures are from a real TV.
 
 <p align="center">
-  <img src="assets/screens/tv-621-film.webp" width="820" alt="The page of the film Charade: Play, clarity, languages and the servers in one row">
+  <img src="assets/screens/tv-625-film.webp" width="820" alt="The page of the film Charade: Resume, clarity, languages and the servers in one row">
 </p>
 <table>
   <tr>
-    <td width="50%"><img src="assets/screens/tv-621-live.webp" alt="Live TV: channels of India with language and category filters"><br><sub><b>Live TV</b>: channels of your country, by language and category</sub></td>
+    <td width="50%"><img src="assets/screens/tv-625-live.webp" alt="Live TV: channels of India with language and category filters"><br><sub><b>Live TV</b>: channels of your country, each with a number for the remote</sub></td>
     <td width="50%"><img src="assets/screens/tv-621-shows.webp" alt="Shows: trending and recommended series"><br><sub><b>Shows</b>: every title once, with the places it comes from</sub></td>
   </tr>
   <tr>
