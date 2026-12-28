@@ -1,6 +1,6 @@
 # Droid Stream guide
 
-A short guide for Droid Stream (Smartphones & Tablets) 6.1.7. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
+A short guide for Droid Stream (Smartphones & Tablets) 6.1.8. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
 
 ## 1. Pick the right file
 
@@ -15,8 +15,8 @@ Choose by the Android your device runs, not by its CPU: a 64-bit CPU can still r
 ## 2. Install or update
 
 - **New install:** download the APK from [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), open it and allow installing from your browser or file manager when Android asks.
-- **On 6.0.x:** the update comes inside the app. Tap Update when it shows.
-- **Coming from 5.x:** install 6.1.7 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+- **On 6.0.x and 6.1.x:** the update comes inside the app. Tap Update when it shows.
+- **Coming from 5.x:** install 6.1.8 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 - You will be asked to accept the updated Terms once.
 
 Want to check your download first? See [VERIFY.md](./VERIFY.md).
@@ -25,12 +25,14 @@ Want to check your download first? See [VERIFY.md](./VERIFY.md).
 
 Droid Stream comes with no sources. Open Home, tap the menu button and choose Add sources to add Stremio add-ons, Nuvio plugins or community providers you trust. Home and search then show all of them together.
 
+**Coming from another app?** Open Sources > Send and receive links and choose Move your add-ons. It brings them over from your Stremio account, a Nuvio backup or any list of links, shows what it found and adds it in one tap. Your Stremio email and password go to Stremio only, are used once and are not saved.
+
 ## 4. Live TV
 
 - Open Live TV and pick your country from its tab. Favourites and Recent sit next to it.
 - Add your own M3U playlist or Xtream account with Add playlist, or add a Jellyfin, Emby or Plex server there.
 - In India, sign in to JioTV to see your Jio channels on the India tab next to the free ones.
-- Channels under "Needs a VPN" are geo-blocked. Add your own WireGuard config or proxy in Settings > Network > "Your own VPN and proxy" and choose which parts of the app use it.
+- Channels under "Needs a VPN" are geo-blocked. Add your own WireGuard config or proxy in Settings > Network > "Your own VPN and proxy". Everything in the app then uses it; Jio TV stays outside unless you turn it on, and devices on your home network are reached directly. An HTTP proxy cannot carry torrents, eD2k or FTP downloads, so those stop while it is on; WireGuard or a SOCKS5 proxy can.
 
 ## 5. Cloud drives and accounts
 
@@ -62,7 +64,11 @@ The TV shows the link as text and as a QR code. Scan it in the phone app (Source
 
 A link can hold your own sign-in or key, so show it only to people you trust. Links of films often end after some hours. JioTV channels have no link to share.
 
-## 8. Something doesn't play?
+## 8. The same profile on your phone and TV
+
+Turn on the sync in Settings > Connected TVs. Saved titles and Continue watching then stay the same on your phone and on Droid Stream TV 6.1.6 or newer. It works directly between the two, while both apps are open on the same Wi-Fi.
+
+## 9. Something doesn't play?
 
 Some live channels need a few seconds to settle when they start. That is normal.
 
