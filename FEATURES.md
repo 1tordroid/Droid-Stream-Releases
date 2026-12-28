@@ -1,6 +1,6 @@
 # Droid Stream features
 
-Droid Stream (Smartphones & Tablets) 6.1.8. Android 9 or newer.
+Droid Stream (Smartphones & Tablets) 6.1.9. Android 9 or newer.
 
 Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you.
 

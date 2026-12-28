@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://tordroid.com/b/phones-6.1.8-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.8">
+  <img src="https://tordroid.com/b/phones-6.1.9-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.9">
   <img src="https://tordroid.com/b/TV-6.2.5-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.5">
   <img src="https://tordroid.com/b/Android-9%2B-e8b54a?style=flat&labelColor=15130e" alt="Android 9 or later">
   <img src="https://tordroid.com/badge/droid-stream.svg" alt="Downloads">
@@ -80,11 +80,22 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 </details>
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.8 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.9 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The newest TV version is [6.2.5](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.5). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.5 once by hand, over the old version. Your data stays.
 
-## What's new in 6.1.8 (phones and tablets)
+## What's new in 6.1.9 (phones and tablets)
+
+- **Every episode of long shows:** daily soaps list all their episodes, also where a source has only a handful.
+- **Servers for exactly the episode you chose,** on more of your sites, also where a site's list starts in the middle.
+- **Films with two names:** a film listed as "Kimi no Na wa" is also searched by its English name. The site has to name the year.
+- A short clip no longer plays in place of the film, and the screen stays on while a slow torrent starts.
+- Damaged sound no longer freezes the picture. Newer video player.
+- Security and stability improvements.
+
+[Everything in 6.1.9](./CHANGELOG.md#619)
+
+**New in 6.1.8:**
 
 A big version: 26 new things, 31 improvements and 20 fixes. The main ones:
 
@@ -231,8 +242,9 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-34 versions since November 2026, and counting.
+35 versions since November 2026, and counting.
 
+- [**6.1.9**](./CHANGELOG.md#619) · Every episode of long shows, the right episode on more sites, films with two names
 - [**6.1.8**](./CHANGELOG.md#618) · Move your add-ons, profile sync with the TV, captions, server speed icons
 - [**TV 6.2.5**](./CHANGELOG.md#tv-625) · Automatic captions, sound timing, Home rows in your order, channel numbers, picture size
 - [**TV 6.2.4**](./CHANGELOG.md#tv-624) · Add-ons from your Stremio account, poster size, fewest seeders
