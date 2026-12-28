@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.2.3 is out, and 6.1.7 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream TV 6.2.4 is out, and 6.1.7 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.7 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.2.3](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.3). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.3 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.4](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.4). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.4 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.7 (phones and tablets)
 
@@ -151,7 +151,7 @@ This is what makes Droid Stream different: community providers, Stremio add-ons 
 | **Goes on where you stopped** | Continue watching, with Trakt and AniList. |
 | **New episodes** | A calendar of your shows, by day. |
 | **Every TV** | Light mode is on from the start: less runs at the same time, and every function stays. |
-| **Your way** | Your own remote keys for films and Live TV, game controllers, your own VPN config or proxy, Show 18+ off at first. |
+| **Your way** | Your own remote keys for films and Live TV, game controllers, your own VPN config or proxy, a poster size you choose, and a Show 18+ switch. |
 
 <sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them under Library, Add more.</sub>
 
@@ -174,8 +174,9 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-32 versions since November 2026, and counting.
+33 versions since November 2026, and counting.
 
+- [**TV 6.2.4**](./CHANGELOG.md#tv-624) · Add-ons from your Stremio account, poster size, fewest seeders
 - [**TV 6.2.3**](./CHANGELOG.md#tv-623) · View link with OK, links in both directions, http playlists
 - [**6.1.7**](./CHANGELOG.md#617) · Send and receive links, http playlists
 - [**TV 6.2.2**](./CHANGELOG.md#tv-622) · Send links to a TV in another place (experimental)
