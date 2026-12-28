@@ -1,16 +1,15 @@
+<p align="center"><a href="https://droidstream.tordroid.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-hero-dark.webp"><img src="docs/look/d-hero-light.webp" width="100%" alt="Droid Stream. All you watch, in one app. Two real screens: the page of the film Charade, and Appearance with its colours."></picture></a></p>
+
 <p align="center">
-  <a href="https://droidstream.tordroid.com/"><img src="assets/readme/droid-stream-banner.png" width="720" alt="Droid Stream: movies, series, live TV and your own servers, in one player. Nuvio and Stremio add-ons, plugins and providers."></a>
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/btn-download-dark.webp"><img src="docs/look/btn-download-light.webp" width="165" alt="Download"></picture></a>
+  <a href="https://droidstream.tordroid.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/btn-try-dark.webp"><img src="docs/look/btn-try-light.webp" width="210" alt="Try the screens"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><img alt="Latest release" src="https://tordroid.com/b/latest-v6.1.8-e8b54a?style=for-the-badge"></a>
-  <img alt="Android 9+" src="https://tordroid.com/b/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
-  <a href="https://droidstream.tordroid.com/"><img alt="Website" src="https://tordroid.com/b/website-droidstream.tordroid.com-e8b54a?style=for-the-badge"></a>
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Downloads" src="https://tordroid.com/badge/droid-stream.svg"></a>
-</p>
-
-<p align="center">
-  <b>Droid Stream 6.1.8 is out for phones and tablets, and 6.2.4 for TV.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <img src="https://tordroid.com/b/phones-6.1.8-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.8">
+  <img src="https://tordroid.com/b/TV-6.2.4-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.4">
+  <img src="https://tordroid.com/b/Android-9%2B-e8b54a?style=flat&labelColor=15130e" alt="Android 9 or later">
+  <img src="https://tordroid.com/badge/droid-stream.svg" alt="Downloads">
 </p>
 
 <p align="center">
@@ -26,9 +25,50 @@
 
 > This repository holds the **official releases** of Droid Stream: APKs, checksums, release notes and images. It contains no source code.
 
+Films in one app, live TV in another, your own files in a third. **Droid Stream puts them on one Home.** You add the sources you use, and it finds, plays and keeps what you watch. Free, for phones, tablets and TV.
+
+## Five taps through the app
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-screens-dark.webp"><img src="docs/look/d-screens-light.webp" width="100%" alt="Five real screens in turn: a film page, its servers, Live TV, search and Sources"></picture></p>
+
+## What you get
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-film-dark.webp"><img src="docs/look/d-film-light.webp" width="400" alt="Each film brings its own colour: the page of Charade in red"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-player-dark.webp"><img src="docs/look/d-player-light.webp" width="400" alt="All of it under your thumb: the player in landscape"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-live-dark.webp"><img src="docs/look/d-live-light.webp" width="400" alt="Live TV, in your language: channels by category and language"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-down-dark.webp"><img src="docs/look/d-down-light.webp" width="400" alt="Find any download again: filters by type, source, date and size"></picture>
+</p>
+
+<sub>Real screens of Droid Stream 6.1.7. Film posters, app names and channel logos belong to their owners.</sub>
+
+## Now for the big screen
+
+<p align="center"><a href="https://droidstream.tordroid.com/tv/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-tv-dark.webp"><img src="docs/look/d-tv-light.webp" width="100%" alt="Droid Stream TV. And then you sit down. The page of the film Charade on a TV."></picture></a></p>
+
+| On the phone | On the TV |
+|---|---|
+| Send add-ons, playlists and links to the TV | Say yes to each one with the remote |
+| Save a film for later | Find it saved there too, once you turn on sync |
+| Stop in the middle | Go on from there |
+
+A remote button you never use can open Live TV, with [Remote Mapper](https://github.com/1tordroid/Tordroid-Remote-Mapper). And [CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV) closes the other apps, so the film gets the memory.
+
 ## Download
 
 Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest)** or the website.
+
+| Phone or tablet | TV |
+|---|---|
+| **Not sure:** `universal` | **Most TVs and sticks:** `Droid-Stream-TV`, `arm64-v8a` |
+| **Most phones:** `arm64-v8a` | **Older or 32-bit ones:** `Droid-Stream-TV`, `armeabi-v7a` |
+| **Older 32-bit phones:** `armeabi-v7a` | |
+
+<details>
+<summary><b>The full file names</b></summary>
 
 | Device | File |
 |---|---|
@@ -37,6 +77,8 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Not sure | `Droid-Stream-<version>-universal-release.apk` |
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
+
+</details>
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.8 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
