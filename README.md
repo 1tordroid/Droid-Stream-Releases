@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://tordroid.com/b/phones-6.1.8-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.8">
-  <img src="https://tordroid.com/b/TV-6.2.4-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.4">
+  <img src="https://tordroid.com/b/TV-6.2.5-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.5">
   <img src="https://tordroid.com/b/Android-9%2B-e8b54a?style=flat&labelColor=15130e" alt="Android 9 or later">
   <img src="https://tordroid.com/badge/droid-stream.svg" alt="Downloads">
 </p>
@@ -82,7 +82,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.8 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.2.4](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.4). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.4 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.5](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.5). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.5 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.8 (phones and tablets)
 
@@ -201,14 +201,14 @@ This is what makes Droid Stream different: community providers, Stremio add-ons 
 |---|---|
 | **Find** | One Home from all your providers and add-ons. One search over all of them, with a clarity filter. Voice search with the remote. |
 | **Play** | 1080p as the standard, 4K when you choose it, at the video's own frame rate. If a server fails, the next one goes on at the same place. Skip intro, recap and credits. |
-| **Your language** | Sound in your language first, looked for while the film plays. Subtitles for every video, best match first, with your own look and timing. |
+| **Your language** | Sound in your language first, looked for while the film plays. Subtitles for every video, best match first, with your own look and timing. A video without any can get captions made on the TV from its own sound, in Hindi or English. |
 | **Sources** | Community providers, Nuvio plugins, Stremio add-ons, and torrents from eleven sites with size, language and how many share them. |
-| **Live TV** | Free channels of your country, JioTV with the channels that play for everybody first, your own order, your own M3U link, Tvheadend, several languages at once. |
+| **Live TV** | Free channels of your country, JioTV with the channels that play for everybody first, your own order, your own M3U link, Tvheadend, several languages at once. Every channel has a number: type it on the remote. |
 | **Your own files** | One Library for PikPak, WebDAV, Jellyfin and Emby, each title once, with your clips under My videos. |
 | **Goes on where you stopped** | Continue watching, with Trakt and AniList. |
 | **New episodes** | A calendar of your shows, by day. |
 | **Every TV** | Light mode is on from the start: less runs at the same time, and every function stays. |
-| **Your way** | Your own remote keys for films and Live TV, game controllers, your own VPN config or proxy, a poster size you choose, and a Show 18+ switch. |
+| **Your way** | The rows of Home in your order, sound timing for each speaker, picture size. Your own remote keys for films and Live TV, game controllers, your own VPN config or proxy, a poster size you choose, and a Show 18+ switch. |
 
 <sub>Works with Stremio add-ons, Nuvio and community providers. App names are used only to identify them. Droid Stream is not affiliated with any service or app named here, and it does not host any content. On the first start, Droid Stream TV downloads the [community provider list](https://github.com/vega-org/vega-providers) and sets up its providers. They are made and run by their authors, not by Tordroid, and you can remove any of them under Library, Add more.</sub>
 
