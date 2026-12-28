@@ -3,6 +3,24 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## 6.1.9
+
+Released 28 December 2026
+
+### New
+- Films that a site lists under their local name, such as "Kimi no Na wa", are also searched by their English name, so add-ons, plugins and other sites find them too. The site has to name the year.
+
+### Improved
+- Daily soaps and other very long shows list all their episodes, also where a source or the film catalogue's first page has only a handful. The added episodes play from your other sources.
+- Newer versions of the video player and other building blocks.
+
+### Fixed
+- Series: sites that do not say "series" in their search results were left out, so an episode could show no servers although your sites had the show. They are asked now, for exactly the episode you chose.
+- Some sites start their episode list in the middle, for example at episode 3063. The app counted from 1 and played a wrong episode. It goes by the number the site gives now.
+- A torrent whose video is only a short clip, far smaller than its card says, no longer plays in place of the film. The next server starts. Your own torrent links play at any size.
+- The screen no longer goes dark while a slow torrent is starting. That paused the player, and the torrent was given up.
+- In some files a stretch of sound with wrong time stamps froze the picture. The film goes on now.
+
 ## TV 6.2.5
 
 Released 28 December 2026
