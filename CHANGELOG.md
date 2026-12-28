@@ -3,6 +3,20 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## TV 6.2.4
+
+Released 28 December 2026
+
+### New
+- At the first start the TV asks once whether you are 18 or older. With No, titles for adults stay hidden; Show 18+ on Home and in Settings changes it any time.
+- Bring your add-ons over from your Stremio account: Settings, Add-ons, From my Stremio account.
+- Fewest seeders in Settings, Torrents: torrents with fewer are left out.
+- Poster size in Settings, Playback: Small, Normal or Large.
+
+### Improvements
+- Show 18+ is on from the start. The switch on Home turns it off, and the choice stays.
+- Security and stability improvements.
+
 ## TV 6.2.3
 
 Released 27 December 2026
