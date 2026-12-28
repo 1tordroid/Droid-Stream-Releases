@@ -3,6 +3,93 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## 6.1.8
+
+Released 28 December 2026
+
+### New
+- Move your add-ons: bring them over from your Stremio account, a Nuvio backup or any list of links, see what was found and add it in one tap (Sources > Send and receive links).
+- Sync a profile with your TV: turn it on in Settings > Connected TVs, and saved titles and Continue watching stay the same on your phone and on Droid Stream for TV 6.1.6 or newer.
+- Automatic captions (beta) in English and Hindi, made on the phone, for videos without subtitles.
+- "Cached" and "Not cached" badges on streams, so you know before you tap whether your cloud service has the file ready.
+- Stream lists show at a glance how fast a server is: lightning for fast, a rain cloud for medium, an hourglass for slow, a skull for one that does not answer. Torrents show it by their seeders, and sources by how they have answered so far. Also new: "Cached only" and "Fast only" filters (Fast only keeps cached streams too), and a short reason when a stream is not ready or a site looks blocked.
+- Add your own WireGuard VPN config or proxy and everything in Droid Stream uses it: streams, downloads, torrents and the browser. No VPN permission and no effect on other apps. While it is on but not connected, the app waits instead of going around it. Jio TV stays outside it unless you turn it on, because it works only in India.
+- Live TV recordings keep the sound of channels that send it separately, in every language.
+- Synced lyrics light up word by word when the lyrics service has the time of each word.
+- The video downloader records live streams until they end, in the quality you pick, also when the sound comes separately. Stop and save in Downloads keeps what was recorded so far, also after a pause or when the stream is gone.
+- Download a YouTube live stream that has just ended, before YouTube has made the normal video of it.
+- Open a Blu-ray folder, and play more rare video and music formats.
+- The JioTV Go server page has language and category chips, and says whether the server provides a TV guide.
+- Loop channels can be made from a library on your Jellyfin, Emby or Plex server, and a list can be shown on kids profiles, where only videos that pass the kids rules appear.
+- Letterboxd import finds films without an IMDb id by their exact name and year, and lists the ones it could not match for certain.
+- View log on every installed provider's card shows its latest messages, so you can see why it found nothing.
+- Websites can offer an "Add to Droid Stream" link for plugin repositories and provider lists. The app shows the full address and adds it only after you confirm.
+- Developer mode (Preferences > Providers) for people who write their own providers: lists and files always come from the source, and each provider's card gets Reinstall from source.
+- Free channels by state, region and city: in Live TV, tap your open country tab again and search for a place, or for a country to see its places.
+- Sign in to TorBox with a short code or a QR code. Pasting a key still works.
+- Stremio add-ons that have a TV guide now fill the Live TV guide, matched to your channels by id and name.
+- When a torrent site wants to know that you are human, its row in the search says "Needs a check". Tap Open check, pass it in a window inside the app, and that site is searched again by itself while the other sites keep going.
+- A show in your library says how many episodes you have, which are missing and which are not out yet, with a one-tap search for a missing one.
+- Fix match has "My own video" for a file that is no film: it loses the film's poster and stands under Other.
+- "Forgot PIN?" on a profile that asks for one: confirm with your phone's screen lock and choose a new PIN.
+- "Fewest seeders" in Stream preferences hides torrents with too few seeders.
+- "Poster size on Home" in Settings: small, normal or large.
+
+### Improved
+- Your private videos stay private. The name of an own file that does not look like a film's is never sent to the film catalogue, add-ons, sites, subtitle or tracking services, and it does not appear in notifications, on the lock screen, in widgets or on a TV you cast to.
+- In your libraries, home videos stand under Other and never get a film's poster. A film needs a release name, such as "Dangal.2016.1080p.mkv", an ID or an NFO file. "Dangal (2016)" stands among the films, and gets its poster when your device knows the film already. For any other film, open it and use Fix match. Films that have their poster keep it.
+- After Fix match says that a video is a film, the other videos of its folder can be looked up in one step.
+- Films and shows your Jellyfin, Emby or Plex server has no ID for show the server's own poster.
+- Fix match and "My own video" keep your place in Continue watching, on every profile.
+- Servers of a provider that has found the film show at once, also while others are still searching.
+- Sites that find nothing for a film with its year are asked again by the name alone, so more titles show servers.
+- Providers update about every 4 hours on Wi-Fi, also while the app is closed, and as soon as there is a network after an offline start.
+- Check now updates your providers right away and says which ones.
+- The right sound language plays more often: a sound without a language in the file is no longer taken for English, and names such as "Hindi" count more than a wrong tag.
+- Site advertisements no longer stand in the names of sound tracks and subtitles.
+- Subtitles only for signs and foreign words are no longer turned on as the full subtitle.
+- "Show 18+" is one clear switch for providers and one for Live TV, in place of "Hide 18+ providers" and "Hide adult channels". Your choice is kept.
+- Subtitles come by themselves for films and shows, also for titles from sites that give no ID and when only another server has one. A film in a language you do not listen to gets one even when you chose no subtitle language. Switch it off, or let it ask first, under Settings > Languages > Download missing subtitles.
+- When a server stops in the middle of a film, the same server goes on with a fresh link. When it has none, all sources are asked again.
+- Clearer error messages for cloud accounts, plain icons instead of emojis, and checkbox rows that are easier to tap.
+- Leaving the player no longer deletes a streamed torrent, and Continue watching opens it again.
+- Torrents that are played fetch the next seconds of the film first, so large films start sooner, and a jump does not wait for the old place.
+- Torrents played with Stream on this device stay on the phone for a while. Open the same one again and it continues from what is already downloaded. Torrent options sets how long and how much space.
+- Free channel lists load from a second address when the first one does not answer.
+- Droid Stream remembers how fast and how reliable each of your sources is. The fast ones are asked first and slow or dead ones last, also after a restart.
+- Play best tries cached and direct streams, and never one that is not ready.
+- Shared YouTube links show their formats as they arrive.
+- Streams marked as not ready warn you before you download them.
+- Live channels that open with only a few seconds of video collect a little more before the first picture, so they are less likely to pause right after.
+- The video downloader shows the real picture shape of each exact format.
+- Jellyfin and Emby videos start with the subtitle your server prefers, unless you chose a subtitle language in the app.
+- Watch online asks before it adds a torrent your TorBox does not have ready, and only when no other way works.
+- Watch online and the cloud library say plainly when Real-Debrid removed a file for copyright.
+- Torrent search results you have already seen stay where they are while more sites answer. Sort again puts the whole list in order.
+- Torrent results show leechers next to seeders, and the site list in the search says how long each site took, which ones are slow and which ones gave no answer.
+
+### Fixed
+- A torrent with many people sharing it could load for a long time and never show a picture. The parts the player needs first now come first, and a late part is fetched from someone else.
+- A link opened from another app while Droid Stream was closed could do nothing. It opens now.
+- Live TV no longer closes when a channel list is deleted or refreshed while its channels are checked.
+- A server your cloud would first have to fetch starts only when you press it. Speed checks, Play best, the next episode and automatic downloads leave it alone.
+- Stopping a library scan, or a folder that cannot be read for a moment, no longer removes titles from the library.
+- Titles with a number like a year, such as Blade Runner 2049, are found on your providers.
+- Torrent search finds results again on built-in sites that had moved or changed their pages, and the movie rows from torrent sites load again. Sites that are gone are marked "Not reachable" and no longer slow the search.
+- JioTV channels that need a Jio premium pack show their TV guide again.
+- Home rows from your providers keep their posters when you come back from a title or another app, also on slow internet. They refresh quietly behind the posters.
+- A short "not available" clip from a source is no longer saved as the movie. The download says what happened and can be retried, and a partly downloaded movie goes on from where it was.
+- Play best on a film starts even when a slow source keeps searching, and no longer opens the player after you left the title page.
+- Shuffle and Random episode always end with a video or a message, also when a source never answers.
+- The video downloader no longer saves a silent video when a site sends the sound separately. It joins every sound track, your language first, and says so if a finished video has no sound.
+- DASH videos (.mpd) found on websites can be downloaded.
+- The cast and director names on a title page scroll on one line instead of leaving a big blank area.
+- Library files you number yourself ("1.Alien (1979)") and box set names find their posters, and stay in your order.
+- Torrents from plugins keep tracker addresses that contain a plus sign, so they find more peers.
+- The Lite mode notice at the start no longer says it turned on by itself when you chose the setting.
+- Security and stability improvements.
+- A video opened from another app no longer plays on a kids profile, and only a main profile can add folders under Library > On this device.
+
 ## TV 6.2.4
 
 Released 28 December 2026
