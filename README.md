@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><img alt="Latest release" src="https://tordroid.com/b/latest-v6.1.7-e8b54a?style=for-the-badge"></a>
+  <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><img alt="Latest release" src="https://tordroid.com/b/latest-v6.1.8-e8b54a?style=for-the-badge"></a>
   <img alt="Android 9+" src="https://tordroid.com/b/Android-9%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <a href="https://droidstream.tordroid.com/"><img alt="Website" src="https://tordroid.com/b/website-droidstream.tordroid.com-e8b54a?style=for-the-badge"></a>
   <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases"><img alt="Downloads" src="https://tordroid.com/badge/droid-stream.svg"></a>
 </p>
 
 <p align="center">
-  <b>Droid Stream TV 6.2.4 is out, and 6.1.7 for phones and tablets.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
+  <b>Droid Stream 6.1.8 is out for phones and tablets, and 6.2.4 for TV.</b> Tell us what breaks on <a href="https://t.me/Tordroid_admin">Telegram</a>.
 </p>
 
 <p align="center">
@@ -38,11 +38,26 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 | Android TV, Google TV, Fire TV (most) | `Droid-Stream-TV-<version>-arm64-v8a-release.apk` |
 | Older or 32-bit TVs and sticks | `Droid-Stream-TV-<version>-armeabi-v7a-release.apk` |
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.7 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.8 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The newest TV version is [6.2.4](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.4). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.4 once by hand, over the old version. Your data stays.
 
-## What's new in 6.1.7 (phones and tablets)
+## What's new in 6.1.8 (phones and tablets)
+
+A big version: 26 new things, 31 improvements and 20 fixes. The main ones:
+
+- **Move your add-ons** from your Stremio account, a Nuvio backup or any list of links.
+- **Sync a profile with your TV:** saved titles and Continue watching stay the same on your phone and on Droid Stream TV 6.1.6 or newer.
+- **Automatic captions** (beta) in English and Hindi, made on the phone, for videos without subtitles.
+- **See the speed before you tap:** Cached and Not cached badges, and an icon for fast, medium, slow or not answering.
+- **Your own WireGuard config or proxy** for everything in the app. Jio TV stays outside it unless you turn it on.
+- **The video downloader records live streams** until they end, in the quality you pick.
+- **Forgot PIN**, **Fewest seeders** and **Poster size on Home**.
+- Large torrents start sooner, the right sound language plays more often, and subtitles come by themselves.
+
+[Everything in 6.1.8](./CHANGELOG.md#618)
+
+**New in 6.1.7:**
 
 - **Send and receive links:** a button in Sources and a row in Settings. Send add-ons, M3U playlists, torrents and videos to a TV anywhere, or scan the code a TV shows to get its link on your phone (experimental). The TV needs 6.2.3 or newer.
 - **M3U playlists and IPTV accounts** whose address begins with http load now.
@@ -85,7 +100,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 - **Home and search** across all your sources at once, with filters by region and genre and offline voice search in English and Hindi.
 - **Player** with VLC as a second engine, subtitles from OpenSubtitles with sync by line, and video rescue: when a video won't play, another player takes over by itself. If nothing works, it tells you why.
-- **Live TV and radio** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for geo-blocked channels.
+- **Live TV and radio** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for everything in the app.
 - **Downloads and torrents** in one manager: play while downloading, magnet links and .torrent files.
 - **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive and Dropbox.
 - **Your own servers:** Jellyfin, Emby, Plex, WebDAV, SMB, with their collections on Home.
@@ -174,8 +189,9 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-33 versions since November 2026, and counting.
+34 versions since November 2026, and counting.
 
+- [**6.1.8**](./CHANGELOG.md#618) · Move your add-ons, profile sync with the TV, captions, server speed icons
 - [**TV 6.2.4**](./CHANGELOG.md#tv-624) · Add-ons from your Stremio account, poster size, fewest seeders
 - [**TV 6.2.3**](./CHANGELOG.md#tv-623) · View link with OK, links in both directions, http playlists
 - [**6.1.7**](./CHANGELOG.md#617) · Send and receive links, http playlists
