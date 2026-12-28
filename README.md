@@ -234,6 +234,7 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 34 versions since November 2026, and counting.
 
 - [**6.1.8**](./CHANGELOG.md#618) · Move your add-ons, profile sync with the TV, captions, server speed icons
+- [**TV 6.2.5**](./CHANGELOG.md#tv-625) · Automatic captions, sound timing, Home rows in your order, channel numbers, picture size
 - [**TV 6.2.4**](./CHANGELOG.md#tv-624) · Add-ons from your Stremio account, poster size, fewest seeders
 - [**TV 6.2.3**](./CHANGELOG.md#tv-623) · View link with OK, links in both directions, http playlists
 - [**6.1.7**](./CHANGELOG.md#617) · Send and receive links, http playlists
