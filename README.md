@@ -1,4 +1,5 @@
-<p align="center"><a href="https://droidstream.tordroid.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-hero-dark.webp"><img src="docs/look/d-hero-light.webp" width="100%" alt="Droid Stream. All you watch, in one app. Two real screens: the page of the film Charade, and Appearance with its colours."></picture></a></p>
+<p align="center"><a href="https://droidstream.tordroid.com/"><img src="docs/look/overview.webp" width="100%" alt="Droid Stream at a glance: play best with one tap, live TV, speed shown before you tap, downloads, your colour, on phone, tablet and TV"></a></p>
+<p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
 
 <p align="center">
   <a href="https://github.com/1tordroid/Droid-Stream-Releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/btn-download-dark.webp"><img src="docs/look/btn-download-light.webp" width="165" alt="Download"></picture></a>
@@ -27,8 +28,7 @@
 
 Films in one app, live TV in another, your own files in a third. **Droid Stream puts them on one Home.** You add the sources you use, and it finds, plays and keeps what you watch. Free, for phones, tablets and TV.
 
-<p align="center"><img src="docs/look/overview.webp" width="100%" alt="Droid Stream at a glance: play best with one tap, live TV, speed shown before you tap, downloads, your colour, on phone, tablet and TV"></p>
-<p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
+<p align="center"><a href="https://droidstream.tordroid.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-hero-dark.webp"><img src="docs/look/d-hero-light.webp" width="100%" alt="Droid Stream. All you watch, in one app. Two real screens: the page of the film Charade, and Appearance with its colours."></picture></a></p>
 
 ## Five taps through the app
 
