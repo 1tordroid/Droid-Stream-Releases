@@ -27,6 +27,9 @@
 
 Films in one app, live TV in another, your own files in a third. **Droid Stream puts them on one Home.** You add the sources you use, and it finds, plays and keeps what you watch. Free, for phones, tablets and TV.
 
+<p align="center"><img src="docs/look/overview.webp" width="100%" alt="Droid Stream at a glance: play best with one tap, live TV, speed shown before you tap, downloads, your colour, on phone, tablet and TV"></p>
+<p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
+
 ## Five taps through the app
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-screens-dark.webp"><img src="docs/look/d-screens-light.webp" width="100%" alt="Five real screens in turn: a film page, its servers, Live TV, search and Sources"></picture></p>
