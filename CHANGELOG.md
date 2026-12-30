@@ -3,6 +3,75 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## TV 6.2.6
+
+Released 30 December 2026
+
+### Please read first
+- Your own VPN or proxy: when it is not connected, the app no longer waits for it. After a few seconds everything goes on without it, and your own internet address is then visible. A note on the screen says so, and the VPN or proxy is used again by itself once it is back.
+
+### New
+- Edit Home: a button on Home itself moves rows up or down and hides or shows them, Live now included.
+- Recommended for you has its own filter: pick genres and languages, and the TV remembers them.
+- Live now has a Language button of its own. It is the same setting as in Live TV.
+- Better recommendations: a button on Home explains the sign-in to Trakt and AniList and opens it.
+- See all goes on: scroll down and the next titles load.
+- Continue on phone: a button in the player shows a code. Scan it with the next version of the Droid Stream phone app (6.1.10, not out yet) and the same film or episode goes on at that minute.
+- While your own VPN or proxy is on, a small sign on every page and in the player says whether it is connected.
+
+### Improvements
+- Action stands right under Recommended for you.
+- Fewer cartoons between the films in Recommended for you and in See all. The Anime tab stays as it is.
+- Because you watched no longer repeats titles from the rows above.
+- Servers left out by your filter: "Show all" is the first card of the row on the film page, and the player has a button for it too.
+- Servers in the player lists torrents too, so a running film can change to another one. If that one does not come, the film goes on from the one before.
+- PikPak: the TV says so when your PikPak has too little free space for a file.
+- Live TV: more channels find their programme guide, Indian ones too, and a guide that is wrong for a channel no longer shows.
+- Search: all videos from YouTube stand behind one card, so your add-ons and providers have room.
+- Send from another place: when our server is asleep, the TV wakes it and keeps trying instead of giving up.
+- A faulty provider can no longer bring the app down as easily.
+- A torrent film that is already on the TV is no longer given up while a slow TV still wakes up the torrent engine.
+- Servers are found faster: twice as many sources are asked at the same time on TVs with 1.5 GB of memory or more.
+- While a film plays, servers that did not work are checked again now and then, so one that is back can take over.
+- Websites no longer stand still for ten seconds when one connection hangs.
+- A website that answers stands in the server list at once, up to two seconds sooner.
+- Films with hundreds of torrents: the server list no longer reads all of their names again at every answer.
+- Search: "Moana" and "Hercules" are the films everybody knows, no longer an old series of the same name.
+- DivX 3 and its forerunner, the old AVI films from around 2000, now play with their picture.
+- Films whose file has no index go on where you left off several seconds sooner.
+- Several quick presses of forward or back become one jump, so the film goes on sooner.
+- Streams with several qualities start with one that fits your line, as it was last time.
+- Films start sooner after Play: the app no longer waits again for servers it already waited for, and a sharper one takes over while the film plays.
+- With "Servers" open before the picture, texts no longer lie on top of each other.
+- Updated libraries.
+- Security and stability improvements.
+
+### Fixed
+- The app no longer closes when the TV cannot save something for a moment. It says so, or tries again later.
+- A film from your PikPak was refused now and then although the file was right.
+- An HTTP proxy can't carry torrents. They no longer wait for it: they go on without it, and a note says so.
+- When a film's cloud download fails, the app says why more often: no space, the daily limit, or a paid plan needed.
+- Your own VPN is back faster after the device slept, and the app says that one config works on one device at a time.
+- Episodes of sites whose list starts in the middle now play the right one, for example long daily shows.
+- A film with a longer name and another year no longer starts in place of the one you chose.
+- A torrent that holds only a short clip makes way for the next one.
+- A site that sends only a one-minute clip instead of the film no longer goes first, and after such a clip a good server that is ready plays at once.
+- An old file whose picture the TV cannot show no longer plays as sound only: the next server follows at once.
+- Home: the highlight stays in its place while more rows load.
+- Home: Back from a row goes to the top of the page.
+- Recommended for you and Because you watched now also learn from films you opened from the film catalogue.
+- Live now is no longer empty on a new TV.
+- Live TV: free channels now name their language, so choosing Hindi shows all of them and not only a few.
+- When only torrents have a film, the player says so and plays one with a press, instead of "none has it".
+- Other servers, on the page after a failed start, opens the list at once.
+- The Servers button in the player shows the real speed of a torrent.
+- A film goes on from the very server you watched, also when an add-on gives all its servers the same name.
+- Home is complete much sooner after the start: the film catalogue is read in seconds instead of almost a minute.
+- Recommended for you says that rows are still loading, instead of that nothing has the chosen genres.
+- Your own proxy can be added with the remote again: the question stays under the Add button, and coming down from the switch no longer lands on Remove.
+- Clarity and Audio say when your own filter is why something is not found.
+- A one-minute sample no longer brings the note that the film plays from another server.
+
 ## 6.1.9
 
 Released 28 December 2026
