@@ -3,6 +3,23 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## TV 6.2.8
+
+Released 31 December 2026
+
+### Improvements
+- Old DivX films with wide pixels are shown in their true shape.
+- Season packs whose files are only called "Episode 05" or "05 - Title" now play the right episode.
+- More websites play: videos on plain http addresses, and sites whose video server asks which page you come from.
+- When the internet drops while the Wi-Fi stays on, the TV says so and plays on by itself when it is back.
+- About shows Tordroid's GitHub page and website, each with a code for the phone.
+
+### Fixes
+- Old DivX films: the picture stays whole when its size is changed while the film is paused, and films wider than 1,000 pixels are drawn evenly.
+- Old and damaged film files: stability fixes.
+- A film whose link ended after a long pause is asked for again at the same site.
+- A cloud's short "being fetched" clip is no longer taken for the film.
+
 ## 6.1.10
 
 Released 31 December 2026
