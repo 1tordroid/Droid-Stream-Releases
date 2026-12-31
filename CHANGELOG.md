@@ -3,6 +3,62 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## 6.1.10
+
+Released 31 December 2026
+
+### New
+- Continue on phone: scan the code the TV app shows (6.2.6 or newer) and the same film or episode goes on at that minute (Settings > Connected TVs).
+- Send to PikPak: a button on torrent cards, in downloads and on the loading screen. While PikPak fetches the file, the film can start from another server.
+- "Something wrong?" in the player marks a server that brings the wrong film or language and changes to another one. "It was right" takes the mark back.
+- While your own VPN or proxy is on, a small sign on every page and in the player says whether it is connected.
+- Sign the TV in to AniList and Trakt from your phone, without typing on the TV.
+- Clarity is chosen once and stays for every film. On a slow line it steps down, and the app says so.
+- The Audio menu says for each of your languages whether it is ready, on another server or not found.
+- Providers have a switch, so you can turn one off without removing it.
+- Live TV recordings can go to the Download folder.
+
+### Improved
+- See all goes on: scroll down and the next titles load. Fewer cartoons stand between the films.
+- Live TV: free channels name their language, so choosing Hindi shows all of them and not only a few. A second free list joins the first, and channels without sound go to the back.
+- Search finds Hindi names in another spelling, and voice search understands whole sentences such as "play Drishyam 2".
+- PikPak files load over several connections.
+- Films start faster: when you press Play, the player is already waiting. Quality starts from your line's last speed, kept apart for Wi-Fi and mobile data.
+- Films on slow servers stop less often. When every website is too slow, the film goes on from a well shared torrent at the same place.
+- Quick taps on forward or back become one jump.
+- A torrent that brings nothing gets the next two beside it, and the first with data plays.
+- A finished server search is kept for half an hour, so coming back from the player shows the list at once.
+- A torrent that an add-on and a site both list is shown once.
+- JioTV says which premium channels your plan has.
+- Settings search finds Connected TVs.
+- Updated libraries.
+- Security and stability improvements.
+
+### Fixed
+- When one server failed and the app moved on to a torrent, a late error of the first server could stop the torrent (DS-ECONNECT). The torrent plays on now.
+- Without internet the app now says "You are offline" instead of a message about the torrent (DS-EMETADATA).
+- Old DivX 3 films play, also inside MKV files, and films with wide pixels are shown in their true shape.
+- MKV films without an index have a time bar, and you can jump in them. Damaged places are skipped.
+- A faulty provider can no longer bring the app down as easily.
+- The app says so when your proxy could not be saved or is not ready, instead of closing or staying silent.
+- Finished torrents in the app stay when the list of torrents is lost.
+- When your own VPN or proxy is not connected, nothing is blocked any more: a note says so and everything goes on without it after a few seconds. Your own internet address is then visible, also to torrents. It is used again by itself once it is back.
+- An HTTP proxy can't carry torrents. They no longer wait for it: they go on without it, and a note says so.
+- The app no longer closes when the phone cannot save something for a moment. It says so, or tries again later.
+- Your own VPN is back faster after the device slept, and the app says that one config works on one device at a time.
+- Recordings saved to the Download folder or another folder of the phone play straight from the Recordings page.
+- Recordings no longer show up under Missing downloads although they are there.
+- Recordings and joined downloads start at 0:00 instead of showing the channel's own clock.
+- The best match on a film page skips servers that just failed or that you marked as wrong.
+- A film whose name only contains the words you searched for no longer starts in place of the right one.
+- A ten-minute piece of a long film makes way for the next server.
+- A server you marked as wrong is not started again by itself.
+- "Played last" marks the very server you watched, also when an add-on gives all its servers the same name.
+- An update of a plugin or provider that does not load is left out, and the working version stays.
+- Because you watched also follows films you finished.
+- The search box has its full width again on narrow phones.
+- The Sources heading of a film is no longer broken over three lines on narrow phones.
+
 ## TV 6.2.7
 
 Released 31 December 2026
