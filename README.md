@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://tordroid.com/b/phones-6.1.9-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.9">
-  <img src="https://tordroid.com/b/TV-6.2.6-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.6">
+  <img src="https://tordroid.com/b/TV-6.2.7-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.7">
   <img src="https://tordroid.com/b/Android-9%2B-e8b54a?style=flat&labelColor=15130e" alt="Android 9 or later">
   <img src="https://tordroid.com/badge/droid-stream.svg" alt="Downloads">
 </p>
@@ -85,7 +85,7 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.9 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
-The newest TV version is [6.2.6](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.6). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.6 once by hand, over the old version. Your data stays.
+The newest TV version is [6.2.7](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.7). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.7 once by hand, over the old version. Your data stays.
 
 ## What's new in 6.1.9 (phones and tablets)
 
@@ -249,6 +249,7 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 - [**6.1.9**](./CHANGELOG.md#619) · Every episode of long shows, the right episode on more sites, films with two names
 - [**6.1.8**](./CHANGELOG.md#618) · Move your add-ons, profile sync with the TV, captions, server speed icons
+- [**TV 6.2.7**](./CHANGELOG.md#tv-627) · Films load further ahead and stop less often on slow servers
 - [**TV 6.2.6**](./CHANGELOG.md#tv-626) · Edit Home on Home itself, own filter for Recommended for you, servers found faster, old DivX films with their picture
 - [**TV 6.2.5**](./CHANGELOG.md#tv-625) · Automatic captions, sound timing, Home rows in your order, channel numbers, picture size
 - [**TV 6.2.4**](./CHANGELOG.md#tv-624) · Add-ons from your Stremio account, poster size, fewest seeders
