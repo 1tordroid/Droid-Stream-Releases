@@ -32,7 +32,7 @@ Droid Stream comes with no sources. Open Home, tap the menu button and choose Ad
 - Open Live TV and pick your country from its tab. Favourites and Recent sit next to it.
 - Add your own M3U playlist or Xtream account with Add playlist, or add a Jellyfin, Emby or Plex server there.
 - In India, sign in to JioTV to see your Jio channels on the India tab next to the free ones.
-- Channels under "Needs a VPN" are geo-blocked. Add your own WireGuard config or proxy in Settings > Network > "Your own VPN and proxy". Everything in the app then uses it; Jio TV stays outside unless you turn it on, and devices on your home network are reached directly. When it is not connected, a note says so and after a few seconds the app goes on without it. Your own internet address is then visible, also to torrents. It is used again by itself once it is back. An HTTP proxy cannot carry torrents, so they go on without it and a note says so; WireGuard or a SOCKS5 proxy can carry them.
+- Channels under "Needs a VPN" are geo-blocked. Add your own WireGuard config or proxy in Settings > Network > "Your own VPN and proxy". Everything in the app then uses it; Jio TV stays outside unless you turn it on, and devices on your home network are reached directly. When it is not connected, a note says so and after a few seconds the app goes on without it. Your own internet address is then visible, also to torrents. It is used again by itself once it is back. An HTTP proxy cannot carry torrents, eD2k or FTP downloads: torrents go on without it and a note says so, while eD2k and FTP downloads stop as long as it is on. WireGuard or a SOCKS5 proxy carries all three.
 
 ## 5. Cloud drives and accounts
 
