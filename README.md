@@ -46,7 +46,7 @@ Films in one app, live TV in another, your own files in a third. **Droid Stream 
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/d-down-dark.webp"><img src="docs/look/d-down-light.webp" width="400" alt="Find any download again: filters by type, source, date and size"></picture>
 </p>
 
-<sub>Real screens of Droid Stream 6.1.9. Film posters, app names and channel logos belong to their owners.</sub>
+<sub>Real screens of Droid Stream. Film posters, app names and channel logos belong to their owners.</sub>
 
 ## Now for the big screen
 
@@ -173,7 +173,7 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
   <img src="assets/screens/phone-619-7-sources.webp" width="200" alt="Sources: add-ons, plugins, debrid and cloud">
   <img src="assets/screens/phone-619-8-downloads.webp" width="200" alt="Downloads with filters by type, source, date and size">
 </p>
-<p align="center"><sub>Real screens of Droid Stream 6.1.9. Film posters, app names and channel logos belong to their owners.</sub></p>
+<p align="center"><sub>Real screens of Droid Stream. Film posters, app names and channel logos belong to their owners.</sub></p>
 
 ## Droid Stream TV
 
