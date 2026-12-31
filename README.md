@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://tordroid.com/b/phones-6.1.9-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.9">
+  <img src="https://tordroid.com/b/phones-6.1.10-e8b54a?style=flat&labelColor=15130e" alt="Phones and tablets: 6.1.10">
   <img src="https://tordroid.com/b/TV-6.2.7-e8b54a?style=flat&labelColor=15130e" alt="TV: 6.2.7">
   <img src="https://tordroid.com/b/Android-9%2B-e8b54a?style=flat&labelColor=15130e" alt="Android 9 or later">
   <img src="https://tordroid.com/badge/droid-stream.svg" alt="Downloads">
@@ -84,11 +84,24 @@ Get the newest version from **[Releases](https://github.com/1tordroid/Droid-Stre
 
 </details>
 
-Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.9 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+Android 9 or newer. On 6.0.x and 6.1.x, the update comes inside the app. **Coming from 5.x?** Install 6.1.10 over it. Like 6.0, it starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 
 The newest TV version is [6.2.7](https://github.com/1tordroid/Droid-Stream-Releases/releases/tag/tv-v6.2.7). **Using TV 6.0.2 or older?** It can't update itself: install 6.2.7 once by hand, over the old version. Your data stays.
 
-## What's new in 6.1.9 (phones and tablets)
+## What's new in 6.1.10 (phones and tablets)
+
+- **Continue on phone:** scan the code the TV app shows (6.2.6 or newer), and the same film or episode goes on at that minute. Settings > Connected TVs.
+- **Send to PikPak:** a button on torrent cards, in downloads and on the loading screen. While PikPak fetches the file, the film can start from another server.
+- **"Something wrong?" in the player** marks a server that brings the wrong film or language and changes to another one.
+- **Clarity is chosen once** and stays for every film. On a slow line it steps down, and the app says so.
+- **Films start faster:** when you press Play, the player is already waiting.
+- **Old DivX 3 films play,** and without internet the app plainly says "You are offline".
+- **Your own VPN or proxy:** when it is not connected, a note says so and after a few seconds the app goes on without it. Your own internet address is then visible, also to torrents. It is used again by itself once it is back.
+- Security and stability improvements.
+
+[Everything in 6.1.10](./CHANGELOG.md#6110)
+
+**New in 6.1.9:**
 
 - **Every episode of long shows:** daily soaps list all their episodes, also where a source has only a handful.
 - **Servers for exactly the episode you chose,** on more of your sites, also where a site's list starts in the middle.
@@ -157,11 +170,11 @@ Droid Stream is a player and organiser for sources you add yourself: Stremio add
 
 - **Home and search** across all your sources at once, with filters by region and genre and offline voice search in English and Hindi.
 - **Player** with VLC as a second engine, subtitles from OpenSubtitles with sync by line, and video rescue: when a video won't play, another player takes over by itself. If nothing works, it tells you why.
-- **Live TV and radio** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for everything in the app.
+- **Live TV and radio** from your M3U and Xtream accounts (with their movies and series), a TV guide with reminders, free channel lists by country, JioTV on the India tab, and your own VPN or proxy for everything in the app (when it is not connected, the app goes on without it and says so).
 - **Downloads and torrents** in one manager: play while downloading, magnet links and .torrent files.
 - **Debrid and cloud:** TorBox, Real-Debrid, AllDebrid, Premiumize and more, PikPak, Google Drive, OneDrive and Dropbox.
 - **Your own servers:** Jellyfin, Emby, Plex, WebDAV, SMB, with their collections on Home.
-- **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone. Send add-ons, playlists or videos to a TV in another place (experimental).
+- **Connected TVs and TV remote:** send a title to Droid Stream TV and control it from your phone, or scan the TV's code and go on with the film on your phone at the same minute. Send add-ons, playlists or videos to a TV in another place (experimental).
 - **Profiles and kids profiles**, app lock, and no trackers or analytics.
 
 <p align="center">
@@ -246,8 +259,9 @@ All apps: **[tordroid.com](https://tordroid.com/)**
 
 ## Version history
 
-36 versions since November 2026, and counting.
+41 versions since November 2026, and counting.
 
+- [**6.1.10**](./CHANGELOG.md#6110) · Continue on phone, Send to PikPak, "Something wrong?", faster starts
 - [**6.1.9**](./CHANGELOG.md#619) · Every episode of long shows, the right episode on more sites, films with two names
 - [**6.1.8**](./CHANGELOG.md#618) · Move your add-ons, profile sync with the TV, captions, server speed icons
 - [**TV 6.2.7**](./CHANGELOG.md#tv-627) · Films load further ahead and stop less often on slow servers

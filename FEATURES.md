@@ -1,6 +1,6 @@
 # Droid Stream features
 
-Droid Stream (Smartphones & Tablets) 6.1.9. Android 9 or newer.
+Droid Stream (Smartphones & Tablets) 6.1.10. Android 9 or newer.
 
 Droid Stream is a player and organiser for sources you add yourself. It does not host or provide any content, and no source is added for you.
 
@@ -22,6 +22,8 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - "Only my languages" hides subtitles in languages you do not use.
 - Skip intro and credits (AniSkip and others), Match frame rate, audio delay, picture-in-picture, and a Rotate button; portrait videos open upright.
 - Casting to Chromecast and Google TV, also from Android's media output switcher (Android 13+).
+- "Something wrong?" marks a server with the wrong film or language and changes to another one. Clarity is chosen once and stays for every film.
+- Continue on phone: scan the code Droid Stream TV shows, and the film goes on at that minute.
 - When something won't play, the player says why in plain words, with "Copy details" and "Send report".
 
 ## Live TV
@@ -29,7 +31,7 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - Your M3U playlists and Xtream accounts (with their movies and series), YouTube videos and live channels inside M3U lists, and free channels by country.
 - Tabs for Favourites, Recent, your country and All playlists.
 - India: free channels and your signed-in JioTV account on one tab. Each channel plays from the source that starts fastest.
-- Your own WireGuard config or proxy for everything in the app: streams, downloads, torrents and the browser. Jio TV stays outside it unless you turn it on. Geo-blocked channels stand in a "Needs a VPN" list.
+- Your own WireGuard config or proxy for everything in the app: streams, downloads, torrents and the browser. When it is not connected, a note says so and after a few seconds the app goes on without it. Your own internet address is then visible, also to torrents. It is used again by itself once it is back. Jio TV stays outside it unless you turn it on. Geo-blocked channels stand in a "Needs a VPN" list.
 - Free channels by state, region and city.
 - Live Radio: stations of your country or any other, the most played first, in a music player with the song's cover, Share song and Find song. Radio keeps playing in the background.
 - Lists update in the background. Channels that are not working move to "Currently dead", with the reason and Retry.
@@ -46,7 +48,7 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 
 ## Debrid, cloud and your servers
 
-- TorBox, Real-Debrid, AllDebrid, Premiumize, Offcloud, Debrid-Link and PikPak.
+- TorBox, Real-Debrid, AllDebrid, Premiumize, Offcloud, Debrid-Link and PikPak. Send a torrent to your PikPak with one button.
 - Your own Google Drive, OneDrive and Dropbox.
 - Jellyfin, Emby, Plex, WebDAV, SMB and device folders as poster libraries. Plex smaller copies made by your server, and a Plex Home user per profile.
 - Each library opens as its own Home with rows, "From WebDAV / PikPak / Jellyfin" rows on the main Home, a folder prompt right after adding WebDAV or PikPak, and a pencil to switch saved accounts.

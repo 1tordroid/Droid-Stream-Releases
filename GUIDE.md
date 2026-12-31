@@ -1,6 +1,6 @@
 # Droid Stream guide
 
-A short guide for Droid Stream (Smartphones & Tablets) 6.1.9. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
+A short guide for Droid Stream (Smartphones & Tablets) 6.1.10. More step-by-step guides are on the website: [droidstream.tordroid.com/guides](https://droidstream.tordroid.com/guides/).
 
 ## 1. Pick the right file
 
@@ -16,7 +16,7 @@ Choose by the Android your device runs, not by its CPU: a 64-bit CPU can still r
 
 - **New install:** download the APK from [Releases](https://github.com/1tordroid/Droid-Stream-Releases/releases/latest), open it and allow installing from your browser or file manager when Android asks.
 - **On 6.0.x and 6.1.x:** the update comes inside the app. Tap Update when it shows.
-- **Coming from 5.x:** install 6.1.9 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
+- **Coming from 5.x:** install 6.1.10 over the old app. It starts fresh: old 5.x data is not carried over. If anything looks wrong, clear the app's data or uninstall and install again.
 - You will be asked to accept the updated Terms once.
 
 Want to check your download first? See [VERIFY.md](./VERIFY.md).
@@ -32,7 +32,7 @@ Droid Stream comes with no sources. Open Home, tap the menu button and choose Ad
 - Open Live TV and pick your country from its tab. Favourites and Recent sit next to it.
 - Add your own M3U playlist or Xtream account with Add playlist, or add a Jellyfin, Emby or Plex server there.
 - In India, sign in to JioTV to see your Jio channels on the India tab next to the free ones.
-- Channels under "Needs a VPN" are geo-blocked. Add your own WireGuard config or proxy in Settings > Network > "Your own VPN and proxy". Everything in the app then uses it; Jio TV stays outside unless you turn it on, and devices on your home network are reached directly. An HTTP proxy cannot carry torrents, eD2k or FTP downloads, so those stop while it is on; WireGuard or a SOCKS5 proxy can.
+- Channels under "Needs a VPN" are geo-blocked. Add your own WireGuard config or proxy in Settings > Network > "Your own VPN and proxy". Everything in the app then uses it; Jio TV stays outside unless you turn it on, and devices on your home network are reached directly. When it is not connected, a note says so and after a few seconds the app goes on without it. Your own internet address is then visible, also to torrents. It is used again by itself once it is back. An HTTP proxy cannot carry torrents, so they go on without it and a note says so; WireGuard or a SOCKS5 proxy can carry them.
 
 ## 5. Cloud drives and accounts
 
