@@ -3,6 +3,19 @@
 Every Droid Stream release, newest first, with the day it first went out. Every
 older release keeps its version, date and notes here.
 
+## TV 6.2.7
+
+Released 31 December 2026
+
+### Please read first
+- Your own VPN or proxy: when it is not connected, the app no longer waits for it. After a few seconds everything goes on without it, and your own internet address is then visible. A note on the screen says so, and the VPN or proxy is used again by itself once it is back.
+
+### Improvements
+- Films load up to three minutes ahead, as far as the TV's memory allows.
+- A film that keeps stopping on a slow server collects a longer piece first, so it stops less often.
+- When every website is too slow, the film goes on from a well shared torrent at the same place. If the torrent brings nothing, the website is back.
+- Where torrents cannot play, the TV offers to get the film with PikPak while it goes on.
+
 ## TV 6.2.6
 
 Released 30 December 2026
