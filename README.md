@@ -21,7 +21,8 @@
   <a href="./GUIDE.md">Guide</a> ·
   <a href="./CHANGELOG.md">Changelog</a> ·
   <a href="./CREDITS.md">Credits</a> ·
-  <a href="https://t.me/Tordroid_admin">Telegram</a>
+  <a href="https://t.me/Tordroid_admin">Telegram</a> ·
+  <a href="https://t.me/TordroidDroidStream">News channel</a>
 </p>
 
 > This repository holds the **official releases** of Droid Stream: APKs, checksums, release notes and images. It contains no source code.
