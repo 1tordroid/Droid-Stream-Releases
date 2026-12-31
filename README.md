@@ -231,7 +231,7 @@ This is what makes Droid Stream different: community providers, Stremio add-ons 
 
 Two small helpers for your TV. Each works on its own, and they fit well with Droid Stream TV.
 
-- **[Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV)**: a clean home screen without ads for Android TV and Google TV. The remote's Home, YouTube, Settings and volume buttons keep working.
+- **[Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV)**: a clean home screen for Android TV and Google TV. The remote's Home, YouTube, Settings and volume buttons keep working.
 - **[Tordroid Remote Mapper](https://github.com/1tordroid/Tordroid-Remote-Mapper)**: choose what a remote button opens. For example, the Xiaomi TV+ button can open Live TV in Droid Stream TV.
 
 All apps: **[tordroid.com](https://tordroid.com/)**

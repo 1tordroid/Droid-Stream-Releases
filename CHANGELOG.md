@@ -166,7 +166,7 @@ Released 28 December 2026
 - Providers update about every 4 hours on Wi-Fi, also while the app is closed, and as soon as there is a network after an offline start.
 - Check now updates your providers right away and says which ones.
 - The right sound language plays more often: a sound without a language in the file is no longer taken for English, and names such as "Hindi" count more than a wrong tag.
-- Site advertisements no longer stand in the names of sound tracks and subtitles.
+- Names of sound tracks and subtitles no longer carry extra text from the sites.
 - Subtitles only for signs and foreign words are no longer turned on as the full subtitle.
 - "Show 18+" is one clear switch for providers and one for Live TV, in place of "Hide 18+ providers" and "Hide adult channels". Your choice is kept.
 - Subtitles come by themselves for films and shows, also for titles from sites that give no ID and when only another server has one. A film in a language you do not listen to gets one even when you chose no subtitle language. Switch it off, or let it ask first, under Settings > Languages > Download missing subtitles.
@@ -904,7 +904,7 @@ Released 7 November 2026
 - Profiles with their own history and library, a kids mode and PINs.
 - A video and audio downloader for links shared from any app; MPEG-DASH and FTP downloads.
 - Smart unblock, on by default, for sites your provider blocks.
-- A built-in browser with an ad blocker.
+- A built-in browser.
 - Save photos from social apps.
 - Your version and build number with Check for updates in Settings.
 

@@ -35,7 +35,6 @@ Droid Stream is a player and organiser for sources you add yourself. It does not
 - Lists update in the background. Channels that are not working move to "Currently dead", with the reason and Retry.
 - A TV guide grid with reminders, free guides for many countries, catch-up, recordings and multi-view.
 - Channel lists from your own videos, with their own guide and Shuffle.
-- No ads in Live TV, ever.
 
 ## Downloads and torrents
 
